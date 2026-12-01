@@ -8,10 +8,10 @@ ticker: "HD"
 verdict: "deep-value"
 verdict_label: "Deep Value"
 pct_below_200wma: "2.2"
-performance_since: "+4.7%"
+performance_since: "+10.3%"
 performance_price_at_publish: "$323.88"
-performance_price_current: "$339.04"
-performance_as_of: "2026-11-21"
+performance_price_current: "$357.40"
+performance_as_of: "2026-12-01"
 ---
 
 ## The Setup

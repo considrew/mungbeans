@@ -9,13 +9,13 @@ ticker_b: "SMTC"
 verdict: "mixed"
 verdict_label: "BB: Emerging Buy Case / SMTC: Wait"
 pct_below_200wma: "0"
-performance_since: "+25.5%"
+performance_since: "+56.7%"
 performance_price_at_publish: "$6.19"
-performance_price_current: "$7.77"
+performance_price_current: "$9.70"
 performance_price_at_publish_b: "$146.53"
-performance_as_of: "2026-11-21"
-performance_since_b: "-40.2%"
-performance_price_current_b: "$87.63"
+performance_as_of: "2026-12-01"
+performance_since_b: "-26.2%"
+performance_price_current_b: "$108.09"
 ---
 
 ## Why These Two Together
