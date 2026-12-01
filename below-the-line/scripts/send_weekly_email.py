@@ -86,7 +86,7 @@ def get_subscribers() -> list[str]:
             f"https://api.netlify.com/api/v1/sites/{site_id}/forms",
             headers={"Authorization": f"Bearer {netlify_token}"}
         )
-        with urllib.request.urlopen(req) as resp:
+        with urllib.request.urlopen(req, timeout=30) as resp:
             forms = json.loads(resp.read())
     except Exception as e:
         print(f"ERROR: Failed to fetch forms: {e}")
@@ -117,7 +117,7 @@ def get_subscribers() -> list[str]:
                     f"https://api.netlify.com/api/v1/forms/{form_id}/submissions?per_page=100&page={page}",
                     headers={"Authorization": f"Bearer {netlify_token}"}
                 )
-                with urllib.request.urlopen(req) as resp:
+                with urllib.request.urlopen(req, timeout=30) as resp:
                     subs = json.loads(resp.read())
             except Exception as e:
                 print(f"WARNING: Failed to fetch '{name}' submissions page {page}: {e}")
@@ -140,7 +140,7 @@ def get_subscribers() -> list[str]:
             f"https://api.netlify.com/api/v1/blobs/{site_id}/unsubscribes",
             headers={"Authorization": f"Bearer {netlify_token}"}
         )
-        with urllib.request.urlopen(req) as resp:
+        with urllib.request.urlopen(req, timeout=30) as resp:
             blob_data = json.loads(resp.read())
             for blob in blob_data.get('blobs', []):
                 unsubscribed.add(blob['key'].lower().strip())
@@ -517,7 +517,7 @@ def send_emails(crossings: dict, subscribers: list[str]):
         )
 
         try:
-            with urllib.request.urlopen(req) as resp:
+            with urllib.request.urlopen(req, timeout=30) as resp:
                 resp.read()
             sent += 1
         except urllib.error.HTTPError as e:

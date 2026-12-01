@@ -7,9 +7,13 @@ name: Micro Cap Innovation Screener (Manual)
 on:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   screen-microcaps:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
 
     steps:
       - name: Checkout repo
@@ -33,9 +37,19 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add below-the-line/assets/data/microcap_screener.json
-          git diff --staged --quiet || git commit -m "Update micro cap screener results [$(date +%Y-%m-%d)]"
-          git pull --rebase origin main
-          git push
+          git diff --staged --quiet || git commit -m "Update micro cap screener results [$(date +%Y-%m-%d)] [skip netlify]"
+          git checkout -- .
+          pushed=0
+          for attempt in 1 2 3; do
+            if git pull --rebase origin main && git push; then
+              pushed=1
+              break
+            fi
+            git rebase --abort 2>/dev/null || true
+            echo "Push attempt $attempt failed; retrying in 10s..."
+            sleep 10
+          done
+          test "$pushed" -eq 1
 
       # The weekly deploy finishes before this workflow commits fresh screener
       # data, so without a rebuild here the live /microcaps/ page is always at

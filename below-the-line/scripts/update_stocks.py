@@ -2054,12 +2054,15 @@ def main():
         print(f"  🫘 Bean Score levels error (non-fatal): {e}")
 
     # ── Bean Score Tracking: run accuracy analysis ──
-    print("\n  🫘 Running Bean Score signal tracking...")
-    try:
-        from bean_score_tracking import main as run_tracking
-        run_tracking()
-    except Exception as e:
-        print(f"  🫘 Bean Score tracking error (non-fatal): {e}")
+    if skip_bean:
+        print("\n  🫘 SKIP_BEAN_SCORE set — skipping Bean Score signal tracking (runs in Job 2).")
+    else:
+        print("\n  🫘 Running Bean Score signal tracking...")
+        try:
+            from bean_score_tracking import main as run_tracking
+            run_tracking()
+        except Exception as e:
+            print(f"  🫘 Bean Score tracking error (non-fatal): {e}")
 
     print("\n" + "=" * 60)
     print("Pipeline Complete!")
