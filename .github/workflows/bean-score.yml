@@ -7,9 +7,13 @@ name: Weekly Bean Score Update (Manual)
 on:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   bean-score:
     runs-on: ubuntu-latest
+    timeout-minutes: 90
 
     steps:
       - name: Gate
@@ -122,9 +126,19 @@ jobs:
           git add -f below-the-line/static/data/bean_score_alerts.json || true
           git add -f below-the-line/static/data/bean_score_history.json || true
           git add -f below-the-line/static/data/bean_score_tracking.json || true
-          git diff --staged --quiet || git commit -m "Weekly Bean Score update $(date +'%Y-%m-%d')"
-          git pull --rebase origin main
-          git push
+          git diff --staged --quiet || git commit -m "Weekly Bean Score update $(date +'%Y-%m-%d') [skip netlify]"
+          git checkout -- .
+          pushed=0
+          for attempt in 1 2 3; do
+            if git pull --rebase origin main && git push; then
+              pushed=1
+              break
+            fi
+            git rebase --abort 2>/dev/null || true
+            echo "Push attempt $attempt failed; retrying in 10s..."
+            sleep 10
+          done
+          test "$pushed" -eq 1
 
       # The weekly deploy runs before this job, so without rebuilding here the
       # live stock pages keep last cycle's Bean Score levels for another week.
