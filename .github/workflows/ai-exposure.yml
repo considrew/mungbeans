@@ -24,6 +24,7 @@ jobs:
   rescore-ai-exposure:
     name: Re-score AI Exposure & Deploy
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -51,8 +52,18 @@ jobs:
           git add below-the-line/static/data/ai_exposure.json
           git add below-the-line/assets/data/stocks.json
           git diff --staged --quiet || git commit -m "Re-score AI Exposure overlay $(date +'%Y-%m-%d') [skip netlify]"
-          git pull --rebase origin main
-          git push
+          git checkout -- .
+          pushed=0
+          for attempt in 1 2 3; do
+            if git pull --rebase origin main && git push; then
+              pushed=1
+              break
+            fi
+            git rebase --abort 2>/dev/null || true
+            echo "Push attempt $attempt failed; retrying in 10s..."
+            sleep 10
+          done
+          test "$pushed" -eq 1
 
       - name: Setup Hugo
         if: ${{ inputs.deploy }}
