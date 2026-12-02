@@ -35,7 +35,7 @@
 
 ## URL Conventions
 
-- Individual stock signal page: `https://mungbeans.io/stocks/<ticker-lowercase>/` (example: `https://mungbeans.io/stocks/nvda/`) — includes AI Exposure diagnostics and FAQ for AI-linked tickers.
+- Individual stock signal page: `https://mungbeans.io/stocks/<ticker-lowercase>/` (example: `https://mungbeans.io/stocks/nvda/`, `https://mungbeans.io/stocks/aapl/`) — hosts filing-sourced "The Business" company & revenue breakdowns (900+ stocks and growing), 200WMA touch history, Bean Score, and AI Exposure diagnostics.
 - Forensic deep dive: `https://mungbeans.io/deep-dives/<ticker-lowercase>/` (examples: `https://mungbeans.io/deep-dives/hims/`, `https://mungbeans.io/deep-dives/geni/`)
 
 ## Methodology & Editorial Policy

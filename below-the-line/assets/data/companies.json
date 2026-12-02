@@ -109,11 +109,6 @@
     "name": "Axcelis Technologies Inc.",
     "sector": "Technology - Semiconductor Equipment"
   },
-  "ACLX": {
-    "ir_url": "https://ir.arcellx.com",
-    "name": "Arcellx, Inc.",
-    "sector": "Healthcare - Biotechnology"
-  },
   "ACM": {
     "ir_url": "https://www.aecom.com/investors",
     "name": "AECOM",
@@ -128,11 +123,6 @@
     "ir_url": "https://investor.accenture.com",
     "name": "Accenture plc",
     "sector": "Technology - IT Services"
-  },
-  "ACVA": {
-    "ir_url": "https://investors.acvauctions.com",
-    "name": "ACV Auctions Inc.",
-    "sector": "Technology - Auto Marketplace"
   },
   "ADBE": {
     "ir_url": "https://www.adobe.com/investor-relations.html",
@@ -253,6 +243,11 @@
     "ir_url": "https://agnc.com/investors",
     "name": "AGNC Investment Corp.",
     "sector": "Real Estate - REIT - Mortgage"
+  },
+  "AGNT": {
+    "name": "eXp World Holdings, Inc.",
+    "sector": "Real Estate - Real Estate Services",
+    "ir_url": "https://expworldholdings.com/investors"
   },
   "AGO": {
     "ir_url": "https://www.assuredguaranty.com/investors",
@@ -484,11 +479,6 @@
     "name": "American Tower Corporation",
     "sector": "Real Estate - Infrastructure REITs"
   },
-  "AMWD": {
-    "ir_url": "https://www.americanwoodmark.com/investors",
-    "name": "American Woodmark Corporation",
-    "sector": "Consumer Cyclical - Furnishings, Fixtures & Appliances"
-  },
   "AMZN": {
     "ir_url": "https://ir.aboutamazon.com",
     "name": "Amazon.com Inc.",
@@ -588,11 +578,6 @@
     "ir_url": "https://investors.applehospitalityreit.com",
     "name": "Apple Hospitality REIT, Inc.",
     "sector": "Real Estate - Hotel"
-  },
-  "APLS": {
-    "ir_url": "https://apellis.com/investors",
-    "name": "Apellis Pharmaceuticals, Inc.",
-    "sector": "Healthcare - Biotechnology"
   },
   "APO": {
     "industry": "Asset Management",
@@ -820,11 +805,6 @@
     "name": "ATI Inc.",
     "sector": "Materials - Specialty Metals"
   },
-  "ATKR": {
-    "ir_url": "https://investors.atkore.com",
-    "name": "Atkore Inc.",
-    "sector": "Industrials - Electrical Equipment"
-  },
   "ATNI": {
     "ir_url": "https://www.atni.com/investors",
     "name": "ATN International, Inc.",
@@ -884,11 +864,6 @@
     "ir_url": "https://investors.broadcom.com",
     "name": "Broadcom Inc.",
     "sector": "Technology - Semiconductors"
-  },
-  "AVNS": {
-    "ir_url": "https://avanos.com/investors",
-    "name": "Avanos Medical, Inc.",
-    "sector": "Healthcare - Medical Devices"
   },
   "AVNT": {
     "ir_url": "https://investors.avient.com",
@@ -1295,11 +1270,6 @@
     "name": "Bausch + Lomb Corporation",
     "sector": "Healthcare - Medical Instruments & Supplies"
   },
-  "BLD": {
-    "ir_url": "https://investors.topbuild.com",
-    "name": "TopBuild Corp.",
-    "sector": "Industrials - Building Products"
-  },
   "BLDE": {
     "ir_url": "https://ir.blade.com",
     "name": "Blade Air Mobility Inc.",
@@ -1309,11 +1279,6 @@
     "ir_url": "https://www.bldr.com/investors",
     "name": "Builders FirstSource, Inc.",
     "sector": "Industrials - Building Products & Equipment"
-  },
-  "BLFS": {
-    "ir_url": "https://www.biolifesolutions.com/investors",
-    "name": "BioLife Solutions, Inc.",
-    "sector": "Healthcare - Medical Instruments & Supplies"
   },
   "BLK": {
     "ir_url": "https://ir.blackrock.com",
@@ -1329,11 +1294,6 @@
     "ir_url": "https://www.bloominbrands.com/investors",
     "name": "Bloomin' Brands, Inc.",
     "sector": "Consumer Cyclical - Restaurants"
-  },
-  "BLNK": {
-    "ir_url": "https://ir.blinkcharging.com",
-    "name": "Blink Charging Co.",
-    "sector": "Industrials - EV Charging"
   },
   "BMBL": {
     "ir_url": "https://ir.bumble.com",
@@ -1494,11 +1454,6 @@
     "ir_url": "https://investors.bostonscientific.com",
     "name": "Boston Scientific Corporation",
     "sector": "Healthcare - Medical Devices"
-  },
-  "BTAI": {
-    "ir_url": "https://www.bioxceltherapeutics.com/investors",
-    "name": "BioXcel Therapeutics, Inc.",
-    "sector": "Healthcare - Drug Manufacturers - Specialty & Generic"
   },
   "BTBT": {
     "ir_url": "https://investors.bitdigital.com",
@@ -1675,6 +1630,11 @@
     "name": "Carrier Global Corporation",
     "sector": "Industrials - HVAC"
   },
+  "CASK": {
+    "name": "Sempreon Inc.",
+    "sector": "Consumer Defensive - Beverages",
+    "ir_url": "https://www.mgpingredients.com/investors"
+  },
   "CASS": {
     "ir_url": "https://www.cassinfo.com/investors",
     "name": "Cass Information Systems, Inc.",
@@ -1689,11 +1649,6 @@
     "ir_url": "https://www.caterpillar.com/investors",
     "name": "Caterpillar Inc.",
     "sector": "Industrials - Machinery"
-  },
-  "CATC": {
-    "ir_url": "https://ir.cambridgebank.com/",
-    "name": "Cambridge Bancorp",
-    "sector": "Financial Services - Banks\u2014Regional"
   },
   "CATO": {
     "ir_url": "https://www.catofashions.com/investors",
@@ -1759,11 +1714,6 @@
     "ir_url": "https://communityfinancialsystem.com/investors",
     "name": "Community Financial System, Inc.",
     "sector": "Financial Services - Banks - Regional"
-  },
-  "CBZ": {
-    "ir_url": "https://www.cbiz.com/investors",
-    "name": "CBIZ, Inc.",
-    "sector": "Industrials - Specialty Business Services"
   },
   "CC": {
     "ir_url": "https://investors.chemours.com",
@@ -2205,11 +2155,6 @@
     "name": "CenterPoint Energy Inc.",
     "sector": "Utilities - Multi-Utilities"
   },
-  "CNTY": {
-    "ir_url": "https://www.cnty.com/investors",
-    "name": "Century Casinos, Inc.",
-    "sector": "Consumer Cyclical - Resorts & Casinos"
-  },
   "CNX": {
     "ir_url": "https://investors.cnx.com",
     "name": "CNX Resources Corporation",
@@ -2345,11 +2290,6 @@
     "name": "Copart, Inc.",
     "sector": "Industrials - Specialty Business Services"
   },
-  "CPRX": {
-    "ir_url": "https://ir.catalystpharma.com",
-    "name": "Catalyst Pharmaceuticals Inc.",
-    "sector": "Healthcare - Pharmaceuticals"
-  },
   "CPT": {
     "ir_url": "https://www.camdenliving.com/investors",
     "name": "Camden Property Trust",
@@ -2421,11 +2361,6 @@
     "name": "America's Car-Mart, Inc.",
     "sector": "Consumer Cyclical - Auto & Truck Dealerships"
   },
-  "CRNX": {
-    "ir_url": "https://www.crinetics.com/investors",
-    "name": "Crinetics Pharmaceuticals, Inc.",
-    "sector": "Healthcare - Biotechnology"
-  },
   "CRON": {
     "ir_url": "https://ir.thecronosgroup.com",
     "name": "Cronos Group Inc.",
@@ -2486,11 +2421,6 @@
     "name": "CoStar Group, Inc.",
     "sector": "Real Estate - Real Estate Services"
   },
-  "CSGS": {
-    "ir_url": "https://www.csgi.com/investors",
-    "name": "CSG Systems International, Inc.",
-    "sector": "Technology - Software - Infrastructure"
-  },
   "CSIQ": {
     "ir_url": "https://investors.canadiansolar.com",
     "name": "Canadian Solar Inc.",
@@ -2531,11 +2461,6 @@
     "name": "CTO Realty Growth, Inc.",
     "sector": "Real Estate - REIT - Diversified"
   },
-  "CTRA": {
-    "ir_url": "https://investors.coterra.com",
-    "name": "Coterra Energy Inc.",
-    "sector": "Energy - Oil & Gas E&P"
-  },
   "CTSH": {
     "ir_url": "https://www.cognizant.com/investors",
     "name": "Cognizant Technology Solutions Corporation",
@@ -2550,11 +2475,6 @@
     "ir_url": "https://www.customersbank.com/investors",
     "name": "Customers Bancorp, Inc.",
     "sector": "Financial Services - Banks - Regional"
-  },
-  "CUK": {
-    "ir_url": "https://www.carnivalcorp.com/investors",
-    "name": "Carnival Corporation & plc",
-    "sector": "Consumer Cyclical - Travel Services"
   },
   "CURLF": {
     "ir_url": "https://ir.curaleaf.com",
@@ -2580,11 +2500,6 @@
     "ir_url": "https://cvgrp.com/investors",
     "name": "Commercial Vehicle Group, Inc.",
     "sector": "Consumer Cyclical - Auto Parts"
-  },
-  "CVGW": {
-    "ir_url": "https://www.calavo.com/investors",
-    "name": "Calavo Growers, Inc.",
-    "sector": "Consumer Defensive - Food Distribution"
   },
   "CVLG": {
     "ir_url": "https://www.covenantlogistics.com/investors",
@@ -2615,11 +2530,6 @@
     "ir_url": "https://www.curtisswright.com/investors",
     "name": "Curtiss-Wright Corporation",
     "sector": "Industrials - Aerospace & Defense"
-  },
-  "CWAN": {
-    "ir_url": "https://ir.clearwateranalytics.com",
-    "name": "Clearwater Analytics Holdings, Inc.",
-    "sector": "Technology - Financial Software"
   },
   "CWEN": {
     "ir_url": "https://investor.clearwayenergy.com",
@@ -2706,11 +2616,6 @@
     "name": "DoorDash, Inc.",
     "sector": "Consumer Discretionary - Food Delivery"
   },
-  "DAWN": {
-    "ir_url": "https://dayonebio.com/investors",
-    "name": "Day One Biopharmaceuticals, Inc.",
-    "sector": "Healthcare - Biotechnology"
-  },
   "DBD": {
     "ir_url": "https://www.dieboldnixdorf.com/investors",
     "name": "Diebold Nixdorf, Incorporated",
@@ -2730,11 +2635,6 @@
     "ir_url": "https://www.docebo.com/investors",
     "name": "Docebo Inc.",
     "sector": "Technology - Software - Application"
-  },
-  "DCGO": {
-    "ir_url": "https://www.docgo.com/investors",
-    "name": "DocGo Inc.",
-    "sector": "Healthcare - Medical Care Facilities"
   },
   "DCI": {
     "ir_url": "https://www.donaldson.com/investors",
@@ -2946,11 +2846,6 @@
     "name": "DocuSign Inc.",
     "sector": "Technology - E-Signature"
   },
-  "DOMO": {
-    "ir_url": "https://ir.domo.com",
-    "name": "Domo, Inc.",
-    "sector": "Technology - Business Intelligence"
-  },
   "DORM": {
     "ir_url": "https://www.dormanproducts.com/investors",
     "name": "Dorman Products, Inc.",
@@ -3066,11 +2961,6 @@
     "name": "Dycom Industries, Inc.",
     "sector": "Industrials - Engineering & Construction"
   },
-  "EA": {
-    "ir_url": "https://ir.ea.com",
-    "name": "Electronic Arts Inc.",
-    "sector": "Communication Services - Gaming"
-  },
   "EAT": {
     "ir_url": "https://brinker.com/investors",
     "name": "Brinker International, Inc.",
@@ -3085,6 +2975,11 @@
     "ir_url": "https://www.easternbank.com/investors",
     "name": "Eastern Bankshares, Inc.",
     "sector": "Financial Services - Banks - Regional"
+  },
+  "ECHO": {
+    "name": "EchoStar Corporation",
+    "sector": "Communication Services - Telecom Services",
+    "ir_url": "https://investors.echostar.com"
   },
   "ECL": {
     "ir_url": "https://investor.ecolab.com",
@@ -3176,11 +3071,6 @@
     "name": "e.l.f. Beauty, Inc.",
     "sector": "Consumer Staples - Cosmetics"
   },
-  "ELME": {
-    "ir_url": "https://investors.elmecommunities.com",
-    "name": "Elme Communities",
-    "sector": "Real Estate - Residential"
-  },
   "ELS": {
     "ir_url": "https://www.equitylifestyleproperties.com/investors",
     "name": "Equity LifeStyle Properties, Inc.",
@@ -3195,6 +3085,11 @@
     "ir_url": "https://www.embecta.com/investors",
     "name": "Embecta Corp.",
     "sector": "Healthcare - Medical Instruments & Supplies"
+  },
+  "EMBJ": {
+    "name": "Embraer S.A.",
+    "sector": "Industrials - Aerospace & Defense",
+    "ir_url": "https://ri.embraer.com.br"
   },
   "EME": {
     "ir_url": "https://investors.emcorgroup.com",
@@ -3311,11 +3206,6 @@
     "name": "Equinor ASA",
     "sector": "Energy - Oil & Gas"
   },
-  "EQR": {
-    "ir_url": "https://investors.equityresidential.com",
-    "name": "Equity Residential",
-    "sector": "Real Estate - Residential REITs"
-  },
   "EQT": {
     "ir_url": "https://ir.eqt.com",
     "name": "EQT Corporation",
@@ -3366,11 +3256,6 @@
     "name": "Essent Group Ltd.",
     "sector": "Financial Services - Insurance - Specialty"
   },
-  "ESPR": {
-    "ir_url": "https://www.esperion.com/investors",
-    "name": "Esperion Therapeutics, Inc.",
-    "sector": "Healthcare - Drug Manufacturers - Specialty & Generic"
-  },
   "ESRT": {
     "ir_url": "https://www.esrtreit.com/investors",
     "name": "Empire State Realty Trust, Inc.",
@@ -3400,11 +3285,6 @@
     "ir_url": "https://www.ethanallen.com/investors",
     "name": "Ethan Allen Interiors Inc.",
     "sector": "Consumer Cyclical - Furnishings, Fixtures & Appliances"
-  },
-  "ETHE": {
-    "ir_url": "https://grayscale.com",
-    "name": "Grayscale Ethereum Trust",
-    "sector": "Financial - Crypto ETF"
   },
   "ETN": {
     "ir_url": "https://www.eaton.com/us/en-us/company/investor-relations.html",
@@ -3612,6 +3492,11 @@
     "name": "Franklin Electric Co., Inc.",
     "sector": "Industrials - Specialty Industrial Machinery"
   },
+  "FERG": {
+    "name": "Ferguson Enterprises Inc.",
+    "sector": "Industrials - Industrial Distribution",
+    "ir_url": "https://www.corporate.ferguson.com/investor/"
+  },
   "FFIN": {
     "ir_url": "https://www.ffin.com/investor-relations",
     "name": "First Financial Bankshares Inc.",
@@ -3646,6 +3531,11 @@
     "ir_url": "https://www.wearfigs.com/investors",
     "name": "FIGS, Inc.",
     "sector": "Consumer Cyclical - Apparel Manufacturing"
+  },
+  "FIRY": {
+    "name": "Firy Inc.",
+    "sector": "Communication Services - Electronic Gaming",
+    "ir_url": "https://investors.skillz.com"
   },
   "FIS": {
     "ir_url": "https://www.fisglobal.com/investors",
@@ -3682,6 +3572,11 @@
     "ir_url": "https://www.nationalbeverage.com/investors",
     "name": "National Beverage Corp.",
     "sector": "Consumer Defensive - Beverages - Non-Alcoholic"
+  },
+  "FLEX": {
+    "name": "Flex Ltd.",
+    "sector": "Technology - Electronic Components",
+    "ir_url": "https://investors.flex.com"
   },
   "FLGT": {
     "ir_url": "https://ir.fulgentgenetics.com/",
@@ -3757,11 +3652,6 @@
     "ir_url": "https://www.franco-nevada.com/investors",
     "name": "Franco-Nevada Corporation",
     "sector": "Materials - Gold Royalties & Streaming"
-  },
-  "FOLD": {
-    "ir_url": "https://ir.amicusrx.com",
-    "name": "Amicus Therapeutics Inc.",
-    "sector": "Healthcare - Biotechnology"
   },
   "FORM": {
     "ir_url": "https://www.formfactor.com/investors",
@@ -3928,11 +3818,6 @@
     "name": "Golub Capital BDC, Inc.",
     "sector": "Financial Services - BDC"
   },
-  "GBTC": {
-    "ir_url": "https://grayscale.com",
-    "name": "Grayscale Bitcoin Trust",
-    "sector": "Financial - Crypto ETF"
-  },
   "GBX": {
     "ir_url": "https://investors.gbrx.com",
     "name": "The Greenbrier Companies, Inc.",
@@ -3952,11 +3837,6 @@
     "ir_url": "https://www.godaddy.com/investors",
     "name": "GoDaddy Inc.",
     "sector": "Technology - Software - Infrastructure"
-  },
-  "GDEN": {
-    "ir_url": "https://www.goldenent.com/investors",
-    "name": "Golden Entertainment, Inc.",
-    "sector": "Consumer Cyclical - Resorts & Casinos"
   },
   "GDYN": {
     "ir_url": "https://www.griddynamics.com/investors",
@@ -4283,11 +4163,6 @@
     "name": "GitLab Inc.",
     "sector": "Technology - DevOps"
   },
-  "GTLS": {
-    "ir_url": "https://ir.chartindustries.com",
-    "name": "Chart Industries, Inc.",
-    "sector": "Industrials - Industrial Equipment"
-  },
   "GTN": {
     "ir_url": "https://www.gray.tv/investors",
     "name": "Gray Television, Inc.",
@@ -4333,11 +4208,6 @@
     "name": "Hafnia",
     "sector": "Energy"
   },
-  "HAIN": {
-    "ir_url": "https://www.hain.com/investors",
-    "name": "The Hain Celestial Group, Inc.",
-    "sector": "Consumer Defensive - Packaged Foods"
-  },
   "HAL": {
     "ir_url": "https://ir.halliburton.com",
     "name": "Halliburton Company",
@@ -4347,6 +4217,11 @@
     "ir_url": "https://investor.halozyme.com",
     "name": "Halozyme Therapeutics Inc.",
     "sector": "Healthcare - Biotechnology"
+  },
+  "HAPN": {
+    "name": "Happen Bank",
+    "sector": "Financial Services - Banking",
+    "ir_url": "https://ir.lendingclub.com"
   },
   "HAS": {
     "ir_url": "https://shop.hasbro.com/en-in/investors",
@@ -4543,11 +4418,6 @@
     "name": "Harley-Davidson, Inc.",
     "sector": "Consumer Discretionary - Motorcycles"
   },
-  "HOLX": {
-    "ir_url": "https://www.hologic.com/investors",
-    "name": "Hologic, Inc.",
-    "sector": "Healthcare - Medical Instruments & Supplies"
-  },
   "HOMB": {
     "ir_url": "https://www.homebancshares.com/investors",
     "name": "Home Bancshares, Inc. (Conway, AR)",
@@ -4558,6 +4428,11 @@
     "name": "Honeywell International Inc.",
     "sector": "Industrials - Conglomerate"
   },
+  "HONA": {
+    "name": "Honeywell Aerospace",
+    "sector": "Industrials - Aerospace & Defense",
+    "ir_url": ""
+  },
   "HOOD": {
     "ir_url": "https://investors.robinhood.com",
     "name": "Robinhood Markets Inc.",
@@ -4567,6 +4442,11 @@
     "ir_url": "https://www.ir-hopebancorp.com/investors",
     "name": "Hope Bancorp, Inc.",
     "sector": "Financial Services - Banks - Regional"
+  },
+  "HOS": {
+    "name": "Hornbeck Offshore / Helix",
+    "sector": "Energy - Oil & Gas Equipment & Services",
+    "ir_url": "https://www.helixesg.com/investors"
   },
   "HOV": {
     "ir_url": "https://www.khov.com/investors",
@@ -4623,11 +4503,6 @@
     "name": "Heritage Insurance Holdings, Inc.",
     "sector": "Financial Services - Insurance - Property & Casualty"
   },
-  "HRTX": {
-    "ir_url": "https://www.herontx.com/investors",
-    "name": "Heron Therapeutics, Inc.",
-    "sector": "Healthcare - Biotechnology"
-  },
   "HSIC": {
     "ir_url": "https://www.henryschein.com/investors",
     "name": "Henry Schein, Inc.",
@@ -4647,11 +4522,6 @@
     "ir_url": "https://www.thehersheycompany.com/investors.html",
     "name": "The Hershey Company",
     "sector": "Consumer Staples - Confectionery"
-  },
-  "HTBK": {
-    "ir_url": "https://www.heritagecommercecorp.com/investors",
-    "name": "Heritage Commerce Corp",
-    "sector": "Financial Services - Banks - Regional"
   },
   "HTGC": {
     "ir_url": "https://www.htgc.com/investors",
@@ -4743,6 +4613,11 @@
     "name": "Hyliion Holdings Corp.",
     "sector": "Consumer Discretionary - Electric Vehicles"
   },
+  "HZN": {
+    "name": "Bright Horizon Energy",
+    "sector": "Utilities - Regulated Electric",
+    "ir_url": "https://www.blackhillscorp.com/investors"
+  },
   "HZO": {
     "ir_url": "https://www.marinemax.com/investors",
     "name": "MarineMax, Inc.",
@@ -4772,11 +4647,6 @@
     "ir_url": "https://www.ibex.co/investors",
     "name": "IBEX Limited",
     "sector": "Technology - Information Technology Services"
-  },
-  "IBIT": {
-    "ir_url": "https://www.ishares.com",
-    "name": "iShares Bitcoin Trust ETF",
-    "sector": "Financial - Crypto ETF"
   },
   "IBKR": {
     "ir_url": "https://www.interactivebrokers.com/investors",
@@ -5213,11 +5083,6 @@
     "name": "JELD-WEN Holding, Inc.",
     "sector": "Industrials - Building Products & Equipment"
   },
-  "JHG": {
-    "ir_url": "https://www.janushenderson.com/investors",
-    "name": "Janus Henderson Group plc",
-    "sector": "Financial Services - Asset Management"
-  },
   "JJSF": {
     "ir_url": "https://www.jjsnack.com/investors",
     "name": "J&J Snack Foods Corp.",
@@ -5488,20 +5353,10 @@
     "name": "Kura Oncology, Inc.",
     "sector": "Healthcare - Biotechnology"
   },
-  "KVUE": {
-    "ir_url": "https://investors.kenvue.com",
-    "name": "Kenvue Inc.",
-    "sector": "Consumer Staples - Personal Care"
-  },
   "KVYO": {
     "ir_url": "https://www.klaviyo.com/investors",
     "name": "Klaviyo, Inc.",
     "sector": "Technology - Software - Application"
-  },
-  "KW": {
-    "ir_url": "https://www.kennedywilson.com/investors",
-    "name": "Kennedy-Wilson Holdings, Inc.",
-    "sector": "Real Estate - Real Estate Services"
   },
   "KWR": {
     "ir_url": "https://home.quakerhoughton.com/investors",
@@ -5568,16 +5423,6 @@
     "name": "LandBridge Company LLC",
     "sector": "Energy - Oil & Gas Equipment & Services"
   },
-  "LBRDA": {
-    "ir_url": "https://ir.libertybroadband.com",
-    "name": "Liberty Broadband Corporation Class A",
-    "sector": "Communication Services - Telecom"
-  },
-  "LBRDK": {
-    "ir_url": "https://ir.libertybroadband.com",
-    "name": "Liberty Broadband Corporation Class C",
-    "sector": "Communication Services - Telecom"
-  },
   "LBRT": {
     "ir_url": "https://www.libertyenergy.com/investors",
     "name": "Liberty Energy Inc.",
@@ -5628,11 +5473,6 @@
     "name": "Lear Corporation",
     "sector": "Consumer Cyclical - Auto Parts"
   },
-  "LEG": {
-    "ir_url": "https://www.leggett.com/investors",
-    "name": "Leggett & Platt, Incorporated",
-    "sector": "Consumer Cyclical - Furnishings, Fixtures & Appliances"
-  },
   "LEGH": {
     "ir_url": "https://www.legacyhousing.com/investors",
     "name": "Legacy Housing Corporation",
@@ -5647,11 +5487,6 @@
     "ir_url": "https://investors.lennar.com",
     "name": "Lennar Corporation",
     "sector": "Consumer Discretionary - Homebuilders"
-  },
-  "LESL": {
-    "ir_url": "https://lesliespool.com/investors",
-    "name": "Leslie's, Inc.",
-    "sector": "Consumer Cyclical - Specialty Retail"
   },
   "LEU": {
     "ir_url": "https://www.centrusenergy.com/investors/",
@@ -5818,11 +5653,6 @@
     "name": "Logitech International S.A.",
     "sector": "Technology - Computer Hardware"
   },
-  "LOOP": {
-    "ir_url": "https://www.loopindustries.com/investors",
-    "name": "Loop Industries, Inc.",
-    "sector": "Basic Materials - Specialty Chemicals"
-  },
   "LOPE": {
     "ir_url": "https://www.gce.com/investors",
     "name": "Grand Canyon Education, Inc.",
@@ -5902,11 +5732,6 @@
     "ir_url": "https://ir.lumen.com",
     "name": "Lumen Technologies Inc.",
     "sector": "Communication Services - Telecom"
-  },
-  "LUNA": {
-    "ir_url": "https://www.lunainc.com/investors",
-    "name": "Luna Innovations Incorporated",
-    "sector": "Technology - Scientific & Technical Instruments"
   },
   "LUNG": {
     "ir_url": "https://pulmonx.com/investors",
@@ -6003,11 +5828,6 @@
     "name": "Masco Corporation",
     "sector": "Industrials - Building Products & Equipment"
   },
-  "MASI": {
-    "ir_url": "https://www.masimo.com/investors",
-    "name": "Masimo Corporation",
-    "sector": "Healthcare - Medical Devices"
-  },
   "MAT": {
     "ir_url": "https://www.mattel.com/investors",
     "name": "Mattel, Inc.",
@@ -6032,11 +5852,6 @@
     "ir_url": "https://www.mediaalpha.com/investors",
     "name": "MediaAlpha, Inc.",
     "sector": "Communication Services - Internet Content & Information"
-  },
-  "MAXN": {
-    "ir_url": "https://www.maxeon.com/investors",
-    "name": "Maxeon Solar Technologies, Ltd.",
-    "sector": "Technology - Solar"
   },
   "MBC": {
     "ir_url": "https://www.masterbrand.com/investors",
@@ -6103,11 +5918,6 @@
     "name": "Monarch Casino & Resort, Inc.",
     "sector": "Consumer Cyclical - Resorts & Casinos"
   },
-  "MCW": {
-    "ir_url": "https://www.mistercarwash.com/investors",
-    "name": "Mister Car Wash, Inc.",
-    "sector": "Consumer Cyclical - Auto & Truck Dealerships"
-  },
   "MCY": {
     "ir_url": "https://www.mercuryinsurance.com/investors",
     "name": "Mercury General Corporation",
@@ -6172,11 +5982,6 @@
     "ir_url": "https://investor.mercadolibre.com",
     "name": "MercadoLibre Inc.",
     "sector": "Consumer Discretionary - E-Commerce"
-  },
-  "MERC": {
-    "ir_url": "https://investors.mercerint.com",
-    "name": "Mercer International Inc.",
-    "sector": "Materials - Pulp & Paper"
   },
   "MET": {
     "ir_url": "https://investor.metlife.com",
@@ -6302,11 +6107,6 @@
     "ir_url": "https://www.melco-resorts.com/investors",
     "name": "Melco Resorts & Entertainment Limited",
     "sector": "Consumer Cyclical - Resorts & Casinos"
-  },
-  "MLEC": {
-    "ir_url": "https://moolecscience.com/investors/",
-    "name": "Moolec Science",
-    "sector": "Biotechnology"
   },
   "MLI": {
     "ir_url": "https://www.muellerindustries.com/investors",
@@ -6438,25 +6238,20 @@
     "name": "Marqeta Inc.",
     "sector": "Technology - Payments"
   },
-  "MRCY": {
-    "ir_url": "https://www.mrcy.com/investors",
-    "name": "Mercury Systems, Inc.",
-    "sector": "Industrials - Aerospace & Defense"
-  },
   "MRAM": {
     "ir_url": "https://ir.everspin.com",
     "name": "Everspin Technologies Inc.",
     "sector": "Technology - Semiconductors"
   },
+  "MRCY": {
+    "ir_url": "https://www.mrcy.com/investors",
+    "name": "Mercury Systems, Inc.",
+    "sector": "Industrials - Aerospace & Defense"
+  },
   "MRK": {
     "ir_url": "https://www.merck.com/investor-relations/",
     "name": "Merck & Co. Inc.",
     "sector": "Healthcare - Pharmaceuticals"
-  },
-  "MRM": {
-    "ir_url": "https://medirom.co.jp/investors",
-    "name": "MEDIROM Healthcare Technologies Inc.",
-    "sector": "Consumer Cyclical - Personal Services"
   },
   "MRNA": {
     "ir_url": "https://investors.modernatx.com",
@@ -6517,6 +6312,16 @@
     "ir_url": "https://www.msgentertainment.com/investors",
     "name": "Madison Square Garden Entertainment Corp.",
     "sector": "Consumer Cyclical - Leisure"
+  },
+  "MSGK": {
+    "name": "MSG Knickerbockers",
+    "sector": "Communication Services - Entertainment",
+    "ir_url": "https://www.msgsports.com/investors"
+  },
+  "MSGR": {
+    "name": "MSG Rangers",
+    "sector": "Communication Services - Entertainment",
+    "ir_url": "https://www.msgsports.com/investors"
   },
   "MSGS": {
     "ir_url": "https://www.msgsports.com/investors",
@@ -6678,6 +6483,11 @@
     "name": "MYR Group Inc.",
     "sector": "Industrials - Engineering & Construction"
   },
+  "MZTI": {
+    "name": "The Marzetti Company",
+    "sector": "Consumer Defensive - Packaged Foods",
+    "ir_url": "https://www.lancastercolony.com/investors"
+  },
   "NABL": {
     "ir_url": "https://www.n-able.com/investors",
     "name": "N-able, Inc.",
@@ -6687,11 +6497,6 @@
     "ir_url": "https://www.nat.bm/investor-relations",
     "name": "Nordic American Tankers Limited",
     "sector": "Industrials - Crude Tankers"
-  },
-  "NATH": {
-    "ir_url": "https://www.nathansfamous.com/investors",
-    "name": "Nathan's Famous, Inc.",
-    "sector": "Consumer Cyclical - Restaurants"
   },
   "NATR": {
     "ir_url": "https://www.naturessunshine.com/investors",
@@ -6748,11 +6553,6 @@
     "name": "nCino, Inc.",
     "sector": "Technology - Software - Application"
   },
-  "NCSM": {
-    "ir_url": "https://www.ncsmultistage.com/investors",
-    "name": "NCS Multistage Holdings, Inc.",
-    "sector": "Energy - Oil & Gas Equipment & Services"
-  },
   "NDAQ": {
     "ir_url": "https://www.nasdaq.com/investors",
     "name": "Nasdaq, Inc.",
@@ -6788,11 +6588,6 @@
     "name": "Neogen Corporation",
     "sector": "Healthcare - Diagnostics & Research"
   },
-  "NEON": {
-    "ir_url": "https://neonode.com/investors",
-    "name": "Neonode Inc.",
-    "sector": "Technology - Electronic Components"
-  },
   "NESR": {
     "ir_url": "https://www.nesr.com/investors",
     "name": "National Energy Services Reunited Corp.",
@@ -6822,11 +6617,6 @@
     "ir_url": "https://www.next-decade.com/investors",
     "name": "NextDecade Corporation",
     "sector": "Energy - Oil & Gas Equipment & Services"
-  },
-  "NFBK": {
-    "ir_url": "https://ir.enorthfield.com/investors",
-    "name": "Northfield Bancorp, Inc. (Staten Island, NY)",
-    "sector": "Financial Services - Banks - Regional"
   },
   "NFE": {
     "ir_url": "https://www.newfortressenergy.com/investors",
@@ -6948,11 +6738,6 @@
     "name": "NNN REIT, Inc.",
     "sector": "Real Estate - REIT - Retail"
   },
-  "NNOX": {
-    "ir_url": "https://investors.nanox.vision",
-    "name": "Nano-X Imaging Ltd.",
-    "sector": "Healthcare - Medical Imaging"
-  },
   "NOC": {
     "ir_url": "https://investor.northropgrumman.com",
     "name": "Northrop Grumman Corporation",
@@ -7027,11 +6812,6 @@
     "ir_url": "https://www.nurixtx.com/investors",
     "name": "Nurix Therapeutics, Inc.",
     "sector": "Healthcare - Biotechnology"
-  },
-  "NSA": {
-    "ir_url": "https://www.nationalstorageaffiliates.com/investors",
-    "name": "National Storage Affiliates Trust",
-    "sector": "Real Estate - REIT - Industrial"
   },
   "NSC": {
     "ir_url": "https://norfolksouthern.com/investors",
@@ -7182,11 +6962,6 @@
     "ir_url": "https://www.northwest.bank/investors",
     "name": "Northwest Bancshares, Inc.",
     "sector": "Financial Services - Banks - Regional"
-  },
-  "NWE": {
-    "ir_url": "https://www.northwesternenergy.com/investors",
-    "name": "NorthWestern Energy Group, Inc.",
-    "sector": "Utilities - Utilities - Regulated Electric"
   },
   "NWFL": {
     "ir_url": "https://wayne.bank/investors",
@@ -7443,6 +7218,11 @@
     "name": "On Holding AG",
     "sector": "Consumer Discretionary - Athletic Footwear"
   },
+  "ONT": {
+    "name": "Onterris Inc.",
+    "sector": "Industrials - Environmental Services",
+    "ir_url": "https://www.montrose-env.com/investors"
+  },
   "ONTO": {
     "ir_url": "https://www.ontoinnovation.com/investors",
     "name": "Onto Innovation Inc.",
@@ -7512,11 +7292,6 @@
     "ir_url": "https://www.oricpharma.com/investors",
     "name": "ORIC Pharmaceuticals, Inc.",
     "sector": "Healthcare - Biotechnology"
-  },
-  "ORLA": {
-    "ir_url": "https://www.orlamining.com/investors",
-    "name": "Orla Mining Ltd.",
-    "sector": "Basic Materials - Gold"
   },
   "ORLY": {
     "ir_url": "https://corporate.oreillyauto.com/investor-relations",
@@ -7617,6 +7392,11 @@
     "ir_url": "https://www.ozk.com/investors",
     "name": "Bank OZK",
     "sector": "Financial Services - Banks - Regional"
+  },
+  "P": {
+    "name": "Everpure, Inc.",
+    "sector": "Technology - Computer Hardware",
+    "ir_url": "https://investor.purestorage.com"
   },
   "PAA": {
     "ir_url": "https://www.plains.com/investors",
@@ -7768,11 +7548,6 @@
     "name": "Procore Technologies, Inc.",
     "sector": "Technology - Software - Application"
   },
-  "PCRX": {
-    "ir_url": "https://investor.pacira.com",
-    "name": "Pacira BioSciences Inc.",
-    "sector": "Healthcare - Biotechnology"
-  },
   "PCTY": {
     "ir_url": "https://investors.paylocity.com",
     "name": "Paylocity Holding Corporation",
@@ -7913,11 +7688,6 @@
     "name": "Dave & Buster's Entertainment, Inc.",
     "sector": "Consumer Discretionary - Entertainment"
   },
-  "PLCE": {
-    "ir_url": "https://corporate.childrensplace.com/investor-relations",
-    "name": "The Children's Place, Inc.",
-    "sector": "Consumer Discretionary - Children's Apparel"
-  },
   "PLD": {
     "ir_url": "https://ir.prologis.com",
     "name": "Prologis Inc.",
@@ -8022,6 +7792,11 @@
     "ir_url": "https://investors.pplweb.com",
     "name": "PPL Corporation",
     "sector": "Utilities - Electric"
+  },
+  "PPLI": {
+    "name": "People Inc.",
+    "sector": "Communication Services - Internet",
+    "ir_url": "https://ir.iac.com"
   },
   "PR": {
     "ir_url": "https://ir.permianres.com",
@@ -8170,11 +7945,6 @@
     "name": "Qualys Inc.",
     "sector": "Technology - Cybersecurity"
   },
-  "QRVO": {
-    "ir_url": "https://investors.qorvo.com",
-    "name": "Qorvo Inc.",
-    "sector": "Technology - Semiconductors"
-  },
   "QS": {
     "ir_url": "https://ir.quantumscape.com",
     "name": "QuantumScape Corporation",
@@ -8199,11 +7969,6 @@
     "ir_url": "https://www.freightcaramerica.com/investor-relations",
     "name": "FreightCar America, Inc.",
     "sector": "Industrials - Railcar Manufacturing"
-  },
-  "RAMP": {
-    "ir_url": "https://investors.liveramp.com",
-    "name": "LiveRamp Holdings, Inc.",
-    "sector": "Technology - Data Connectivity"
   },
   "RARE": {
     "ir_url": "https://investor.ultragenyx.com",
@@ -8400,11 +8165,6 @@
     "name": "Rockwell Automation Inc.",
     "sector": "Industrials - Industrial Automation"
   },
-  "ROKU": {
-    "ir_url": "https://ir.roku.com",
-    "name": "Roku Inc.",
-    "sector": "Communication Services - Streaming"
-  },
   "ROL": {
     "ir_url": "https://www.rollins.com/investors",
     "name": "Rollins, Inc.",
@@ -8586,11 +8346,6 @@
     "name": "Starbucks Corporation",
     "sector": "Consumer Discretionary - Restaurants"
   },
-  "SCHD": {
-    "ir_url": "https://www.schwabassetmanagement.com/products/schd",
-    "name": "Schwab U.S. Dividend Equity ETF",
-    "sector": "ETF - Dividend"
-  },
   "SCHW": {
     "ir_url": "https://www.aboutschwab.com/investor-relations",
     "name": "The Charles Schwab Corporation",
@@ -8615,11 +8370,6 @@
     "ir_url": "https://investors.solaredge.com",
     "name": "SolarEdge Technologies Inc.",
     "sector": "Technology - Solar"
-  },
-  "SEE": {
-    "ir_url": "https://investors.sealedair.com",
-    "name": "Sealed Air Corporation",
-    "sector": "Materials - Packaging"
   },
   "SEIC": {
     "ir_url": "https://seic.com/investor-relations",
@@ -8666,6 +8416,11 @@
     "name": "Shoals Technologies Group, Inc.",
     "sector": "Industrials - Electrical Balance of Systems"
   },
+  "SHOE": {
+    "name": "Shoe Station Group, Inc.",
+    "sector": "Consumer Cyclical - Apparel Retail",
+    "ir_url": "https://investors.shoecarnival.com/"
+  },
   "SHOO": {
     "ir_url": "https://investors.stevemadden.com",
     "name": "Steven Madden, Ltd.",
@@ -8710,6 +8465,11 @@
     "ir_url": "https://www.sktelecom.com/en/investors/main.do",
     "name": "SK Telecom",
     "sector": "Communication Services"
+  },
+  "SKYD": {
+    "name": "Skydance Corporation",
+    "sector": "Communication Services - Entertainment",
+    "ir_url": "https://ir.paramountskydance.com"
   },
   "SLB": {
     "ir_url": "https://investorcenter.slb.com",
@@ -8892,11 +8652,6 @@
     "name": "SPX Technologies, Inc.",
     "sector": "Industrials - HVAC & Detection"
   },
-  "SPY": {
-    "ir_url": "https://www.ssga.com",
-    "name": "SPDR S&P 500 ETF",
-    "sector": "Index Fund"
-  },
   "SR": {
     "ir_url": "https://investors.spireenergy.com",
     "name": "Spire Inc.",
@@ -8936,11 +8691,6 @@
     "ir_url": "https://investors.steris.com",
     "name": "Steris plc",
     "sector": "Healthcare - Medical Equipment"
-  },
-  "STEM": {
-    "ir_url": "https://investors.stem.com",
-    "name": "Stem Inc.",
-    "sector": "Technology - Energy Storage"
   },
   "STEP": {
     "ir_url": "https://investors.stepstonegroup.com",
@@ -9172,11 +8922,6 @@
     "ir_url": "https://ir.tgtherapeutics.com",
     "name": "TG Therapeutics Inc.",
     "sector": "Healthcare - Biotechnology"
-  },
-  "THR": {
-    "ir_url": "https://ir.thermon.com/",
-    "name": "Thermon Group Holdings, Inc.",
-    "sector": "Industrials - Process Heating"
   },
   "TIGR": {
     "ir_url": "https://ir.itiger.com",
@@ -9414,15 +9159,15 @@
     "name": "Twilio Inc.",
     "sector": "Technology - Communications Platform"
   },
-  "TWO": {
-    "ir_url": "https://investors.twoharborsinvestment.com",
-    "name": "Two Harbors Investment Corp.",
-    "sector": "Financial Services - Mortgage REIT"
-  },
   "TWST": {
     "ir_url": "https://investors.twistbioscience.com",
     "name": "Twist Bioscience Corporation",
     "sector": "Healthcare - Synthetic Biology"
+  },
+  "TXCP": {
+    "name": "Texas Capital Bancshares Inc.",
+    "sector": "Financial Services - Banking",
+    "ir_url": "https://ir.texascapitalbank.com"
   },
   "TXN": {
     "ir_url": "https://investor.ti.com",
@@ -9654,6 +9399,11 @@
     "name": "Vulcan Materials Company",
     "sector": "Materials - Construction Aggregates"
   },
+  "VMRK": {
+    "name": "Vivmark Residential",
+    "sector": "Real Estate - REIT - Residential",
+    "ir_url": "https://investors.avalonbay.com"
+  },
   "VNDA": {
     "ir_url": "https://ir.vandapharma.com",
     "name": "Vanda Pharmaceuticals Inc.",
@@ -9719,6 +9469,11 @@
     "name": "Vistra Corp.",
     "sector": "Utilities - Utilities - Independent Power Producers"
   },
+  "VSXY": {
+    "name": "Victoria's Secret & Co.",
+    "sector": "Consumer Cyclical - Apparel Retail",
+    "ir_url": "https://investors.victoriassecretandco.com"
+  },
   "VTOL": {
     "ir_url": "https://investors.bristowgroup.com",
     "name": "Bristow Group Inc.",
@@ -9734,10 +9489,10 @@
     "name": "Viatris Inc.",
     "sector": "Healthcare - Pharmaceuticals"
   },
-  "VXRT": {
-    "ir_url": "https://investors.vaxart.com",
-    "name": "Vaxart Inc.",
-    "sector": "Healthcare - Biotechnology"
+  "VYLR": {
+    "name": "Vylor",
+    "sector": "Industrials",
+    "ir_url": ""
   },
   "VZ": {
     "ir_url": "https://www.verizon.com/about/investors",
@@ -9763,11 +9518,6 @@
     "ir_url": "https://www.waters.com/investors",
     "name": "Waters Corporation",
     "sector": "Healthcare - Diagnostics & Research"
-  },
-  "WBD": {
-    "ir_url": "https://ir.wbd.com",
-    "name": "Warner Bros. Discovery Inc.",
-    "sector": "Communication Services - Media"
   },
   "WCC": {
     "ir_url": "https://investors.wesco.com",
