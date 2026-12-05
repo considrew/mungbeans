@@ -8,10 +8,10 @@ ticker: "GASS"
 verdict: "deep-value"
 verdict_label: "Deep Value (w/ Governance Discount)"
 pct_below_200wma: "0"
-performance_since: "-15.4%"
+performance_since: "-16.3%"
 performance_price_at_publish: "$8.24"
-performance_price_current: "$6.97"
-performance_as_of: "2026-12-01"
+performance_price_current: "$6.90"
+performance_as_of: "2026-12-05"
 ---
 
 *A mungbeans.io forensic deep-dive — February 22, 2026*

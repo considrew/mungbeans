@@ -8,10 +8,10 @@ ticker: "GOOGL"
 verdict: "wait"
 verdict_label: "Wait for Better Entry"
 pct_below_200wma: "0"
-performance_since: "-24.9%"
+performance_since: "-28.1%"
 performance_price_at_publish: "$396.78"
-performance_price_current: "$298.12"
-performance_as_of: "2026-12-01"
+performance_price_current: "$285.39"
+performance_as_of: "2026-12-05"
 ---
 
 ## The Setup

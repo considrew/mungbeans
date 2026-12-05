@@ -10,9 +10,9 @@ ticker_b: "SRAD"
 verdict: "speculative-buy"
 verdict_label: "Buy — the platform is further along than the stock price reflects"
 performance_price_at_publish: "$5.83"
-performance_since: "-3.8%"
-performance_price_current: "$5.61"
-performance_as_of: "2026-12-01"
+performance_since: "-1.9%"
+performance_price_current: "$5.72"
+performance_as_of: "2026-12-05"
 ---
 
 ## Why This Takes A Full Read

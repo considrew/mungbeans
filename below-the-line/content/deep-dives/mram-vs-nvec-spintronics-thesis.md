@@ -9,11 +9,11 @@ ticker_b: "MRAM"
 verdict: "mixed"
 verdict_label: "NVEC: Wait / MRAM: Speculative"
 pct_below_200wma: "0"
-performance_since: "-8.4%"
+performance_since: "-9.3%"
 performance_price_at_publish: "$89.74"
-performance_price_current: "$82.20"
+performance_price_current: "$81.37"
 performance_price_at_publish_b: "$33.68"
-performance_as_of: "2026-12-01"
+performance_as_of: "2026-12-05"
 ---
 
 ## Why These Two Together

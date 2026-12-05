@@ -10,9 +10,9 @@ ticker_b: "AMD"
 verdict: "wait"
 verdict_label: "Wait — fairly priced for a normal chip cycle; buy on a clean 10-Q or under $100"
 performance_price_at_publish: "$125.53"
-performance_since: "+25.7%"
-performance_price_current: "$157.84"
-performance_as_of: "2026-12-01"
+performance_since: "+10.6%"
+performance_price_current: "$138.81"
+performance_as_of: "2026-12-05"
 ---
 
 The full deep dive lives at [/deep-dives/nvda/](/deep-dives/nvda/).

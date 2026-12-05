@@ -12,11 +12,11 @@ verdict_label: "DPZ wins"
 performance_price_at_publish: "$337.77"
 performance_price_at_publish_b: "$140.35"
 performance_price_at_publish_c: "$8.25"
-performance_since: "+4.4%"
-performance_price_current: "$352.62"
-performance_as_of: "2026-12-01"
+performance_since: "+5.9%"
+performance_price_current: "$357.70"
+performance_as_of: "2026-12-05"
 performance_since_b: "+10.6%"
-performance_price_current_b: "$155.21"
+performance_price_current_b: "$155.25"
 ---
 
 ## The Premise
