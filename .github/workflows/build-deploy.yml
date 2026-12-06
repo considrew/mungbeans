@@ -71,7 +71,9 @@ jobs:
 
       - name: Update deep-dive performance data
         continue-on-error: true
-        run: python scripts/update_deep_dive_performance.py
+        run: |
+          cd below-the-line
+          python scripts/update_deep_dive_performance.py
 
       - name: Commit and push updated stock data
         run: |

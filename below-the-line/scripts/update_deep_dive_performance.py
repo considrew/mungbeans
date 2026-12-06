@@ -15,10 +15,10 @@ import sys
 from datetime import datetime
 from pathlib import Path
 
-# Paths relative to this script's location (repo_root/scripts/)
-REPO_ROOT = Path(__file__).parent.parent
-CONTENT_DIR = REPO_ROOT / "below-the-line" / "content" / "deep-dives"
-STOCKS_JSON = REPO_ROOT / "below-the-line" / "assets" / "data" / "stocks.json"
+# Paths relative to this script's location (below-the-line/scripts/)
+SITE_ROOT = Path(__file__).parent.parent
+CONTENT_DIR = SITE_ROOT / "content" / "deep-dives"
+STOCKS_JSON = SITE_ROOT / "assets" / "data" / "stocks.json"
 
 
 def load_price_cache() -> dict[str, tuple[float, str]]:
