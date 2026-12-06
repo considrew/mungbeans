@@ -28,3 +28,6 @@ email-preview.html
 
 # Weekly deep dive scratch (candidates, dossier, meta)
 .deep-dive/
+
+# Internal Quant Test Bed outputs (strictly local, never publish)
+below-the-line/data/quant/

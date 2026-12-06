@@ -2,7 +2,7 @@
   "name": "mungbeans-functions",
   "private": true,
   "scripts": {
-    "admin": "cd tools/admin && npm install --silent && node server.js"
+    "admin": "cd tools/admin && (test -d node_modules/js-yaml || npm install --silent || true) && node server.js"
   },
   "dependencies": {
     "@netlify/blobs": "^8.0.0",

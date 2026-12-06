@@ -8,3 +8,6 @@ static/graphics/bean-score-dashboard.html
 
 # Patent bulk data — too large for GitHub (rebuild locally with patent_data_downloader.py)
 data/patent_bulk/
+
+# Internal Quant Test Bed outputs (strictly local, never publish)
+data/quant/

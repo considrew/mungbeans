@@ -19,13 +19,24 @@ const http = require('http');
 const fs = require('fs');
 const path = require('path');
 const { execFile } = require('child_process');
-const yaml = require('js-yaml');
+let yaml = null;
+try {
+  yaml = require('js-yaml');
+} catch (_) {
+  yaml = null;
+}
 
 // ---- Paths -----------------------------------------------------------------
 const HUGO_ROOT = path.resolve(__dirname, '..', '..'); // below-the-line/
 const DATA_DIR = path.join(HUGO_ROOT, 'data');
 const POSITIONS_DIR = path.join(DATA_DIR, 'positions');
 const CASH_FILE = path.join(DATA_DIR, 'cash.yml');
+const QUANT_DIR = path.join(DATA_DIR, 'quant');
+const QUANT_SIGNALS_FILE = path.join(QUANT_DIR, 'signals_latest.json');
+const QUANT_BACKTEST_FILE = path.join(QUANT_DIR, 'backtest_latest.json');
+const QUANT_GATE_FILE = path.join(QUANT_DIR, 'gate_state.json');
+const QUANT_GATE_LOG = path.join(QUANT_DIR, 'gate_log.jsonl');
+const QUANT_SCRIPTS_DIR = path.join(HUGO_ROOT, 'scripts', 'quant');
 const INDEX_FILE = path.join(__dirname, 'index.html');
 
 const PORT = process.env.ADMIN_PORT ? Number(process.env.ADMIN_PORT) : 8088;
@@ -55,6 +66,9 @@ function num(v) {
 }
 
 function dumpYaml(obj) {
+  if (!yaml) {
+    throw new Error('js-yaml not installed. Run: cd below-the-line/tools/admin && npm install');
+  }
   // lineWidth -1 keeps theses/notes from getting hard-wrapped; insertion order
   // is preserved (sortKeys false), multiline strings become block scalars.
   return yaml.dump(obj, { lineWidth: -1, noRefs: true, sortKeys: false });
@@ -62,8 +76,17 @@ function dumpYaml(obj) {
 
 function readPosition(file) {
   try {
-    const doc = yaml.load(fs.readFileSync(file, 'utf8'));
-    return doc && typeof doc === 'object' ? doc : null;
+    const raw = fs.readFileSync(file, 'utf8');
+    if (yaml) {
+      const doc = yaml.load(raw);
+      return doc && typeof doc === 'object' ? doc : null;
+    }
+    const out = { id: path.basename(file, '.yml'), events: [] };
+    for (const key of ['id', 'asset_type', 'ticker', 'status', 'verdict', 'article']) {
+      const m = raw.match(new RegExp(`^${key}:\\s*["']?([^"'\\n]+)["']?\\s*$`, 'm'));
+      if (m) out[key] = m[1].trim();
+    }
+    return out;
   } catch (e) {
     return { _parse_error: e.message, id: path.basename(file, '.yml') };
   }
@@ -85,6 +108,7 @@ function listPositions() {
 
 function readCash() {
   if (!fs.existsSync(CASH_FILE)) return { balances: [] };
+  if (!yaml) return { balances: [], _note: 'Install js-yaml to edit cash.yml' };
   try {
     const doc = yaml.load(fs.readFileSync(CASH_FILE, 'utf8'));
     if (doc && Array.isArray(doc.balances)) return doc;
@@ -285,6 +309,69 @@ function handleCommit(body, send) {
   });
 }
 
+// ---- Quant Test Bed (strictly local, gitignored under data/quant/) ---------
+function readJsonSafe(file) {
+  if (!fs.existsSync(file)) return null;
+  try {
+    return JSON.parse(fs.readFileSync(file, 'utf8'));
+  } catch (e) {
+    return { _parse_error: e.message };
+  }
+}
+
+function runPythonScript(scriptName, args = []) {
+  return new Promise((resolve, reject) => {
+    const fp = path.join(QUANT_SCRIPTS_DIR, scriptName);
+    execFile('python3', [fp, ...args], { cwd: HUGO_ROOT, timeout: 60000 }, (err, stdout, stderr) => {
+      if (err) return reject(new Error((stderr || stdout || err.message).trim()));
+      resolve({ stdout: (stdout || '').trim(), stderr: (stderr || '').trim() });
+    });
+  });
+}
+
+async function handleQuantGate(body, send) {
+  fs.mkdirSync(QUANT_DIR, { recursive: true });
+  const prev = readJsonSafe(QUANT_GATE_FILE) || {
+    mode: 'PAPER_ONLY',
+    global_buy_pause: false,
+    manual_blocks: [],
+  };
+  const validModes = ['PAPER_ONLY', 'PAUSED', 'ARMED_ALERTS'];
+  const next = {
+    mode: validModes.includes(body.mode) ? body.mode : prev.mode,
+    global_buy_pause: body.global_buy_pause !== undefined ? Boolean(body.global_buy_pause) : Boolean(prev.global_buy_pause),
+    manual_blocks: Array.isArray(body.manual_blocks)
+      ? body.manual_blocks.map((t) => String(t).trim().toUpperCase()).filter(Boolean)
+      : (prev.manual_blocks || []),
+    updated_at: new Date().toISOString(),
+    note: isBlank(body.note) ? (prev.note || '') : String(body.note).slice(0, 240),
+  };
+  fs.writeFileSync(QUANT_GATE_FILE, JSON.stringify(next, null, 2), 'utf8');
+  fs.appendFileSync(QUANT_GATE_LOG, JSON.stringify({ ts: next.updated_at, prev, next }) + '\n', 'utf8');
+  try {
+    await runPythonScript('evaluate_flags.py');
+  } catch (e) {
+    return send(500, { ok: false, errors: ['Gate saved, but evaluate_flags.py failed: ' + e.message], gate: next });
+  }
+  return send(200, { ok: true, gate: next, signals: readJsonSafe(QUANT_SIGNALS_FILE) });
+}
+
+async function handleQuantRefresh(body, send) {
+  try {
+    const bOut = await runPythonScript('run_backtest.py');
+    const eArgs = body && body.live_macro ? ['--live-macro'] : [];
+    const eOut = await runPythonScript('evaluate_flags.py', eArgs);
+    return send(200, {
+      ok: true,
+      log: [bOut.stdout, eOut.stdout].filter(Boolean).join('\n'),
+      signals: readJsonSafe(QUANT_SIGNALS_FILE),
+      backtest: readJsonSafe(QUANT_BACKTEST_FILE),
+    });
+  } catch (e) {
+    return send(500, { ok: false, errors: [e.message] });
+  }
+}
+
 // ---- HTTP plumbing ---------------------------------------------------------
 function sendJson(res, code, obj) {
   const body = JSON.stringify(obj);
@@ -345,6 +432,24 @@ const server = http.createServer(async (req, res) => {
     if (req.method === 'POST' && url.pathname === '/api/commit') {
       const body = await readBody(req);
       return handleCommit(body, send);
+    }
+
+    if (req.method === 'GET' && url.pathname === '/api/quant/signals') {
+      return send(200, { ok: true, signals: readJsonSafe(QUANT_SIGNALS_FILE) });
+    }
+
+    if (req.method === 'GET' && url.pathname === '/api/quant/backtest') {
+      return send(200, { ok: true, backtest: readJsonSafe(QUANT_BACKTEST_FILE) });
+    }
+
+    if (req.method === 'POST' && url.pathname === '/api/quant/gate') {
+      const body = await readBody(req);
+      return await handleQuantGate(body, send);
+    }
+
+    if (req.method === 'POST' && url.pathname === '/api/quant/refresh') {
+      const body = await readBody(req);
+      return await handleQuantRefresh(body, send);
     }
 
     send(404, { ok: false, errors: ['not found'] });

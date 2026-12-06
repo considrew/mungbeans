@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>The Book — authoring</title>
+<title>mungbeans — Quant Test Bed</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -97,16 +97,46 @@
   .commitbar { border-top:1px solid var(--line); margin-top:28px; padding-top:18px; }
   hr.sep { border:none; border-top:1px solid var(--line); margin:22px 0; }
   .hide { display:none !important; }
-  @media (max-width:760px){ .wrap{ grid-template-columns:1fr; } .side{ border-right:none; border-bottom:1px solid var(--line); } .row,.row3{ grid-template-columns:1fr; } }
+  .tabs { margin-left:auto; display:flex; gap:8px; }
+  .tabbtn { background:transparent; border:1px solid var(--line); color:var(--ink-dim); border-radius:6px;
+            padding:6px 12px; cursor:pointer; font-family:var(--mono); font-size:12px; }
+  .tabbtn.active { background:var(--bg-card-2); color:var(--ink); border-color:var(--bench); }
+  .qwrap { padding:22px 26px; max-width:1280px; margin:0 auto; }
+  .qbar { display:flex; flex-wrap:wrap; gap:12px; align-items:center; background:var(--bg-card);
+          border:1px solid var(--line); border-radius:8px; padding:14px 16px; margin-bottom:18px; font-family:var(--mono); font-size:12px; }
+  .qbar .pill { padding:3px 8px; border-radius:4px; border:1px solid var(--line); }
+  .qbar .pill.ok { color:var(--gain); border-color:#3c4a30; }
+  .qbar .pill.warn { color:var(--trim); border-color:#5a4520; }
+  .qbar .pill.stop { color:var(--loss); border-color:#5a2c24; }
+  .qcounts { display:grid; grid-template-columns:repeat(6, 1fr); gap:10px; margin-bottom:18px; }
+  .qcard { background:var(--bg-card); border:1px solid var(--line); border-radius:6px; padding:10px 12px; cursor:pointer; font-family:var(--mono); }
+  .qcard:hover, .qcard.active { border-color:var(--bench); background:var(--bg-card-2); }
+  .qcard .k { font-size:10px; color:var(--ink-faint); text-transform:uppercase; letter-spacing:.08em; }
+  .qcard .v { font-size:20px; font-weight:600; margin-top:4px; }
+  .qtable { width:100%; border-collapse:collapse; font-family:var(--mono); font-size:12px; margin-bottom:24px; }
+  .qtable th { text-align:left; font-size:10px; text-transform:uppercase; letter-spacing:.08em; color:var(--ink-dim);
+               border-bottom:1px solid var(--line); padding:8px 8px; }
+  .qtable td { border-bottom:1px solid var(--line); padding:8px 8px; vertical-align:top; }
+  .f-STRONG_BUY { color:#8fbf6f; font-weight:600; }
+  .f-BUY { color:#a8d08d; }
+  .f-HOLD { color:#c9a24a; }
+  .f-TRIM { color:#d4a24a; }
+  .f-SELL { color:#c2604f; font-weight:600; }
+  .f-BLOCKED { color:#8b8170; }
+  @media (max-width:760px){ .wrap{ grid-template-columns:1fr; } .side{ border-right:none; border-bottom:1px solid var(--line); } .row,.row3{ grid-template-columns:1fr; } .qcounts{ grid-template-columns:repeat(3,1fr); } }
 </style>
 </head>
 <body>
 <header>
-  <h1>The Book</h1>
-  <span class="sub">position authoring · local · writes <span id="dataDir">data/</span></span>
+  <h1>Quant Test Bed</h1>
+  <span class="sub">local admin · <span id="dataDir">data/</span></span>
+  <div class="tabs">
+    <button class="tabbtn active" id="tabQuant">Quant Test Bed</button>
+    <button class="tabbtn" id="tabBook">Book Archive</button>
+  </div>
 </header>
 
-<div class="wrap">
+<div class="wrap hide" id="bookView">
   <aside class="side">
     <h2>Positions</h2>
     <ul class="plist" id="plist"></ul>
@@ -250,6 +280,38 @@
     </div>
   </main>
 </div>
+
+<section class="qwrap" id="quantView">
+  <div class="qbar" id="qGateBar">
+    <span>Loading local Quant Test Bed…</span>
+  </div>
+  <div id="qMsg" class="msg"></div>
+
+  <div class="qcounts" id="qCounts"></div>
+
+  <h2 id="qTableTitle">Actionable Signals</h2>
+  <table class="qtable">
+    <thead>
+      <tr>
+        <th>Ticker</th><th>Flag</th><th>Comp</th><th>Bean σ</th><th>200WMA</th>
+        <th>Stack</th><th>Accruals</th><th>Slippage</th><th>Forecast</th><th>Gates / Rationale</th>
+      </tr>
+    </thead>
+    <tbody id="qSignalsBody"></tbody>
+  </table>
+
+  <h2>Walk-Forward Out-of-Sample Ablation (Entry Lag 1w · Net of Slippage)</h2>
+  <table class="qtable">
+    <thead>
+      <tr>
+        <th>Sleeve</th><th>4w N</th><th>4w Win%</th><th>4w Net%</th><th>4w vs SPY</th>
+        <th>13w N</th><th>13w Win%</th><th>13w Net%</th><th>13w CVaR10</th>
+      </tr>
+    </thead>
+    <tbody id="qBacktestBody"></tbody>
+  </table>
+  <p class="hint" id="qCaveat"></p>
+</section>
 
 <script>
 'use strict';
@@ -472,7 +534,145 @@ $('cashSaveBtn').addEventListener('click', saveCash);
 $('cashCancelBtn').addEventListener('click', showPositionForm);
 $('commitBtn').addEventListener('click', commit);
 
+// ---- Quant Test Bed UI (local only) ----------------------------------------
+let Q_SIGNALS = null;
+let Q_BACKTEST = null;
+let Q_BUCKET = 'top_strong_buys';
+
+function fmt(v, suffix = '') {
+  if (v === null || v === undefined || Number.isNaN(v)) return '—';
+  return `${v}${suffix}`;
+}
+
+function renderQuant() {
+  const bar = $('qGateBar');
+  if (!Q_SIGNALS) {
+    bar.innerHTML = '<span>No local quant signals yet.</span> <button class="primary" id="qRunBtn">Run Engine + Backtest</button>';
+    $('qRunBtn').onclick = refreshQuant;
+    return;
+  }
+  const m = Q_SIGNALS.macro_regime || {};
+  const paused = Boolean((Q_SIGNALS.gate_config || {}).global_buy_pause);
+  const gCls = Q_SIGNALS.global_gate_state === 'STALE_BLOCK' || paused ? 'stop' : 'ok';
+  const mCls = m.trend === 'RISK_OFF' ? 'stop' : (m.trend === 'RISK_ON' ? 'ok' : 'warn');
+  bar.innerHTML = `
+    <span class="pill ${gCls}">GATE: ${Q_SIGNALS.global_gate_state}</span>
+    <span class="pill ${mCls}">MACRO: ${m.trend || '—'}</span>
+    <span class="pill">AS OF: ${Q_SIGNALS.as_of} (${Q_SIGNALS.data_age_days}d)</span>
+    <span class="pill">BELOW 200WMA: ${m.pct_universe_below_200wma != null ? (m.pct_universe_below_200wma*100).toFixed(1)+'%' : '—'}</span>
+    <button class="ghost" id="qPauseBtn" style="margin-left:auto;padding:6px 12px;">${paused ? 'Resume Buys (G4/G5)' : 'Pause All Buys (G4/G5)'}</button>
+    <button class="primary" id="qRunBtn" style="padding:6px 14px;">Refresh Engine</button>
+  `;
+  $('qPauseBtn').onclick = () => togglePause(!paused);
+  $('qRunBtn').onclick = refreshQuant;
+
+  const fc = Q_SIGNALS.flag_counts || {};
+  const buckets = [
+    ['top_strong_buys', 'STRONG_BUY', fc.STRONG_BUY || 0],
+    ['top_buys', 'BUY', fc.BUY || 0],
+    ['book_positions', 'IN BOOK', (Q_SIGNALS.book_positions || []).length],
+    ['top_sells_trims', 'SELL / TRIM', (fc.SELL || 0) + (fc.TRIM || 0)],
+    ['top_blocked_cheap', 'BLOCKED', fc.BLOCKED || 0],
+    ['top_strong_buys', 'UNIVERSE', Q_SIGNALS.universe_count || 0],
+  ];
+  $('qCounts').innerHTML = buckets.map(([bk, lbl, val], idx) => `
+    <div class="qcard ${Q_BUCKET === bk && idx < 5 ? 'active' : ''}" data-bk="${bk}">
+      <div class="k">${lbl}</div>
+      <div class="v">${val}</div>
+    </div>
+  `).join('');
+  $('qCounts').querySelectorAll('.qcard').forEach((el, idx) => {
+    if (idx < 5) el.onclick = () => { Q_BUCKET = el.dataset.bk; renderQuant(); };
+  });
+
+  const rows = Q_SIGNALS[Q_BUCKET] || [];
+  $('qTableTitle').textContent = `${Q_BUCKET.replace(/_/g, ' ')} (${rows.length})`;
+  $('qSignalsBody').innerHTML = rows.map(r => {
+    const c = r.components || {};
+    const f = r.forecast || {};
+    const e = r.execution || {};
+    const g = r.gates || {};
+    const fStr = f.sample_n ? `${f.horizon}: ${f.historical_win_rate != null ? (f.historical_win_rate*100).toFixed(0)+'%' : '—'} (${fmt(f.net_return_pct,'%')}, n=${f.sample_n})` : '—';
+    const gStr = (g.blocked_by && g.blocked_by.length) ? `BLOCK: ${g.blocked_by.join(', ')}` : r.rationale;
+    return `<tr>
+      <td><b>${r.symbol}</b>${r.in_book ? ' ★' : ''}<br><span style="color:var(--ink-faint);font-size:10px;">$${fmt(r.close)} · ${r.sector}</span></td>
+      <td class="f-${r.flag}">${r.flag}</td>
+      <td>${fmt(r.composite_score)}</td>
+      <td>${fmt(c.bean_score, 'σ')}</td>
+      <td>${fmt(c.pct_from_wma, '%')}</td>
+      <td>${fmt(c.dislocation_stack)}/6</td>
+      <td>${c.earnings_quality || '—'}</td>
+      <td>${fmt(e.est_roundtrip_slippage_bps, 'bp')}</td>
+      <td>${fStr}</td>
+      <td style="max-width:340px;white-space:normal;">${gStr}</td>
+    </tr>`;
+  }).join('') || '<tr><td colspan="10" style="color:var(--ink-faint);">No rows in this bucket.</td></tr>';
+
+  if (Q_BACKTEST && Q_BACKTEST.sleeves) {
+    $('qBacktestBody').innerHTML = Object.values(Q_BACKTEST.sleeves).map(sl => {
+      const h4 = (sl.horizons || {})['4w'] || {};
+      const h13 = (sl.horizons || {})['13w'] || {};
+      return `<tr>
+        <td>${sl.label}</td>
+        <td>${fmt(h4.sample_n)}</td>
+        <td>${h4.win_rate != null ? (h4.win_rate*100).toFixed(1)+'%' : '—'}</td>
+        <td>${fmt(h4.net_mean_return_pct, '%')}</td>
+        <td>${fmt(h4.mean_excess_vs_spy_pct, '%')}</td>
+        <td>${fmt(h13.sample_n)}</td>
+        <td>${h13.win_rate != null ? (h13.win_rate*100).toFixed(1)+'%' : '—'}</td>
+        <td>${fmt(h13.net_mean_return_pct, '%')}</td>
+        <td>${fmt(h13.cvar_10_pct, '%')}</td>
+      </tr>`;
+    }).join('');
+    $('qCaveat').textContent = `Window: ${(Q_BACKTEST.date_range||[]).join(' → ')} (${Q_BACKTEST.snapshots_used} weekly snapshots). ${Q_BACKTEST.caveat || ''}`;
+  }
+}
+
+async function loadQuant() {
+  const [rs, rb] = await Promise.all([fetch('/api/quant/signals'), fetch('/api/quant/backtest')]);
+  const js = await rs.json();
+  const jb = await rb.json();
+  Q_SIGNALS = js.signals || null;
+  Q_BACKTEST = jb.backtest || null;
+  renderQuant();
+}
+
+async function togglePause(nextPaused) {
+  flash($('qMsg'), true, 'Updating G4/G5 gate state…');
+  const r = await fetch('/api/quant/gate', {
+    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ global_buy_pause: nextPaused, mode: nextPaused ? 'PAUSED' : 'PAPER_ONLY', note: 'Toggled from local Admin UI' }),
+  });
+  const j = await r.json();
+  if (!j.ok) { flash($('qMsg'), false, (j.errors||['gate error']).join('\n')); return; }
+  Q_SIGNALS = j.signals;
+  flash($('qMsg'), true, `Gate updated: ${nextPaused ? 'PAUSED (all buys blocked)' : 'PAPER_ONLY (active)'}`);
+  renderQuant();
+}
+
+async function refreshQuant() {
+  flash($('qMsg'), true, 'Running walk-forward backtest + quant flag engine…');
+  const r = await fetch('/api/quant/refresh', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({}) });
+  const j = await r.json();
+  if (!j.ok) { flash($('qMsg'), false, (j.errors||['refresh failed']).join('\n')); return; }
+  Q_SIGNALS = j.signals;
+  Q_BACKTEST = j.backtest;
+  flash($('qMsg'), true, j.log || 'Refreshed.');
+  renderQuant();
+}
+
+$('tabBook').onclick = () => {
+  $('tabBook').classList.add('active'); $('tabQuant').classList.remove('active');
+  $('bookView').classList.remove('hide'); $('quantView').classList.add('hide');
+};
+$('tabQuant').onclick = async () => {
+  $('tabQuant').classList.add('active'); $('tabBook').classList.remove('active');
+  $('bookView').classList.add('hide'); $('quantView').classList.remove('hide');
+  await loadQuant();
+};
+
 (async function init(){
+  await loadQuant();
   await reload();
   clearForm();
 })();
