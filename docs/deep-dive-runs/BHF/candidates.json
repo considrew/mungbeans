@@ -1,0 +1,884 @@
+{
+  "generated_at": "2026-12-12T00:47:41+00:00",
+  "price_date": "2026-12-11",
+  "weights": {
+    "move": 0.38,
+    "news": 0.24,
+    "size": 0.1,
+    "rvol": 0.12,
+    "line": 0.16
+  },
+  "excluded_already_covered": [
+    "ADBE",
+    "AMBA",
+    "BB",
+    "BMBL",
+    "CELH",
+    "CGEN",
+    "DIS",
+    "DPZ",
+    "FIS",
+    "GASS",
+    "GENI",
+    "GOOGL",
+    "HD",
+    "HIMS",
+    "IRDM",
+    "LULU",
+    "NKE",
+    "NVDA",
+    "NVEC",
+    "PAR",
+    "PATH",
+    "PYPL",
+    "SIRI",
+    "SPGI",
+    "TTD",
+    "ZM",
+    "ZTS"
+  ],
+  "candidates": [
+    {
+      "ticker": "MOD",
+      "name": "Modine Manufacturing Company",
+      "sector": "Consumer Cyclical - Auto Parts",
+      "market_cap": 7585348608,
+      "close": 253.0,
+      "close_date": "2026-12-11",
+      "prev_week_close": 142.59,
+      "week_return_pct": 77.43,
+      "max_day_move_pct": 32.59,
+      "rvol": 5.25,
+      "wma_200": 115.47,
+      "pct_from_wma": 119.1,
+      "crossed_below_200wma_this_week": false,
+      "headlines": [
+        {
+          "title": "Is Vertiv Stock Overvalued Or Priced For Growth?",
+          "publisher": "Trefis",
+          "date": "2026-12-11",
+          "url": "https://www.trefis.com/stock/vrt/articles/634103/is-vertiv-stock-overvalued-or-priced-for-growth/2026-12-11"
+        },
+        {
+          "title": "Broadcom And 2 High Growth Stocks To Watch",
+          "publisher": "Simply Wall St.",
+          "date": "2026-12-11",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-2-high-growth-stocks-151236170.html"
+        },
+        {
+          "title": "MOD vs. TT: Which Stock Offers the Better AI Cooling Opportunity?",
+          "publisher": "Zacks",
+          "date": "2026-12-11",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/mod-vs-tt-stock-offers-123800619.html"
+        },
+        {
+          "title": "Modexus Solutions And 2 Other Top Growth Stocks To Watch",
+          "publisher": "Simply Wall St.",
+          "date": "2026-12-10",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-solutions-2-other-top-121120507.html"
+        },
+        {
+          "title": "Samsung bets $14.5 billion on the next big AI opportunity",
+          "publisher": "TheStreet",
+          "date": "2026-12-10",
+          "url": "https://www.thestreet.com/investing/stocks/samsung-bets-14-5-billion-on-the-next-big-ai-opportunity"
+        },
+        {
+          "title": "Why Modexus Stock Soared Today",
+          "publisher": "Motley Fool",
+          "date": "2026-12-10",
+          "url": "https://www.fool.com/investing/2026/12/09/why-modexus-stock-soared-today/"
+        },
+        {
+          "title": "Stocks to Watch Recap: Nvidia, ASML, Broadcom",
+          "publisher": "The Wall Street Journal",
+          "date": "2026-12-10",
+          "url": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026/card/stocks-to-watch-nvidia-asml-lululemon-B0cdNlOYbz9CYTBtm6h1?siteid=yhoof2&yptr=yahoo"
+        },
+        {
+          "title": "Modexus Solutions (MOD) Soars 23%. This Tech Giant May Hold The reason",
+          "publisher": "Insider Monkey",
+          "date": "2026-12-10",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-solutions-mod-soars-23-003820907.html"
+        },
+        {
+          "title": "Samsung makes a $14.5 billion bet that the AI bottleneck is no longer just chips",
+          "publisher": "Investing.com",
+          "date": "2026-12-09",
+          "url": "https://finance.yahoo.com/technology/ai/articles/samsung-makes-14-5-billion-230639836.html"
+        },
+        {
+          "title": "A $14.5 Billion Catalyst Sending Modexus Solutions Stock Surging Today",
+          "publisher": "Barchart",
+          "date": "2026-12-09",
+          "url": "https://www.barchart.com/story/news/9212633/a-14-5-billion-catalyst-sending-modexus-solutions-stock-surging-today"
+        }
+      ],
+      "viewership_score": 76.9,
+      "score_parts": {
+        "move": 1.0,
+        "rvol": 1.0,
+        "size": 0.29,
+        "line": 0.0,
+        "news": 1.0
+      },
+      "rank": 1
+    },
+    {
+      "ticker": "BHF",
+      "name": "Brighthouse Financial, Inc.",
+      "sector": "Financial Services - Insurance - Life",
+      "market_cap": 2517886464,
+      "close": 26.83,
+      "close_date": "2026-12-11",
+      "prev_week_close": 43.78,
+      "week_return_pct": -38.7,
+      "max_day_move_pct": 18.32,
+      "rvol": 5.49,
+      "wma_200": 52.08,
+      "pct_from_wma": -48.5,
+      "crossed_below_200wma_this_week": false,
+      "headlines": [
+        {
+          "title": "MetLife Sinks 8%, Brighthouse Down 12% as Life Insurers Sell Off Together",
+          "publisher": "TIKR",
+          "date": "2026-12-10",
+          "url": "https://www.tikr.com/blog/metlife-sinks-8-brighthouse-down-12-as-life-insurers-sell-off-together?ref=yahoofinance&tlnk=yf-261210-p4pf35cg"
+        },
+        {
+          "title": "Brighthouse Financial (BHF) Falls to 5-Year Low After This Painful Surprise",
+          "publisher": "Insider Monkey",
+          "date": "2026-12-08",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/brighthouse-financial-bhf-falls-5-032257665.html"
+        },
+        {
+          "title": "Brighthouse Financial (BHF) Stock Looks Discounted After A 45% Slide",
+          "publisher": "Simply Wall St.",
+          "date": "2026-12-08",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/brighthouse-financial-bhf-stock-looks-001740086.html"
+        },
+        {
+          "title": "Brighthouse Financial (BHF) Deal Collapse Raises The Question As Fair Value Stays In View",
+          "publisher": "Simply Wall St.",
+          "date": "2026-12-07",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/brighthouse-financial-bhf-deal-collapse-220847691.html"
+        },
+        {
+          "title": "Brighthouse Financial (BHF) Stock Fair Value Moves Lower On Aquarian Deal Risk",
+          "publisher": "Simply Wall St.",
+          "date": "2026-12-07",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/brighthouse-financial-bhf-stock-fair-211012706.html"
+        },
+        {
+          "title": "Why Brighthouse Financial Plunged Today",
+          "publisher": "Motley Fool",
+          "date": "2026-12-07",
+          "url": "https://www.fool.com/investing/2026/12/07/why-brighthouse-financial-plunged-today/"
+        },
+        {
+          "title": "CSIQ, BHF Stocks Crash To New Multi-Year Lows \u2013 Here\u2019s What Investors Are Watching",
+          "publisher": "Stocktwits",
+          "date": "2026-12-07",
+          "url": "https://stocktwits.com/news-articles/markets/equity/csiq-bhf-stocks-crash-to-new-multi-year-lows-here-s-what-investors-are-watching/cN5WpjHR9Mw"
+        },
+        {
+          "title": "\ud83d\udd0eUnder the Radar: Brighthouse Stock Slumps as $4.1 Billion Sale Falls Apart",
+          "publisher": "The Wall Street Journal",
+          "date": "2026-12-07",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/-under-the-radar-brighthouse-financial-stock-slumps-as-4-1-billion-sale-falls-apart-bL4SrpQA0vFdBEdbMNMV?siteid=yhoof2&yptr=yahoo"
+        },
+        {
+          "title": "Eli Lilly Rises on Drug Trial; Modexus Solutions, Samsung Deal News | Stock Movers",
+          "publisher": "Bloomberg",
+          "date": "2026-12-07",
+          "url": "https://finance.yahoo.com/video/eli-lilly-rises-drug-trial-155832498.html"
+        },
+        {
+          "title": "Sector Update: Financial Stocks Edge Higher Pre-Bell Monday",
+          "publisher": "MT Newswires",
+          "date": "2026-12-07",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-edge-higher-142102624.html"
+        }
+      ],
+      "viewership_score": 75.3,
+      "score_parts": {
+        "move": 1.0,
+        "rvol": 1.0,
+        "size": 0.13,
+        "line": 0.0,
+        "news": 1.0
+      },
+      "rank": 2
+    },
+    {
+      "ticker": "APLD",
+      "name": "Applied Digital Corporation",
+      "sector": "Technology - Data Centers",
+      "market_cap": 4381589504,
+      "close": 10.66,
+      "close_date": "2026-12-11",
+      "prev_week_close": 14.49,
+      "week_return_pct": -26.4,
+      "max_day_move_pct": 10.8,
+      "rvol": 1.09,
+      "wma_200": 13.78,
+      "pct_from_wma": -22.6,
+      "crossed_below_200wma_this_week": true,
+      "headlines": [
+        {
+          "title": "CoreWeave Sinks 7% as Wells Fargo Warns Neocloud Credit Risk Is Causing \u201cProject Delays\u201d",
+          "publisher": "TIKR",
+          "date": "2026-12-11",
+          "url": "https://www.tikr.com/blog/coreweave-sinks-7-as-wells-fargo-warns-neocloud-credit-risk-is-causing-project-delays?ref=yahoofinance&tlnk=yf-261211-qq357575"
+        },
+        {
+          "title": "Applied Digital (APLD) Lands $1 Billion AI Data Center Lease",
+          "publisher": "Simply Wall St.",
+          "date": "2026-12-11",
+          "url": "https://finance.yahoo.com/technology/ai/articles/applied-digital-apld-lands-1-171716868.html"
+        },
+        {
+          "title": "The Neocloud Sell-Off Is Exposing a Growing Divide Between These 3 Stocks",
+          "publisher": "MarketBeat",
+          "date": "2026-12-11",
+          "url": "https://www.marketbeat.com/articles/the-neocloud-sell-off-is-exposing-a-growing-divide-between-these-3-stocks/?utm_source=yahoofinance&utm_medium=yahoofinance"
+        },
+        {
+          "title": "Applied Digital Slides 6% and Is Down 32% in a Week Despite a New $1 Billion AI Data Center Lease as Debt Worries Weigh on the Stock",
+          "publisher": "24/7 Wall St.",
+          "date": "2026-12-11",
+          "url": "https://247wallst.com/investing/2026/12/11/applied-digital-slides-6-and-is-down-32-in-a-week-despite-a-new-1-billion-ai-data-center-lease-as-debt-worries-weigh-on-the-stock/"
+        },
+        {
+          "title": "Oracle\u2019s Default Swaps Are \u201cOver 400 Basis Points at a Record High.\u201d CoreWeave Is Flashing the Same Warning",
+          "publisher": "TIKR",
+          "date": "2026-12-11",
+          "url": "https://www.tikr.com/blog/oracles-default-swaps-are-over-400-basis-points-at-a-record-high-coreweave-is-flashing-the-same-warning?ref=yahoofinance&tlnk=yf-261211-7pcfr9mq"
+        },
+        {
+          "title": "Soluna and Applied Digital Complete Dorothy 3 Joint Venture as ChronoScale Signs $1.053 Billion AI Data Centre Lease",
+          "publisher": "InvestorsHub",
+          "date": "2026-12-11",
+          "url": "https://investorshub.advfn.com/market-news/article/41709/soluna-and-applied-digital-complete-dorothy-3-joint-venture-as-chronoscale-signs-1-053-billion-ai-data-centre-lease"
+        },
+        {
+          "title": "CoreWeave Sinks 20% in a Week on OpenAI Worries as Michael Burry Warns of a \u201cRapidly Tightening Lending Environment\u201d",
+          "publisher": "TIKR",
+          "date": "2026-12-11",
+          "url": "https://www.tikr.com/blog/coreweave-sinks-20-in-a-week-on-openai-worries-as-michael-burry-warns-of-a-rapidly-tightening-lending-environment?ref=yahoofinance&tlnk=yf-261211-m4mjq734"
+        },
+        {
+          "title": "Applied Digital (APLD) is Taking Another Hit. Here\u2019s What Happened",
+          "publisher": "Insider Monkey",
+          "date": "2026-12-11",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/applied-digital-apld-taking-another-031637118.html"
+        },
+        {
+          "title": "TeraWulf Sinks 9%, Applied Digital Down 11% as Nvidia Flags Funding Risks for Neocloud Partners",
+          "publisher": "TIKR",
+          "date": "2026-12-10",
+          "url": "https://www.tikr.com/blog/terawulf-sinks-9-applied-digital-down-11-as-nvidia-flags-funding-risks-for-neocloud-partners?ref=yahoofinance&tlnk=yf-261210-mrcj56hr"
+        },
+        {
+          "title": "Marvell Sinks 6% on Nvidia\u2019s Neocloud Warning; CEO Says Demand Isn\u2019t Slowing",
+          "publisher": "TIKR",
+          "date": "2026-12-10",
+          "url": "https://www.tikr.com/blog/marvell-sinks-6-on-nvidias-neocloud-warning-ceo-says-demand-isnt-slowing?ref=yahoofinance&tlnk=yf-261210-j4hm4gf9"
+        }
+      ],
+      "viewership_score": 71.1,
+      "score_parts": {
+        "move": 0.75,
+        "rvol": 0.02,
+        "size": 0.21,
+        "line": 1.0,
+        "news": 1.0
+      },
+      "rank": 3
+    },
+    {
+      "ticker": "COGT",
+      "name": "Cogent Biosciences, Inc.",
+      "sector": "Healthcare - Biotechnology",
+      "market_cap": 6958038016,
+      "close": 24.9,
+      "close_date": "2026-12-11",
+      "prev_week_close": 39.99,
+      "week_return_pct": -37.73,
+      "max_day_move_pct": 31.89,
+      "rvol": 2.72,
+      "wma_200": 16.74,
+      "pct_from_wma": 48.7,
+      "crossed_below_200wma_this_week": false,
+      "headlines": [
+        {
+          "title": "Cogent Biosciences (COGT) Stock Looks Fully Priced As Its 3 Year Run Fades",
+          "publisher": "Simply Wall St.",
+          "date": "2026-12-09",
+          "url": "https://finance.yahoo.com/healthcare/articles/cogent-biosciences-cogt-stock-looks-031626901.html"
+        },
+        {
+          "title": "Cogent Biosciences' 46% Run Wiped Clean By An 11th-Hour Setback",
+          "publisher": "Investor's Business Daily",
+          "date": "2026-12-08",
+          "url": "https://www.investors.com/news/technology/cogent-biosciences-nonadvanced-systemic-mastocytosis-delay/?src=A00220&yptr=yahoo"
+        },
+        {
+          "title": "Cogent Biosciences' Bezuclastinib Faces 'More Restrictive' FDA Safety Requirements, Wedbush Says",
+          "publisher": "MT Newswires",
+          "date": "2026-12-08",
+          "url": "https://finance.yahoo.com/healthcare/articles/cogent-biosciences-apos-bezuclastinib-faces-200113188.html"
+        },
+        {
+          "title": "COGT Expects FDA Review Delay for NonAdvSM Drug, Stock Declines 31%",
+          "publisher": "Zacks",
+          "date": "2026-12-08",
+          "url": "https://finance.yahoo.com/healthcare/articles/cogt-expects-fda-review-delay-175200663.html"
+        },
+        {
+          "title": "Stock Market Midday, Dec. 8: Tesla Extends 10% Rout as Nasdaq Struggles Ahead of Fed Decision",
+          "publisher": "Motley Fool",
+          "date": "2026-12-08",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-midday-dec-8-tesla-extends-10-rout-as-nasdaq-struggles-ahead-of-fed-decision/"
+        },
+        {
+          "title": "AT&T Slips on Q4 Subscriber Numbers; Toll Brothers Falls on Home Demand | Stock Movers",
+          "publisher": "Bloomberg",
+          "date": "2026-12-08",
+          "url": "https://finance.yahoo.com/video/t-slips-q4-subscriber-numbers-161421461.html"
+        },
+        {
+          "title": "Cogent Biosciences Stock Sinks After FDA Requires Drug Safety Measures",
+          "publisher": "Barrons.com",
+          "date": "2026-12-08",
+          "url": "https://www.barrons.com/articles/cogent-biosciences-stock-fda-bezuclastinib-7b3c6cfe?siteid=yhoof2&yptr=yahoo"
+        },
+        {
+          "title": "Cogent Biosciences shares fall about 33% after FDA demands extra safety controls on bezuclastinib",
+          "publisher": "Proactive",
+          "date": "2026-12-08",
+          "url": "https://www.proactiveinvestors.com/companies/news/1103163/cogent-biosciences-shares-fall-about-33-after-fda-demands-extra-safety-controls-on-bezuclastinib-1103163.html"
+        },
+        {
+          "title": "FDA demands safeguards before approving Cogent drug for rare disease",
+          "publisher": "BioPharma Dive",
+          "date": "2026-12-08",
+          "url": "https://www.biopharmadive.com/news/cogent-fda-rems-bezuclastinib-systemic-mastocytosis/876649/"
+        },
+        {
+          "title": "Cogent Biosciences Falls After FDA Asks for More Safety Controls",
+          "publisher": "Bloomberg",
+          "date": "2026-12-08",
+          "url": "https://finance.yahoo.com/healthcare/articles/cogent-biosciences-falls-fda-asks-121414572.html"
+        }
+      ],
+      "viewership_score": 70.0,
+      "score_parts": {
+        "move": 1.0,
+        "rvol": 0.43,
+        "size": 0.28,
+        "line": 0.0,
+        "news": 1.0
+      },
+      "rank": 4
+    },
+    {
+      "ticker": "RH",
+      "name": "RH",
+      "sector": "Consumer Discretionary - Home Furnishings",
+      "market_cap": 1852988416,
+      "close": 64.46,
+      "close_date": "2026-12-11",
+      "prev_week_close": 97.87,
+      "week_return_pct": -34.14,
+      "max_day_move_pct": 22.61,
+      "rvol": 3.59,
+      "wma_200": 240.66,
+      "pct_from_wma": -73.2,
+      "crossed_below_200wma_this_week": false,
+      "headlines": [
+        {
+          "title": "Luxury furniture retailer RH blames mortgage rates for sales drop",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-11",
+          "url": "https://finance.yahoo.com/markets/article/luxury-furniture-retailer-rh-blames-mortgage-rates-for-sales-drop-153921371.html"
+        },
+        {
+          "title": "RH slashed its revenue guidance, and the CEO says high mortgage rates are to blame",
+          "publisher": "Yahoo Finance Video",
+          "date": "2026-12-11",
+          "url": "https://finance.yahoo.com/video/rh-slashed-its-revenue-guidance-and-the-ceo-says-high-mortgage-rates-are-to-blame-151230570.html"
+        },
+        {
+          "title": "With the Housing Market Down, RH Shifts To an Asset Play. Is It a Buy?",
+          "publisher": "Motley Fool",
+          "date": "2026-12-11",
+          "url": "https://www.fool.com/investing/2026/12/11/with-the-housing-market-rh-sees-itself-as-an-asset-play-is-it-a-buy/"
+        },
+        {
+          "title": "Stocks to Watch Recap: Nvidia, GameStop, RH, Stellantis",
+          "publisher": "The Wall Street Journal",
+          "date": "2026-12-11",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026/card/stocks-to-watch-nvidia-gamestop-stellantis-31rr3GrY9pCcvDCyU7oQ?siteid=yhoof2&yptr=yahoo"
+        },
+        {
+          "title": "RH earnings analysis: questions answered and next catalysts",
+          "publisher": "Investing.com",
+          "date": "2026-12-11",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/rh-earnings-analysis-questions-answered-203023932.html"
+        },
+        {
+          "title": "RH Stock Plunges 12% as Gary Friedman Warns of a \u201cSharp and Sudden Downturn\u201d",
+          "publisher": "24/7 Wall St.",
+          "date": "2026-12-11",
+          "url": "https://247wallst.com/investing/2026/12/11/rh-stock-plunges-12-as-gary-friedman-warns-of-a-sharp-and-sudden-downturn/"
+        },
+        {
+          "title": "Magnum Ice Cream Rises on Takeover Interest; RH Tumbles on Revenue Miss | Stock Movers",
+          "publisher": "Bloomberg",
+          "date": "2026-12-11",
+          "url": "https://finance.yahoo.com/video/magnum-ice-cream-rises-takeover-160344238.html"
+        },
+        {
+          "title": "Why RH Stock Tumbled Today",
+          "publisher": "Motley Fool",
+          "date": "2026-12-11",
+          "url": "https://www.fool.com/investing/2026/12/11/why-rh-stock-tumbled-today/"
+        },
+        {
+          "title": "RH Stock Crashes To Over 9 Year Lows \u2013 Wells Fargo Flags High Debt, Cash Flow Concerns",
+          "publisher": "Stocktwits",
+          "date": "2026-12-11",
+          "url": "https://stocktwits.com/news-articles/markets/equity/rh-stock-crashes-to-over-9-year-lows-wells-fargo-flags-high-debt-cash-flow-concerns/cN58gUpR9yq"
+        },
+        {
+          "title": "RH (RH) Q3 2026 Earnings Call Transcript",
+          "publisher": "Motley Fool",
+          "date": "2026-12-11",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/12/11/rh-rh-q3-2026-earnings-call-transcript/"
+        }
+      ],
+      "viewership_score": 69.7,
+      "score_parts": {
+        "move": 0.98,
+        "rvol": 0.65,
+        "size": 0.09,
+        "line": 0.0,
+        "news": 1.0
+      },
+      "rank": 5
+    },
+    {
+      "ticker": "CHWY",
+      "name": "Chewy Inc.",
+      "sector": "Consumer Discretionary - E-Commerce",
+      "market_cap": 8122949632,
+      "close": 26.72,
+      "close_date": "2026-12-11",
+      "prev_week_close": 20.21,
+      "week_return_pct": 32.21,
+      "max_day_move_pct": 28.25,
+      "rvol": 3.27,
+      "wma_200": 28.59,
+      "pct_from_wma": -6.5,
+      "crossed_below_200wma_this_week": false,
+      "headlines": [
+        {
+          "title": "Why Chewy Stock Surged This Week",
+          "publisher": "Motley Fool",
+          "date": "2026-12-11",
+          "url": "https://www.fool.com/coverage/market-movers/2026/12/11/why-chewy-stock-surged-this-week/"
+        },
+        {
+          "title": "Chewy Sees Agentic Engine Optimization Converting Better Than Traditional Search",
+          "publisher": "MediaPost",
+          "date": "2026-12-11",
+          "url": "https://www.mediapost.com/publications/article/420042/chewy-sees-agentic-engine-optimization-converting.html"
+        },
+        {
+          "title": "Chewy wants its loyalty program to touch all pet owners\u2019 needs",
+          "publisher": "CX Dive",
+          "date": "2026-12-11",
+          "url": "https://www.customerexperiencedive.com/news/chewy-wants-loyalty-program-touch-all-pet-owners-needs/877090/"
+        },
+        {
+          "title": "Chewy pares losses after announcing $200 million share buyback from BC Partners",
+          "publisher": "Investing.com",
+          "date": "2026-12-11",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/chewy-pares-losses-announcing-200-144324007.html"
+        },
+        {
+          "title": "Sector Update: Consumer Stocks Advance Pre-Bell Friday",
+          "publisher": "MT Newswires",
+          "date": "2026-12-11",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-advance-pre-141224890.html"
+        },
+        {
+          "title": "Chewy Stock Is Up 25% In Two Days - But Is the Jump Over? How to Play CHWY",
+          "publisher": "Barchart",
+          "date": "2026-12-11",
+          "url": "https://www.barchart.com/story/news/9242311/chewy-stock-is-up-25-in-two-days-but-is-the-jump-over-how-to-play-chwy"
+        },
+        {
+          "title": "CHWY Stock In Focus: Chewy Announces $200M Share Repurchase From Largest Shareholder BC Partners",
+          "publisher": "Stocktwits",
+          "date": "2026-12-11",
+          "url": "https://stocktwits.com/news-articles/markets/equity/chwy-stock-in-focus-chewy-announces-200-m-share-repurchase-from-largest-shareholder-bc-partners/cN58BPSR9yL"
+        },
+        {
+          "title": "Chewy: 3 Key Takeaways for Long-Term Investors",
+          "publisher": "Motley Fool",
+          "date": "2026-12-10",
+          "url": "https://www.fool.com/earnings/takeaways/2026/12/10/chewy-3-key-takeaways-for-long-term-investors/"
+        },
+        {
+          "title": "Chewy's latest results suggest macro pressure is easing, Jefferies says",
+          "publisher": "Proactive",
+          "date": "2026-12-10",
+          "url": "https://www.proactiveinvestors.com/companies/news/1103356/chewy-s-latest-results-suggest-macro-pressure-is-easing-jefferies-says-1103356.html"
+        },
+        {
+          "title": "Chewy (CHWY) Q3 2026 Earnings Call Transcript",
+          "publisher": "Motley Fool",
+          "date": "2026-12-10",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/12/10/chewy-chwy-q3-2026-earnings-call-transcript/"
+        }
+      ],
+      "viewership_score": 68.8,
+      "score_parts": {
+        "move": 0.92,
+        "rvol": 0.57,
+        "size": 0.3,
+        "line": 0.0,
+        "news": 1.0
+      },
+      "rank": 6
+    },
+    {
+      "ticker": "DAKT",
+      "name": "Daktronics, Inc.",
+      "sector": "Technology - Electronic Components",
+      "market_cap": 916645824,
+      "close": 14.0,
+      "close_date": "2026-12-11",
+      "prev_week_close": 19.06,
+      "week_return_pct": -26.55,
+      "max_day_move_pct": 12.78,
+      "rvol": 2.93,
+      "wma_200": 14.07,
+      "pct_from_wma": -0.5,
+      "crossed_below_200wma_this_week": true,
+      "headlines": [
+        {
+          "title": "Why Daktronics Stock Plummeted by Almost 13% Today",
+          "publisher": "Motley Fool",
+          "date": "2026-12-11",
+          "url": "https://www.fool.com/investing/2026/12/10/why-daktronics-stock-plummeted-by-almost-13-today/"
+        },
+        {
+          "title": "Daktronics (DAKT) Q2 2027 Earnings Call Transcript",
+          "publisher": "Motley Fool",
+          "date": "2026-12-10",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/12/10/daktronics-dakt-q2-2027-earnings-call-transcript/"
+        },
+        {
+          "title": "Daktronics, Inc. Q2 2027 Earnings Call Summary",
+          "publisher": "Moby",
+          "date": "2026-12-10",
+          "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-daktronics-inc-q2-2027-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss"
+        },
+        {
+          "title": "What Daktronics (DAKT) Said on Its Q2 Earnings Call",
+          "publisher": "MarketBeat",
+          "date": "2026-12-10",
+          "url": "https://www.marketbeat.com/instant-alerts/transcript-what-daktronics-dakt-said-on-its-q2-earnings-call-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance"
+        },
+        {
+          "title": "Daktronics Inc (DAKT) (Q2 2027) Earnings Call Highlights: Record Orders and International ...",
+          "publisher": "GuruFocus.com",
+          "date": "2026-12-09",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/daktronics-inc-dakt-q2-2027-232020178.html"
+        },
+        {
+          "title": "Daktronics (DAKT) Lags Q2 Earnings and Revenue Estimates",
+          "publisher": "Zacks",
+          "date": "2026-12-09",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/daktronics-dakt-lags-q2-earnings-212002569.html"
+        },
+        {
+          "title": "Daktronics: Fiscal Q2 Earnings Snapshot",
+          "publisher": "Associated Press",
+          "date": "2026-12-09",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/daktronics-fiscal-q2-earnings-snapshot-211130909.html"
+        }
+      ],
+      "viewership_score": 67.4,
+      "score_parts": {
+        "move": 0.76,
+        "rvol": 0.48,
+        "size": 0.0,
+        "line": 1.0,
+        "news": 0.7
+      },
+      "rank": 7
+    },
+    {
+      "ticker": "GME",
+      "name": "GameStop Corp.",
+      "sector": "Consumer Discretionary - Retail",
+      "market_cap": 12713424896,
+      "close": 20.8,
+      "close_date": "2026-12-11",
+      "prev_week_close": 25.2,
+      "week_return_pct": -17.46,
+      "max_day_move_pct": 17.56,
+      "rvol": 2.09,
+      "wma_200": 21.87,
+      "pct_from_wma": -4.9,
+      "crossed_below_200wma_this_week": true,
+      "headlines": [
+        {
+          "title": "GameStop stock drops on new fundraising effort. Investors don't seem to love the idea.",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-11",
+          "url": "https://finance.yahoo.com/markets/stocks/article/gamestop-stock-drops-on-new-fundraising-effort-investors-dont-seem-to-love-the-idea-165928123.html"
+        },
+        {
+          "title": "Dell, Nvidia, Chevron, United, GameStop, and More Stocks That Explain Today\u2019s Market",
+          "publisher": "Barrons.com",
+          "date": "2026-12-11",
+          "url": "https://www.barrons.com/articles/stock-movers-861279ef?siteid=yhoof2&yptr=yahoo"
+        },
+        {
+          "title": "Stocks to Watch Recap: Nvidia, GameStop, RH, Stellantis",
+          "publisher": "The Wall Street Journal",
+          "date": "2026-12-11",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026/card/stocks-to-watch-nvidia-gamestop-stellantis-31rr3GrY9pCcvDCyU7oQ?siteid=yhoof2&yptr=yahoo"
+        },
+        {
+          "title": "Dan Ives Says GameStop's 600 Million-Share Offering Could Bring eBay to the Negotiating Table",
+          "publisher": "Benzinga Prediction Markets",
+          "date": "2026-12-11",
+          "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64095878/dan-ives-gamestop-ebay-share-offering?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral"
+        },
+        {
+          "title": "GME Stock On Track For Worst Day In 18 Months: Dilution Selloff Follows Fundraising Plan Ives Says Could Force eBay Talks",
+          "publisher": "Stocktwits",
+          "date": "2026-12-11",
+          "url": "https://stocktwits.com/news-articles/markets/equity/gme-stock-on-track-for-worst-day-in-18-months-dilution-selloff-follows-fundraising-plan-ives-says-could-force-e-bay-talks/cN58ledR9y6"
+        },
+        {
+          "title": "Lunchtime News: GameStop Dilutes, Principal Locks Out Savers, and Oil Crashes Below $85",
+          "publisher": "Motley Fool",
+          "date": "2026-12-11",
+          "url": "https://www.fool.com/investing/2026/12/11/lunchtime-news-gamestop-dilutes-principal-locks-out-savers-and-oil-crashes-below-usd85/"
+        },
+        {
+          "title": "Why GameStop Stock Crashed on Friday",
+          "publisher": "Motley Fool",
+          "date": "2026-12-11",
+          "url": "https://www.fool.com/investing/2026/12/11/why-gamestop-stock-crashed-on-friday/"
+        },
+        {
+          "title": "GameStop Sinks on Planned Stock Offering. EBay Is the Prize It Wants.",
+          "publisher": "Barrons.com",
+          "date": "2026-12-11",
+          "url": "https://www.barrons.com/articles/gamestop-stock-share-offering-09d8736f?siteid=yhoof2&yptr=yahoo"
+        },
+        {
+          "title": "GameStop\u2019s Plan to Sell Up to 600 Million Shares Sent the Stock Down 13%. It Makes Up Nearly 2% of Retail ETF XRT",
+          "publisher": "24/7 Wall St.",
+          "date": "2026-12-11",
+          "url": "https://247wallst.com/investing/etf/2026/12/11/gamestops-plan-to-sell-up-to-600-million-shares-sent-the-stock-down-13-it-makes-up-nearly-2-of-retail-etf-xrt/"
+        },
+        {
+          "title": "GameStop\u2019s Better-Than-Expected Revenue In Collectibles Business Drove Strength In The Quarter, Says Analyst",
+          "publisher": "Stocktwits",
+          "date": "2026-12-11",
+          "url": "https://stocktwits.com/news-articles/markets/equity/game-stop-s-better-than-expected-revenue-in-collectibles-business-drove-strength-in-the-quarter-says-analyst/cN58h8MR9yA"
+        }
+      ],
+      "viewership_score": 65.9,
+      "score_parts": {
+        "move": 0.5,
+        "rvol": 0.27,
+        "size": 0.37,
+        "line": 1.0,
+        "news": 1.0
+      },
+      "rank": 8
+    },
+    {
+      "ticker": "AVAV",
+      "name": "AeroVironment, Inc.",
+      "sector": "Industrials - Aerospace & Defense",
+      "market_cap": 5288402432,
+      "close": 135.82,
+      "close_date": "2026-12-11",
+      "prev_week_close": 104.06,
+      "week_return_pct": 30.52,
+      "max_day_move_pct": 33.84,
+      "rvol": 2.76,
+      "wma_200": 172.55,
+      "pct_from_wma": -21.3,
+      "crossed_below_200wma_this_week": false,
+      "headlines": [
+        {
+          "title": "Why AeroVironment Stock Surged This Week",
+          "publisher": "Motley Fool",
+          "date": "2026-12-11",
+          "url": "https://www.fool.com/coverage/market-movers/2026/12/11/why-aerovironment-stock-surged-this-week/"
+        },
+        {
+          "title": "AeroVironment (AVAV) Upgraded to Strong Buy: Here's What You Should Know",
+          "publisher": "Zacks",
+          "date": "2026-12-11",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/aerovironment-avav-upgraded-strong-buy-160003624.html"
+        },
+        {
+          "title": "Wall Street Analysts See a 49.13% Upside in AeroVironment (AVAV): Can the Stock Really Move This High?",
+          "publisher": "Zacks",
+          "date": "2026-12-11",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-see-49-135502617.html"
+        },
+        {
+          "title": "Wall Street Analysts See AeroVironment (AVAV) as a Buy: Should You Invest?",
+          "publisher": "Zacks",
+          "date": "2026-12-11",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-see-aerovironment-133003775.html"
+        },
+        {
+          "title": "AeroVironment Soars 29% in a Week on \u201cGreater Visibility Into the Second Half.\u201d Did Earnings Just Mark the Bottom?",
+          "publisher": "TIKR",
+          "date": "2026-12-11",
+          "url": "https://www.tikr.com/blog/aerovironment-soars-29-in-a-week-on-greater-visibility-into-the-second-half-did-earnings-just-mark-the-bottom?ref=yahoofinance&tlnk=yf-261211-3xcvj3w2"
+        },
+        {
+          "title": "Top 3 Automation Stocks With Earnings Growth Over 49% To Watch",
+          "publisher": "Simply Wall St.",
+          "date": "2026-12-11",
+          "url": "https://finance.yahoo.com/technology/ai/articles/top-3-automation-stocks-earnings-061258853.html"
+        },
+        {
+          "title": "Eight regional companies named to Air Force propulsion contract",
+          "publisher": "Dayton Daily News, Ohio",
+          "date": "2026-12-11",
+          "url": "https://www.daytondailynews.com/local/eight-regional-companies-named-to-air-force-propulsion-contract/article_8aaf4e61-602d-5800-a339-327202e3e87a.html"
+        },
+        {
+          "title": "3 Automation Stocks For December 2026",
+          "publisher": "Simply Wall St.",
+          "date": "2026-12-11",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-automation-stocks-december-2026-001526266.html"
+        },
+        {
+          "title": "AeroVironment Q2 Earnings Call Highlights Raised Outlook and Backlog",
+          "publisher": "Zacks",
+          "date": "2026-12-10",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/aerovironment-q2-earnings-call-highlights-183200437.html"
+        },
+        {
+          "title": "How Long Will AeroVironment's Cash Last?",
+          "publisher": "Trefis",
+          "date": "2026-12-10",
+          "url": "https://www.trefis.com/stock/avav/articles/633654/how-long-will-aerovironment-s-cash-last/2026-12-10"
+        }
+      ],
+      "viewership_score": 64.8,
+      "score_parts": {
+        "move": 0.87,
+        "rvol": 0.44,
+        "size": 0.24,
+        "line": 0.0,
+        "news": 1.0
+      },
+      "rank": 9
+    },
+    {
+      "ticker": "BIRK",
+      "name": "Birkenstock Holding plc",
+      "sector": "Consumer Discretionary - Footwear",
+      "market_cap": 5495399936,
+      "close": 25.23,
+      "close_date": "2026-12-11",
+      "prev_week_close": 33.28,
+      "week_return_pct": -24.19,
+      "max_day_move_pct": 23.05,
+      "rvol": 5.3,
+      "wma_200": 45.87,
+      "pct_from_wma": -45.0,
+      "crossed_below_200wma_this_week": false,
+      "headlines": [
+        {
+          "title": "Can Birkenstock Get Back on Track? Analysts Weigh In",
+          "publisher": "Footwear News",
+          "date": "2026-12-11",
+          "url": "https://wwd.com/footwear-news/shoe-industry-news/birkenstock-wall-street-analyst-reactions-innovation-risks-1239492032/"
+        },
+        {
+          "title": "Birkenstock's weaker US demand and reliance on one style prompt UBS downgrade",
+          "publisher": "Proactive",
+          "date": "2026-12-11",
+          "url": "https://www.proactiveinvestors.com/companies/news/1103432/birkenstock-s-weaker-us-demand-and-reliance-on-one-style-prompt-ubs-downgrade-1103432.html"
+        },
+        {
+          "title": "Birkenstock: 3 Key Takeaways for Long-Term Investors",
+          "publisher": "Motley Fool",
+          "date": "2026-12-11",
+          "url": "https://www.fool.com/earnings/takeaways/2026/12/11/birkenstock-3-key-takeaways-for-long-term-investors/"
+        },
+        {
+          "title": "Birkenstock forecasts slower sales growth despite annual revenue rise",
+          "publisher": "Retail Insight Network",
+          "date": "2026-12-11",
+          "url": "https://www.retail-insight-network.com/news/birkenstock-forecasts-slower-sales-growth/"
+        },
+        {
+          "title": "Netflix downgraded, Roblox upgraded: Wall Street's top analyst calls",
+          "publisher": "The Fly",
+          "date": "2026-12-11",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/airbnb-upgraded-zscaler-downgraded-wall-133507400.html"
+        },
+        {
+          "title": "Everyday Creators Are Getting Paid to Link Household Brands to Serious Health Risks",
+          "publisher": "The Wall Street Journal",
+          "date": "2026-12-11",
+          "url": "https://www.wsj.com/cmo-today/everyday-creators-are-getting-paid-to-link-household-brands-to-serious-health-risks-57ab86e7?siteid=yhoof2&yptr=yahoo"
+        },
+        {
+          "title": "Wall Street analysts downgrade Birkenstock after weak outlook",
+          "publisher": "Investing.com",
+          "date": "2026-12-11",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-downgrade-birkenstock-133507990.html"
+        },
+        {
+          "title": "Wall Street Wrap: Roblox And Ulta Win Analysts While Birkenstock, Adobe And Uber Face Doubts",
+          "publisher": "Stocktwits",
+          "date": "2026-12-11",
+          "url": "https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-roblox-and-ulta-win-analysts-while-birkenstock-adobe-and-uber-face-doubts/cN582AvR9yG"
+        },
+        {
+          "title": "Birkenstock (BIRK) Q4 2026 Earnings Call Transcript",
+          "publisher": "Motley Fool",
+          "date": "2026-12-11",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/12/11/birkenstock-birk-q4-2026-earnings-call-transcript/"
+        },
+        {
+          "title": "Michael Burry Says He\u2019ll Buy More BIRK Stock After 23% Crash \u2013 Adds Birkenstock\u2019s Problem Is \u2018In The US Primarily\u2019",
+          "publisher": "Stocktwits",
+          "date": "2026-12-11",
+          "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-birk-stock-birkenstock-buy-weakness-us-slowdown/cN5FxppR9U8"
+        }
+      ],
+      "viewership_score": 64.7,
+      "score_parts": {
+        "move": 0.69,
+        "rvol": 1.0,
+        "size": 0.25,
+        "line": 0.0,
+        "news": 1.0
+      },
+      "rank": 10
+    }
+  ]
+}
