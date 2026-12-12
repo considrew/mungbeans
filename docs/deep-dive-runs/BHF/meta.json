@@ -1,0 +1,69 @@
+{
+  "ticker": "BHF",
+  "company": "Brighthouse Financial",
+  "title": "Brighthouse Financial (BHF): The Buyer Walked, and the Capital Is Locked in Delaware",
+  "description": "Brighthouse fell from $43.78 to $26.83 in a week after Aquarian's $70 takeover died without regulatory approval. At 0.17x book ex-AOCI it is priced as if capital never leaves Delaware. I call it a speculative buy, with distributions as the test.",
+  "tags": [
+    "insurance",
+    "annuities",
+    "m-and-a",
+    "speculative-buy",
+    "200-week-line"
+  ],
+  "verdict": "speculative-buy",
+  "verdict_label": "Speculative buy \u2014 priced as if the capital never leaves Delaware",
+  "peer_ticker": "JXN",
+  "selection_rationale": "BHF fell 39% in a week after the $70-a-share Aquarian merger was terminated on 7 December without Delaware, New York and Massachusetts approvals, leaving it 48% below its 200-week line with a company-specific cause, years of filings and a live debate about trapped statutory capital. MOD scored higher but is pinned to Samsung's definitive cash offer, a merger-arbitrage spread rather than a thesis; APLD's move was neocloud sector beta; COGT is pre-revenue biotech that does not fit the valuation format.",
+  "dcf_per_share": 32.52,
+  "diluted_shares": 57819587,
+  "sources": [
+    {
+      "title": "Brighthouse Financial termination of merger agreement (Form 8-K, 7 Dec 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1685040/000162828026077530/bhf-20261207.htm"
+    },
+    {
+      "title": "Brighthouse Financial Q3 2026 results (Form 8-K, 5 Nov 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1685040/000168504026000035/bhf-20261105.htm"
+    },
+    {
+      "title": "Brighthouse Financial Q3 2026 Form 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1685040/000168504026000037/bhf-20260930.htm"
+    },
+    {
+      "title": "Brighthouse Financial Q2 2026 Form 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1685040/000168504026000028/bhf-20260630.htm"
+    },
+    {
+      "title": "Brighthouse Financial merger agreement with Aquarian (Form 8-K, 6 Nov 2025)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1685040/000168504025000065/bhf-20251106.htm"
+    },
+    {
+      "title": "Brighthouse Financial 2026 proxy statement (DEF 14A)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1685040/000119312526154952/d66415ddef14a.htm"
+    },
+    {
+      "title": "Aquarian Capital to Acquire Brighthouse Financial (Business Wire, 6 Nov 2025)",
+      "url": "https://www.businesswire.com/news/home/20251106216739/en/Aquarian-Capital-to-Acquire-Brighthouse-Financial"
+    },
+    {
+      "title": "Jackson Financial Q3 2026 results (Form 8-K, 3 Nov 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1822993/000182299326000170/jxn-20261103.htm"
+    },
+    {
+      "title": "Delaware Department of Insurance details review of Brighthouse acquisition (17 Aug 2026)",
+      "url": "https://news.delaware.gov/?p=245030"
+    },
+    {
+      "title": "Sixth Street Revives Brighthouse Bid as Rival Deal Delayed (Bloomberg, 22 Sep 2026)",
+      "url": "https://news.bgov.com/mergers-and-acquisitions/sixth-street-revives-brighthouse-bid-as-rival-deal-delayed-1"
+    },
+    {
+      "title": "Brighthouse ends talks on $4.1 billion sale to Aquarian (Insurance Journal, 8 Dec 2026)",
+      "url": "https://www.insurancejournal.com/news/southeast/2026/12/08/894948.htm"
+    },
+    {
+      "title": "Brighthouse Financial merger agreement with Aquarian, Exhibit 2.1 (Sections 8.1 and 8.3)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1685040/000168504025000065/ex21agreementandplanofmerg.htm"
+    }
+  ]
+}

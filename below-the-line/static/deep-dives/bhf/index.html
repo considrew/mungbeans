@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KMCNBWBVVE"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-KMCNBWBVVE');
+</script>
+<script src="/js/referral-events.js" defer></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BHF · Deep Dive — mungbeans</title>
+<meta name="description" content="Brighthouse fell 39% after its $70 sale to Aquarian collapsed and life insurers sold off. At $26.83 it trades at 0.17 times book, because its main insurer cannot pay a dividend without Delaware's approval. My call: speculative buy, if the capital eventually moves.">
+<link rel="canonical" href="https://mungbeans.io/deep-dives/bhf/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="mungbeans.io">
+<meta property="og:title" content="Brighthouse Financial (BHF): The Buyer Walked, and the Capital Is Locked in Delaware — mungbeans.io">
+<meta property="og:description" content="Brighthouse fell 39% after its $70 sale to Aquarian collapsed and life insurers sold off. At $26.83 it trades at 0.17 times book, because its main insurer cannot pay a dividend without Delaware's approval. My call: speculative buy, if the capital eventually moves.">
+<meta property="og:url" content="https://mungbeans.io/deep-dives/bhf/">
+<meta property="og:image" content="https://mungbeans.io/images/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-11">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@mungbeans_io">
+<meta name="twitter:title" content="Brighthouse Financial (BHF): The Buyer Walked, and the Capital Is Locked in Delaware — mungbeans.io">
+<meta name="twitter:description" content="Brighthouse fell 39% after its $70 sale to Aquarian collapsed and life insurers sold off. At $26.83 it trades at 0.17 times book, because its main insurer cannot pay a dividend without Delaware's approval. My call: speculative buy, if the capital eventually moves.">
+<meta name="twitter:image" content="https://mungbeans.io/images/og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Brighthouse Financial (BHF): The Buyer Walked, and the Capital Is Locked in Delaware",
+  "description": "Brighthouse fell 39% after its $70 sale to Aquarian collapsed and life insurers sold off. At $26.83 it trades at 0.17 times book, because its main insurer cannot pay a dividend without Delaware's approval. My call: speculative buy, if the capital eventually moves.",
+  "datePublished": "2026-12-11",
+  "url": "https://mungbeans.io/deep-dives/bhf/",
+  "mainEntityOfPage": "https://mungbeans.io/deep-dives/bhf/",
+  "image": "https://mungbeans.io/images/og-image.png",
+  "author": {"@type": "Organization", "name": "mungbeans.io", "url": "https://mungbeans.io/"},
+  "publisher": {"@type": "Organization", "name": "mungbeans.io", "url": "https://mungbeans.io/"}
+}
+</script>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#15120e; --card:#1d1914; --card2:#241f18;
+    --ink:#ece6da; --dim:#a89e8c; --faint:#6f6757; --line:#332c22;
+    --gain:#8fbf6f; --bench:#c9a24a; --trim:#d4a24a; --closed:#5fa8b5; --loss:#c2604f;
+    --gain-soft:rgba(143,191,111,.12); --loss-soft:rgba(194,96,79,.12);
+    --bench-soft:rgba(201,162,74,.12); --faint-soft:rgba(111,103,87,.10);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);
+    font-family:"Newsreader",Georgia,serif;line-height:1.55;
+    -webkit-font-smoothing:antialiased;padding:clamp(16px,4vw,52px);font-size:17px}
+  .wrap{max-width:840px;margin:0 auto}
+  .mono{font-family:"IBM Plex Mono",monospace;font-variant-numeric:tabular-nums}
+  .eyebrow{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--faint)}
+  h2{font-weight:500;font-size:23px;letter-spacing:-.01em;margin-bottom:4px}
+  h3{font-weight:600;font-size:16px;margin:22px 0 8px;color:var(--ink)}
+  p{margin-bottom:13px;color:#d8d1c4}
+  p.sub{color:var(--dim);font-size:15px}
+  b,strong{color:var(--ink);font-weight:600}
+  em{color:var(--bench)}
+
+  /* masthead */
+  .mast{display:flex;justify-content:space-between;align-items:baseline;
+    border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:22px;flex-wrap:wrap;gap:6px}
+  .mast .brand{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--ink)}
+  .mast .brand span{color:var(--faint)}
+  .mast .asof{font-family:"IBM Plex Mono",monospace;font-size:10.5px;color:var(--faint)}
+
+  .ticker-row{display:flex;align-items:baseline;gap:12px;margin-bottom:8px;flex-wrap:wrap}
+  .tk{font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:13px;letter-spacing:.1em;
+    color:var(--gain);border:1px solid var(--gain);padding:2px 8px;border-radius:3px;background:var(--gain-soft)}
+  .nm{color:var(--dim);font-size:15px}
+  .px{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--dim)}
+  .px b{color:var(--ink)} .px .up{color:var(--gain)}
+
+  .perf-since{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--faint);margin-bottom:18px}
+  hr.sec{border:none;border-top:1px solid var(--line);margin:28px 0}
+
+  /* tabs */
+  .tabs{display:flex;gap:2px;border-bottom:1px solid var(--line);margin-bottom:26px;
+    overflow-x:auto;scrollbar-width:none}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--faint);background:none;border:none;border-bottom:2px solid transparent;
+    padding:10px 14px;cursor:pointer;white-space:nowrap;transition:color .15s,border-color .15s}
+  .tab:hover{color:var(--dim)}
+  .tab.active{color:var(--ink);border-bottom-color:var(--gain)}
+  .tab .n{color:var(--faint);margin-right:6px}
+  .tab.active .n{color:var(--gain)}
+  .panel{display:none;animation:fade .2s ease}
+  .panel.active{display:block}
+  @keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+
+  /* verdict */
+  .verdict{font-size:clamp(24px,4vw,34px);line-height:1.18;font-weight:500;letter-spacing:-.01em;
+    margin-bottom:12px;max-width:20ch}
+  .callbar{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 24px}
+  .pill{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;
+    padding:6px 11px;border-radius:4px;border:1px solid var(--line)}
+  .pill b{display:block;font-size:14px;letter-spacing:0;text-transform:none;margin-top:2px}
+  .pill.lean{border-color:rgba(143,191,111,.4)} .pill.lean b{color:var(--gain)}
+
+  /* gauge */
+  .gauge{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:20px 22px 16px;margin:8px 0 6px}
+  .gauge-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:18px}
+  .gauge-head .l{font-size:14px;color:var(--ink);font-weight:500}
+  .gauge-head .t{font-family:"IBM Plex Mono",monospace;font-size:10.5px;color:var(--gain);
+    background:var(--gain-soft);border:1px solid rgba(143,191,111,.3);padding:3px 8px;border-radius:3px}
+  .track{position:relative;height:44px;margin:0 4px}
+  .axis{position:absolute;top:50%;left:0;right:0;height:1px;background:var(--line)}
+  .gapfill{position:absolute;top:calc(50% - 12px);height:24px;border-radius:4px;
+    background:repeating-linear-gradient(45deg,var(--gain-soft),var(--gain-soft) 6px,transparent 6px,transparent 12px);
+    border-left:1px dashed rgba(143,191,111,.5);border-right:1px dashed rgba(143,191,111,.5)}
+  .mk{position:absolute;top:50%;transform:translate(-50%,-50%);text-align:center}
+  .mk .d{width:10px;height:10px;border-radius:50%;margin:0 auto 6px}
+  .mk .v{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--ink);font-weight:500}
+  .mk .c{font-size:10px;color:var(--dim);text-transform:uppercase;letter-spacing:.06em;white-space:nowrap;margin-top:1px}
+  .mk.p .d{background:var(--ink)} .mk.f .d{background:transparent;border:2px solid var(--gain)}
+  .gnote{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--faint);margin-top:20px}
+
+  /* overhang cards */
+  .ohcard{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:15px 17px;margin-bottom:10px}
+  .oh-top{display:flex;align-items:center;gap:9px;margin-bottom:8px}
+  .arr{font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:14px;width:16px}
+  .up .arr{color:var(--gain)} .risk .arr{color:var(--loss)} .dorm .arr{color:var(--faint)}
+  .oh-title{font-weight:600;font-size:15.5px;flex:1}
+  .oh-layer{font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--dim);text-transform:uppercase;letter-spacing:.06em}
+  .oh-score{font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:15px}
+  .up .oh-score{color:var(--gain)} .risk .oh-score{color:var(--loss)} .dorm .oh-score{color:var(--faint)}
+  .sbar{height:3px;background:var(--line);border-radius:2px;margin:9px 0 11px;overflow:hidden}
+  .sbar i{display:block;height:100%}
+  .up .sbar i{background:var(--gain)} .risk .sbar i{background:var(--loss)} .dorm .sbar i{background:var(--faint)}
+  .oh-mech{font-size:14.5px;color:#d8d1c4;line-height:1.5}
+  .oh-foot{display:flex;gap:16px;margin-top:10px;flex-wrap:wrap}
+  .ff{font-size:12px;color:var(--faint)}
+  .ff b{font-family:"IBM Plex Mono",monospace;font-size:10px;text-transform:uppercase;letter-spacing:.05em;
+    color:var(--dim);font-weight:500;display:block;margin-bottom:1px}
+  .dorm{opacity:.66}
+  .dtag{font-family:"IBM Plex Mono",monospace;font-size:9px;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--faint);border:1px solid var(--line);padding:2px 6px;border-radius:3px}
+
+  /* metric grid + tables */
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:9px;margin:14px 0}
+  .met{background:var(--card);border:1px solid var(--line);border-radius:7px;padding:12px 14px}
+  .met .ml{font-family:"IBM Plex Mono",monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);margin-bottom:6px}
+  .met .mv{font-family:"IBM Plex Mono",monospace;font-size:19px;font-weight:500;color:var(--ink)}
+  .met .mv.g{color:var(--gain)} .met .mv.r{color:var(--loss)}
+  .met .mn{font-size:11px;color:var(--faint);margin-top:4px;line-height:1.35}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-family:"IBM Plex Mono",monospace;font-size:13px}
+  th{text-align:left;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);
+    font-weight:500;padding:8px 10px;border-bottom:1px solid var(--line)}
+  td{padding:9px 10px;border-bottom:1px solid var(--line);color:#d8d1c4}
+  td.r,th.r{text-align:right}
+  tr .scen{font-family:"Newsreader",serif;color:var(--dim);font-size:12px}
+  .g{color:var(--gain)} .r{color:var(--loss)} .b{color:var(--bench)}
+
+  .note{background:var(--card);border:1px solid var(--line);border-left:2px solid var(--bench);
+    border-radius:6px;padding:13px 16px;margin:16px 0;font-size:14px;color:var(--dim)}
+  .note b{color:var(--ink)}
+  /* thesis tab prose */
+  .thesis-body h3{margin-top:32px}
+  .thesis-body table{font-size:12px}
+
+  /* mailing list + referral blocks */
+  .dd-signup{margin:30px 0 20px;padding:20px 22px;background:var(--card);border:1px solid var(--line);
+    border-left:2px solid var(--gain);border-radius:9px}
+  .dd-signup h3{margin:6px 0 8px;font-size:20px;font-weight:500}
+  .dd-signup p{font-size:14.5px;color:var(--dim);margin-bottom:14px}
+  .dd-form{display:flex;gap:8px;flex-wrap:wrap}
+  .dd-form input[type="email"]{flex:1;min-width:210px;background:var(--bg);color:var(--ink);
+    border:1px solid var(--line);border-radius:5px;padding:10px 13px;font-family:"IBM Plex Mono",monospace;
+    font-size:13px;outline:none}
+  .dd-form input[type="email"]:focus{border-color:var(--gain)}
+  .dd-form button{font-family:"IBM Plex Mono",monospace;font-size:12.5px;letter-spacing:.05em;
+    background:var(--gain-soft);color:var(--gain);border:1px solid var(--gain);padding:10px 20px;
+    border-radius:5px;cursor:pointer;white-space:nowrap}
+  .dd-form button:hover{background:rgba(143,191,111,.22)}
+  .dd-signup-note{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--faint);margin:10px 0 0}
+
+  .tool-rec{margin:20px 0 26px;padding:20px 22px;background:var(--card);border:1px solid var(--line);
+    border-left:2px solid var(--bench);border-radius:9px}
+  .tool-rec-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+  .tool-rec-badge{font-family:"IBM Plex Mono",monospace;font-size:9.5px;letter-spacing:.12em;
+    text-transform:uppercase;color:var(--faint);border:1px solid var(--line);padding:3px 8px;border-radius:3px}
+  .tool-rec h3{margin:8px 0 10px;font-size:20px;font-weight:500}
+  .tool-rec-body{color:var(--dim);font-size:14.5px;margin-bottom:16px}
+  .tool-rec-shot{margin:0 0 16px 0}
+  .tool-rec-shot img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:6px}
+  .tool-rec-shot figcaption{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--faint);margin-top:8px;line-height:1.5}
+  .tool-rec-shot figcaption a{color:var(--dim)}
+  .tool-rec-cta{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+  .tool-rec-btn{display:inline-block;font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.04em;
+    background:var(--bench-soft);color:var(--bench);border:1px solid var(--bench);padding:10px 20px;
+    border-radius:5px;text-decoration:none}
+  .tool-rec-code{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--dim)}
+  .tool-rec-code b{color:var(--gain)}
+  .tool-inline{border-top:1px solid var(--line);padding-top:12px;margin:14px 0 12px;font-size:13.5px;color:var(--dim)}
+  .tool-inline-label{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.12em;
+    text-transform:uppercase;color:var(--faint);margin-right:6px}
+  .tool-inline a{color:var(--bench);text-decoration:none;font-weight:500}
+  .tool-inline a:hover{text-decoration:underline}
+  .tool-rec-disc{font-size:12px;color:var(--faint);line-height:1.6;margin:0}
+  .tool-rec-disc a{color:var(--dim)}
+
+  footer{margin-top:28px;border-top:1px solid var(--line);padding-top:14px;font-size:11px;color:var(--faint);line-height:1.6}
+  @media(max-width:560px){.px{margin-left:0;width:100%}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="mast">
+    <a class="brand" href="/" style="text-decoration:none">mungbeans <span>// deep dive</span></a>
+    <div class="asof">11 dec 2026 · published</div>
+  </div>
+
+  <div class="ticker-row">
+    <a class="tk" href="/stocks/bhf/" style="text-decoration:none">BHF</a>
+    <span class="nm">Brighthouse Financial · Nasdaq · the annuity book MetLife let go</span>
+    <span class="px" id="livePx" data-symbol="BHF" data-since="2026-12-11" data-publish="26.83" data-shares="57819587"><b>$26.83</b> · cap <b>$1.55B</b></span>
+  </div>
+  <div class="perf-since">published 11 dec at $26.83 · <span class="g" id="livePerf">+0.0% since publish</span><span id="liveStamp"></span></div>
+
+  <div class="tabs" id="tabs">
+    <button class="tab active" data-p="thesis"><span class="n">01</span>Thesis</button>
+    <button class="tab" data-p="verdict"><span class="n">02</span>Verdict</button>
+    <button class="tab" data-p="overhangs"><span class="n">03</span>Overhangs</button>
+    <button class="tab" data-p="numbers"><span class="n">04</span>Numbers</button>
+    <button class="tab" data-p="bear"><span class="n">05</span>Bear case</button>
+  </div>
+
+  <section class="panel active" data-panel="thesis">
+    <h2>Brighthouse Financial (BHF): The Buyer Walked, and the Capital Is Locked in Delaware</h2>
+    <p class="sub">Published 11 December 2026 — the full thesis, unchanged.</p>
+
+    <div class="thesis-body">
+    <h3>Why This Takes A Full Read</h3>
+    <p>Brighthouse Financial closed Friday at $26.83, down 38.7% on the week and 62% below the $70.00 a share that Aquarian Capital agreed to pay for it thirteen months ago. On Monday, 7 December, the board terminated the merger agreement: the deal had passed its 6 December outside date without insurance regulatory approvals in Delaware, New York and Massachusetts, and the company said Aquarian could not deliver binding commitment letters for a fully funded transaction beyond that date. Aquarian says its financing was binding and blames regulatory uncertainty. The stock fell from $43.78 to $35.76 on Monday. On Thursday the life insurers sold off together on fears about the value of private assets (MetLife fell 8%, Prudential 7%, Brighthouse 12%), and on Friday Brighthouse fell another 16% on no news I could find. That is 26% in two sessions.</p>
+    <p>That puts BHF 48.5% below its 200-week moving average of about $52, the deepest it has been under the line since the pandemic crash. It has been under the line fourteen times since it listed in 2017, with an average return after touching of 18.2%. The two long visits are the instructive ones: from June 2018 it spent 85 weeks under, fell 42% below the line and was down 8% a year later; from February 2020 it spent 53 weeks under, fell 64% below, and was up 11% a year later. This visit began in September, as the deal stalled, and the stock is now within reach of the 2020 lows, when it bottomed at $16.15.</p>
+    <p>I went through the third-quarter 10-Q, the earnings release and financial supplement, the termination 8-K, the original merger 8-K and its termination-fee terms, the 2026 proxy and the reporting on why the regulators stalled. Three things the headlines skipped decide the call. First, Brighthouse reports book value of $161.36 a share excluding unrealized investment losses and $57.59 including them, and the stock trades at 0.17 times the first and 0.47 times the second, a discount that only makes sense if the market believes most of that capital will never reach shareholders. Second, that belief has a specific source: the 10-Q says any dividend from Brighthouse Life Insurance Company in 2026 requires the approval of the Delaware Department of Insurance, the same regulator that sat on the Aquarian deal, and the holding company received no cash distributions from its operating subsidiaries in the first nine months of either 2025 or 2026. Third, the $225.5 million reverse termination fee that several reports held out as a consolation is, by the merger agreement's own terms, payable only if Brighthouse terminates after every closing condition is met and Aquarian then fails to close. Brighthouse terminated on the outside date with three regulatory approvals missing, so I count the fee at zero. What partly replaces it is a named suitor: Bloomberg reported in September that Talcott Financial Group, backed by Sixth Street, wrote to the board in August reaffirming that it wanted to buy Brighthouse if the Aquarian deal fell through.</p>
+    <p>My call is a speculative buy at $26.83. My base-case value is $32.52 a share, built on cash that can actually reach common shareholders, with distributions starting small in 2027 and a 14% cost of equity. The risk posture is plain: this is a leveraged annuity balance sheet in a market that has just decided to sell life insurers first and ask questions later, and the upside depends on regulators I do not control.</p>
+
+    <hr class="sec">
+    <h3>The Company: Nine Years of Shrinking to Grow Per Share</h3>
+    <p>Brighthouse is MetLife's former US retail annuity and life insurance business. MetLife separated it in 2017, distributing most of the shares to its own holders and disposing of the rest the following year. The business it spun out was, by design, the one MetLife wanted to stop owning: a large book of variable annuities with guaranteed living benefits sold before the financial crisis, and a block of universal life policies with secondary guarantees, both of which become expensive when interest rates fall and markets drop. The stock's first close, in July 2017, was $70.00. It has never closed above that level since.</p>
+    <p>The capital allocation story since the spin is a single strategy pursued for eight years: hold capital at the top of the regulatory range, hedge the legacy guarantees, sell newer products with more manageable risk, and use whatever capital is freed to buy back stock. The share count fell from 68 million at the end of 2022 to 57.5 million today, and from far more at the spin. Buybacks were $488 million in 2022, $250 million in each of 2023 and 2024, $102 million in 2025, and nothing in 2026 while the sale was pending. Brighthouse has never paid a common dividend.</p>
+    <table>
+      <tr><th>Year</th><th class="r">Net income (GAAP)</th><th class="r">Buybacks</th><th class="r">Shares at year end</th></tr>
+      <tr><td>2022</td><td class="r">$3,879M</td><td class="r">$488M</td><td class="r">68M</td></tr>
+      <tr><td>2023</td><td class="r">−$1,112M</td><td class="r">$250M</td><td class="r">64M</td></tr>
+      <tr><td>2024</td><td class="r">$388M</td><td class="r">$250M</td><td class="r">59M</td></tr>
+      <tr><td>2025</td><td class="r">$433M</td><td class="r">$102M</td><td class="r">57M</td></tr>
+      <tr><td>9M 2026</td><td class="r">$543M</td><td class="r">$0</td><td class="r">57.5M (Sep)</td></tr>
+    </table>
+    <p>The GAAP numbers swing by billions because the accounting for the legacy guarantees marks them to market every quarter while the hedges and the reserves do not always move together. Management steers by statutory capital and a non-GAAP measure, adjusted earnings, and I will too, with the caveat that adjusted earnings for a company like this are an estimate of what the business would earn if markets behaved.</p>
+    <p>The product shift is the part of the story that worked. Brighthouse's main product today is the Shield Level annuity, a registered index-linked annuity that gives buyers a share of market gains with a buffer against losses, and that carries far less tail risk for the insurer than the old variable annuities with lifetime income guarantees. Shield sales were $2.1 billion of the $2.4 billion of annuity sales in the third quarter. Index-linked annuity account balances in the general account grew from $52.6 billion at the start of the year to $55.0 billion in September, the largest policyholder balance on the books.</p>
+    <p>The sale process is the most recent chapter. In November 2025 Brighthouse agreed to sell itself to Aquarian, a private-capital-backed insurance holding company, for $70.00 a share in cash, about $4.1 billion. Shareholders approved it on 12 February 2026. By September every condition except the insurance regulators' sign-off had been met, which automatically pushed the outside date to 6 December. The approvals never came. Delaware's insurance department said publicly in August that it had hired outside specialists for the review and that no hearing had been scheduled. Bloomberg reported that the regulator questioned Aquarian's founder about where the money was coming from and how it would be used; Mubadala Capital, the Abu Dhabi sovereign fund's alternative asset arm, had reportedly agreed to backstop about $3 billion. As late as 5 November, Brighthouse said both sides were discussing an extension and "remain committed to the merger." On 7 December the board walked away instead, and said it would "continue to pursue the potential sale of the company."</p>
+
+    <hr class="sec">
+    <h3>The Management Team</h3>
+    <p><b>Eric Steigerwalt</b> has been president and CEO since 2016, before the spin, and ran MetLife's US retail business as an executive vice president from 2012 to 2017 after joining MetLife in 1998. He has run the same book for fourteen years, through the spin, the 2020 crash, the 2022 rate shock and a sale that failed at the last step. His 2025 compensation was $10.46 million. His statement this week: "Even as we pursue the potential sale of the company, we remain focused on executing our priorities in service of all our stakeholders."</p>
+    <p><b>Ed Spehar</b> is CFO, <b>Myles Lambert</b> COO, <b>John Rosenthal</b> chief investment officer and <b>Allie Lin</b> general counsel. Rosenthal's role matters more than usual this month: the investment portfolio, and in particular its private placements and commercial mortgage loans, is what the market sold this week, and what Delaware wanted to know Aquarian's plans for.</p>
+    <p><b>Chuck Chaplin</b> chairs the board, which the proxy lists at nine directors. The board ran the sale process, agreed to the Aquarian price, and terminated it. Its credibility now rests on whether it can find a buyer regulators will approve, at a price shareholders will accept, without a year-long review.</p>
+    <p>Alignment is limited. Insiders own about 1.4% of the stock, compensation is paid in a mix of cash and equity, and there has been no open-market insider buying in my data. A management team whose stated priority is selling the company has, by definition, decided that the public market will not pay it for what it owns.</p>
+
+    <hr class="sec">
+    <h3>The Business: Four Segments, One Statutory Balance Sheet</h3>
+    <p>Brighthouse reports four segments. They share one investment portfolio and, more importantly, one regulatory capital position, so the segment earnings are less independent than the tables make them look. Third-quarter adjusted earnings by segment:</p>
+    <table>
+      <tr><th>Segment</th><th class="r">Q3 2026</th><th class="r">Q2 2026</th><th class="r">Q3 2025</th></tr>
+      <tr><td>Annuities</td><td class="r">$301M</td><td class="r">$349M</td><td class="r">$304M</td></tr>
+      <tr><td>Life</td><td class="r">$91M</td><td class="r">−$4M</td><td class="r">$40M</td></tr>
+      <tr><td>Run-off</td><td class="r">$166M</td><td class="r">−$56M</td><td class="r">$641M</td></tr>
+      <tr><td>Corporate &amp; Other</td><td class="r">−$31M</td><td class="r">−$31M</td><td class="r">−$15M</td></tr>
+      <tr><td><b>Total</b></td><td class="r"><b>$527M</b></td><td class="r"><b>$258M</b></td><td class="r"><b>$970M</b></td></tr>
+    </table>
+    <p>Both third quarters include large "notable items" from the annual actuarial review: $314 million favorable this year and $709 million last year. Excluding them, adjusted earnings were $213 million in Q3 2026, $258 million in Q2 and $251 million in Q1, about $16.65 a share annualized on the 57.8 million diluted shares.</p>
+
+    <p class="eyebrow">1. Annuities: the franchise</p>
+    <p>Annuities is the growth business and the bulk of earnings: Shield Level annuities, legacy variable annuities, fixed and fixed index annuities, and income annuities. Adjusted revenues were $1,333 million in Q3, of which $783 million was net investment income and $361 million policy fees. Annuity sales were $2.4 billion, flat sequentially and down 12% from a year earlier as fixed annuity sales fell. Variable and Shield account value was $129.7 billion at 30 September, and the in-force book is running off: net outflows on those products were $2.5 billion in the quarter, and another $0.7 billion on fixed annuities. New Shield sales are slowing the shrinkage without stopping it.</p>
+    <table>
+      <tr><th>Annuities</th><th class="r">Q3 2026</th><th class="r">Q3 2025</th></tr>
+      <tr><td>Adjusted earnings</td><td class="r">$301M</td><td class="r">$304M</td></tr>
+      <tr><td>Sales</td><td class="r">$2,413M</td><td class="r">$2,731M</td></tr>
+      <tr><td>of which Shield Level</td><td class="r">$2.1B</td><td class="r">n/a</td></tr>
+      <tr><td>Variable and Shield account value</td><td class="r">$129.7B</td><td class="r">$130.5B</td></tr>
+      <tr><td>Fixed annuity account value</td><td class="r">$16.5B</td><td class="r">$18.5B</td></tr>
+      <tr><td>Variable and Shield net flows</td><td class="r">−$2,529M</td><td class="r">−$2,285M</td></tr>
+    </table>
+
+    <p class="eyebrow">2. Life: small, and shrinking</p>
+    <p>Life sells mostly SmartCare, a hybrid life and long-term care product, plus term and universal life. Sales were $36 million in Q3, and adjusted revenues for the first nine months fell 12% to $769 million. Adjusted earnings swing with mortality and the actuarial review: $91 million in Q3 after a $4 million loss in Q2.</p>
+    <table>
+      <tr><th>Life</th><th class="r">Q3 2026</th><th class="r">Q3 2025</th></tr>
+      <tr><td>Adjusted earnings</td><td class="r">$91M</td><td class="r">$40M</td></tr>
+      <tr><td>Sales</td><td class="r">$36M</td><td class="r">$38M</td></tr>
+      <tr><td>Adjusted revenues</td><td class="r">$268M</td><td class="r">n/a</td></tr>
+    </table>
+
+    <p class="eyebrow">3. Run-off: the legacy that made MetLife leave</p>
+    <p>Run-off holds products no longer sold: universal life with secondary guarantees (ULSG), structured settlements, pension risk transfer, company-owned life insurance and certain funding agreements. ULSG is the problem child: its liabilities depend heavily on long-term interest rate assumptions, and its earnings swing with the annual review. Run-off earned $641 million in Q3 2025 on a favorable review and $166 million this Q3; it lost $56 million in Q2. Assumption changes moved ULSG liabilities by $236 million in the first nine months of 2026 and by $1.2 billion in the same period of 2025.</p>
+    <table>
+      <tr><th>Run-off</th><th class="r">Q3 2026</th><th class="r">Q2 2026</th><th class="r">Q3 2025</th></tr>
+      <tr><td>Adjusted earnings</td><td class="r">$166M</td><td class="r">−$56M</td><td class="r">$641M</td></tr>
+      <tr><td>Adjusted revenues</td><td class="r">$366M</td><td class="r">n/a</td><td class="r">n/a</td></tr>
+    </table>
+
+    <p class="eyebrow">4. Corporate &amp; Other: where the leverage sits</p>
+    <p>Corporate &amp; Other holds the debt, the preferred stock and the holding company. Long-term debt is $3,153 million, with interest of $38 million a quarter. Preferred stock is $1,699 million across four series, with dividends of about $26 million a quarter. That is roughly $254 million a year of fixed charges ($152 million of interest and $102 million of preferred dividends) ahead of common shareholders, against holding company liquid assets of $972 million, of which $916 million sits at Brighthouse Financial itself.</p>
+    <table>
+      <tr><th>Corporate &amp; holding company</th><th class="r">Value</th></tr>
+      <tr><td>Long-term debt</td><td class="r">$3,153M</td></tr>
+      <tr><td>Preferred stock</td><td class="r">$1,699M</td></tr>
+      <tr><td>Interest + preferred dividends, annualized</td><td class="r">~$254M</td></tr>
+      <tr><td>Holding company liquid assets (30 Sep)</td><td class="r">$972M</td></tr>
+      <tr><td>Tax receivable agreement payable to MetLife</td><td class="r">$328M</td></tr>
+    </table>
+
+    <hr class="sec">
+    <h3>Why $161 Of Book Trades At $27</h3>
+    <p>Brighthouse reports three different measures of what it is worth, and they disagree by a factor of six.</p>
+    <table>
+      <tr><th>Measure (30 Sep 2026)</th><th class="r">Total</th><th class="r">Per share</th><th class="r">Price ÷</th></tr>
+      <tr><td>Common equity excluding AOCI</td><td class="r">$9,280M</td><td class="r">$161.36</td><td class="r">0.17x</td></tr>
+      <tr><td>Common equity including AOCI</td><td class="r">$3,312M</td><td class="r">$57.59</td><td class="r">0.47x</td></tr>
+      <tr><td>Statutory total adjusted capital (combined)</td><td class="r">$4,800M</td><td class="r">~$83</td><td class="r">0.32x</td></tr>
+      <tr><td>Aquarian's agreed price</td><td class="r">$4.1B</td><td class="r">$70.00</td><td class="r">0.38x</td></tr>
+    </table>
+    <p>The gap between the first two lines is $5,968 million of accumulated other comprehensive loss, mostly unrealized losses on bonds bought when rates were lower. Fixed maturities with an amortized cost of $86.3 billion are worth $77.3 billion. If those bonds are held to maturity and pay, the losses reverse. If the company has to sell them, or if credit losses arrive, they become real. The market is treating AOCI as real, which is the conservative reading.</p>
+    <p>The maturity schedule tells me how much of that loss is temporary. Of the $86.3 billion of fixed maturities at amortized cost, $5.0 billion matures within a year and $21.5 billion in one to five years, together about $26.5 billion, or 31% of the book. Another $21.2 billion is structured securities that amortize as the underlying loans pay down. As those bonds mature at par and the cash is reinvested at today's higher yields, the unrealized loss on them disappears and net investment income rises. On those bonds alone the market value is about $1.1 billion below cost, and that gap closes mechanically within five years if they pay. The long bonds, $25.9 billion due after ten years and worth $20.2 billion, carry most of the loss and will keep it for a long time. By my arithmetic, about an eighth of the $9.0 billion pre-tax unrealized loss heals on its own by 2031, and the rest depends on rates or on holding to maturity.</p>
+    <p>The third line is the one regulators use, and the one that decides whether cash can leave the insurance companies. Combined statutory total adjusted capital fell from $5.4 billion a year ago to $4.8 billion, and the estimated combined risk-based capital ratio is 415% to 435%, inside the company's 400% to 450% target range but down from 456% at year-end 2025 and 430% to 450% in June. The September figure already includes a $600 million dividend pulled up from the captive reinsurer, which I come back to below. Statutory capital per share, about $83, is the closest thing to a regulator's view of the equity, and the stock trades at a third of it.</p>
+    <p>The fourth line is the market's own test. A buyer with full diligence agreed to pay $70.00, which is 0.43 times today's book excluding AOCI. That price is the best evidence I have of what an informed private buyer thought the company was worth with full access to the books. The stock now trades at 38% of it.</p>
+    <p>So the question for this stock is what share of that capital ever reaches common shareholders, and when. The answer depends on Delaware.</p>
+
+    <hr class="sec">
+    <h3>The Delaware Bottleneck</h3>
+    <p>The 10-Q says plainly: "Any payment of dividends by Brighthouse Life Insurance Company in 2026 would be subject to Delaware Department of Insurance approval." Brighthouse Life Insurance Company is the main operating insurer. An insurer can normally pay "ordinary" dividends up to a formula limit without asking; anything above that, or any dividend when the formula allows none, is "extraordinary" and needs the regulator's approval. In 2026 every dollar needs approval.</p>
+    <p>The same filing says that during the first nine months of both 2025 and 2026, Brighthouse Financial "did not receive any cash distributions from BH Holdings," the intermediate holding company above the insurers. The $102 million of buybacks in the first half of 2025 came out of cash already at the top of the group, and that cash is not being replenished from below. Delaware did approve an extraordinary dividend this year, $600 million from Brighthouse Reinsurance Company of Delaware, but it went to Brighthouse Life Insurance Company, deeper inside the group, and not to shareholders.</p>
+    <p>The $600 million internal dividend matters twice. First as evidence: Delaware will approve extraordinary dividends inside the group when it is comfortable with where the money ends up, and moving capital from the captive reinsurer to the main operating insurer strengthens the entity the regulator protects. Second as arithmetic: combined total adjusted capital fell $144 million in the third quarter even after that $600 million arrived, so the insurers consumed roughly $744 million of capital in three months, from the rise in rates, the annual actuarial review and the switch to the NAIC's new economic scenario generator. Scale the midpoint by total adjusted capital without the captive's money and, by my arithmetic, the ratio lands in the high 300s, below the target range. Letting cash leave that entity for the holding company, and from there to shareholders, is the step it has not yet taken. The question for 2027 is whether a year-end capital ratio back at the top of the target range, with no sale pending, changes that.</p>
+    <p>Now put that next to the fixed charges. The holding company needs about $254 million a year for interest and preferred dividends. It has $972 million of liquid assets. Without upstream dividends, that covers just under four years of fixed charges and nothing for common shareholders. The holding company's liquid assets rose from $911 million at year-end to $972 million in September. The cash is holding steady, and none of it is building up for shareholders.</p>
+    <p>This is why the market prices the equity as it does. Book value that cannot be distributed is worth what someone will pay for the whole company, or what regulators will eventually let out, discounted for how long that takes. The Aquarian failure answered the first question badly: a private-capital buyer could not get approved in thirteen months. It also tells me something about the second. A regulator that did not approve an owner with an aggressive investment strategy in thirteen months has every reason to be conservative about letting capital leave under the current owner, at least until the risk-based capital ratio is comfortably above its range.</p>
+    <p>My base case assumes Delaware allows modest dividends from 2027, rising as the capital ratio recovers, and that the holding company keeps its own cash for fixed charges and as a buffer. Cash reaching common holders, mostly as buybacks: $50 million in 2027, $150 million in 2028, $250 million in 2029, then $300 to $325 million a year. That is below the $250 million a year bought back in 2023 and 2024 until 2029, and about where the company was before the sale. The bear case is that nothing reaches common holders until 2030.</p>
+
+    <hr class="sec">
+    <h3>What $70 Was Telling You</h3>
+    <p>The sale price contains two pieces of information, and the market is reading only the bad one. The bad one: a buyer with full diligence valued the company at 0.43 times its own book excluding AOCI, which says that a private buyer also discounted the capital heavily for the legacy guarantees and the hedging cost. The good one: that same buyer was willing to pay $70 in cash, 2.6 times today's price, for the right to own and run it.</p>
+    <p>The deal failed on approvals and financing. Aquarian says its financing was binding and blames regulatory uncertainty; Brighthouse says the commitments did not extend past the deadline. Either way, nothing in the termination says the business is worth less than it was in November 2025. Since then, adjusted earnings excluding notable items have run at $213 to $258 million a quarter, roughly where they were, and the company has kept selling $2.4 billion of annuities a quarter.</p>
+    <p>Three things bear on whether another buyer appears. First, the board has said it will keep pursuing a sale, and the company has now been shopped thoroughly; any serious buyer already knows the books. Second, there is at least one: Bloomberg reported on 22 September that Talcott Financial Group, the Sixth Street-backed insurer, had written to the board in August reaffirming its wish to take over Brighthouse if the Aquarian deal fell through. No price was reported. Third, the regulatory climate is the obstacle. Talcott is itself a private-capital-backed insurer, the category whose Delaware review ran thirteen months without a decision. A strategic buyer, an established insurer with its own approved investment operation, would face an easier review and probably pay less.</p>
+    <p>The merger agreement shapes both the fee people are hoping for and one they are not watching. The $225.5 million Parent Termination Fee is payable only under Section 8.1(d)(iii): every condition satisfied, Brighthouse ready to close, and Aquarian failing to close within five business days. Brighthouse terminated under Section 8.1(b)(ii), the outside date, with the regulatory condition unmet. Aquarian says its financing was "committed, binding and in place"; Brighthouse says Aquarian could not deliver commitment letters beyond 6 December. Either way the contract does not route this termination to the fee, and I count it at zero. Running the other way, Section 8.3(b) makes Brighthouse pay Aquarian $143.5 million, about $2.48 a share, if it terminated on the outside date while an acquisition proposal was outstanding and then signs and completes a sale within twelve months. Whether Talcott's letter counts is not public.</p>
+    <p>One more detail in the filings changes what a buyer pays. Brighthouse owes MetLife $328 million, about $5.67 a share, under a tax receivables agreement from the separation, and the 10-Q says that payable "would be accelerated upon closing of the Merger." A standalone Brighthouse pays it over time. If a future sale carries the same acceleration, the buyer funds the whole amount at closing and prices that in. The liability is the same either way; what differs is timing, and a buyer's per-share price will sit a little below the value of the same cash flows to a patient holder.</p>
+    <p>Then there is the sector. On Thursday life insurers and the private-asset managers that feed them, Apollo and Blackstone among them, sold off together on fears about the value of private assets. Brighthouse's portfolio is mostly public: 82% of its fixed maturities are publicly traded and 18%, $13.9 billion, privately placed. Its commercial mortgage book is the line I would watch: $2.2 billion of loans carry loan-to-value ratios above 80%. That exposure is real and disclosed, and it is a reason for a discount. A 26% fall in two days for a portfolio that is 82% public bonds looks to me like the market selling the group first and sorting later, with a failed deal making Brighthouse the easiest name to sell.</p>
+
+    <hr class="sec">
+    <h3>NPV Estimate</h3>
+    <p>For an insurer, the value to common shareholders is the cash that regulators allow out of the insurance companies, after the holding company pays its interest and preferred dividends. I value BHF on that: a six-year projection of cash distributed to common holders from 2027 to 2032, discounted at a 14% cost of equity, with a terminal value at 0% growth. The discount rate is high on purpose. The measured beta of 0.84 understates the risk of a company whose distributions depend on regulatory approval and whose capital moves with equity markets and credit spreads; I add a premium of about four points for that. The zero terminal growth reflects a book whose legacy blocks shrink while new business replaces them.</p>
+    <p>The table below uses the columns this site uses for every company. For an insurer, revenue is adjusted revenue (nine-month 2026 adjusted revenue of $6.3 billion annualizes to $8.4 billion), and adjusted earnings excluding notable items stand in for EBITDA, which has no meaning for a business whose interest expense and investment income are its operations. "FCF" is cash distributed to common shareholders.</p>
+    <table>
+      <tr><th>Year</th><th class="r">Revenue</th><th class="r">Growth</th><th class="r">EBITDA (adj. earnings)</th><th class="r">Margin</th><th class="r">FCF (to common)</th><th class="r">Disc. FCF</th></tr>
+      <tr><td>2027</td><td class="r">$8.40B</td><td class="r">0%</td><td class="r">$900M</td><td class="r">10.7%</td><td class="r">$50M</td><td class="r">$43.9M</td></tr>
+      <tr><td>2028</td><td class="r">$8.48B</td><td class="r">1%</td><td class="r">$925M</td><td class="r">10.9%</td><td class="r">$150M</td><td class="r">$115.4M</td></tr>
+      <tr><td>2029</td><td class="r">$8.57B</td><td class="r">1%</td><td class="r">$950M</td><td class="r">11.1%</td><td class="r">$250M</td><td class="r">$168.7M</td></tr>
+      <tr><td>2030</td><td class="r">$8.65B</td><td class="r">1%</td><td class="r">$950M</td><td class="r">11.0%</td><td class="r">$300M</td><td class="r">$177.6M</td></tr>
+      <tr><td>2031</td><td class="r">$8.74B</td><td class="r">1%</td><td class="r">$975M</td><td class="r">11.2%</td><td class="r">$325M</td><td class="r">$168.8M</td></tr>
+      <tr><td>2032</td><td class="r">$8.83B</td><td class="r">1%</td><td class="r">$975M</td><td class="r">11.0%</td><td class="r">$325M</td><td class="r">$148.1M</td></tr>
+    </table>
+    <p>The revenue and earnings columns are context; only the distribution column drives the value. Adjusted earnings of about $900 to $975 million a year compare with about $960 million annualized from the first three quarters of 2026 excluding notable items. The gap between what the company earns and what I let it distribute, roughly two-thirds of earnings retained in the early years, is my estimate of what Delaware and the rating agencies will require it to keep while the capital ratio rebuilds.</p>
+    <p>Discounted distributions sum to $823 million. The terminal value is $2.32 billion, worth $1.06 billion today. I add nothing for holding company cash, which I treat as reserved for $254 million a year of interest and preferred dividends, and nothing for Aquarian's reverse termination fee, which the contract does not route to this termination. Debt and preferred stock are already accounted for, since the distributions are what is left after paying them. Equity value is $1.88 billion, or <b>$32.52 per share</b> on a fully diluted count of 57.8 million shares.</p>
+    <table>
+      <tr><th>Share count component</th><th class="r">Shares</th></tr>
+      <tr><td>Common shares outstanding, 30 Sep 2026</td><td class="r">57,512,254</td></tr>
+      <tr><td>Dilutive effect of share-based awards (Q3 EPS note)</td><td class="r">307,333</td></tr>
+      <tr><td>Stock options (166,769 at a $53.47 average strike, out of the money)</td><td class="r">0</td></tr>
+      <tr><td>Warrants, convertibles</td><td class="r">none</td></tr>
+      <tr><td><b>Fully diluted</b></td><td class="r"><b>57,819,587</b></td></tr>
+    </table>
+    <p>The 307,333 is the company's own treasury-method count for the quarter. The gross pool is larger: at year-end 2025 there were 514,891 employee RSUs, 87,394 director RSUs and PSUs worth up to 1,674,258 shares at the 160% maximum payout (about 1.05 million at target). Counting every RSU and target PSU gross would lift the count to about 59.2 million and cut my value by about $0.74 a share. The preferred stock is not convertible and sits ahead of common in the distribution waterfall; I deduct its dividends from distributions instead of adding shares.</p>
+    <p>Sensitivity, per share:</p>
+    <table>
+      <tr><th>Cost of equity</th><th class="r">g = −2%</th><th class="r">g = 0%</th><th class="r">g = 2%</th></tr>
+      <tr><td>12%</td><td class="r">$35.19</td><td class="r">$38.98</td><td class="r">$44.30</td></tr>
+      <tr><td>13%</td><td class="r">$32.37</td><td class="r">$35.49</td><td class="r">$39.76</td></tr>
+      <tr><td>14%</td><td class="r">$29.91</td><td class="r">$32.52</td><td class="r">$35.99</td></tr>
+      <tr><td>15%</td><td class="r">$27.76</td><td class="r">$29.95</td><td class="r">$32.81</td></tr>
+      <tr><td>16%</td><td class="r">$25.85</td><td class="r">$27.71</td><td class="r">$30.10</td></tr>
+    </table>
+    <p>Two variants frame it. A bear case (nothing to common until 2030, then $150 million, $200 million and $200 million, held flat, at a 15% cost of equity) gives $14.67. A bull case (Delaware approves normal dividends from 2027: $300, $350, $400, $425, $450 and $450 million, held flat, plus $400 million of holding company cash counted as excess, at 13%) gives $62.27. Nearly every cell of the sensitivity table sits above the current price, which tells me the market is pricing something closer to my bear case: capital that stays locked for years.</p>
+    <p>Multiple sanity check. At $26.83 the market cap is $1.55 billion. That is 1.6 times annualized adjusted earnings excluding notable items of about $16.65 a share, 0.17 times book excluding AOCI, 0.47 times book including AOCI, and about 0.32 times statutory capital. Jackson Financial, the closest listed peer, trades at about 0.93 times book including AOCI and 3.4 times consensus forward earnings. Even after a large discount for the legacy book and the trapped capital, the gap is wide.</p>
+
+    <hr class="sec">
+    <h3>BHF vs. JXN: The Head-to-Head</h3>
+    <p>Jackson Financial is the obvious comparison: another US annuity writer with a legacy variable annuity book, also separated from a larger parent (Prudential plc in 2021), also selling registered index-linked annuities to diversify. The difference this week is that Jackson's capital flows to its shareholders and Brighthouse's does not.</p>
+    <table>
+      <tr><th>Measure</th><th class="r">BHF</th><th class="r">JXN</th></tr>
+      <tr><td>Share price (11 Dec)</td><td class="r">$26.83</td><td class="r">~$110</td></tr>
+      <tr><td>Market cap</td><td class="r">$1.55B</td><td class="r">~$7.27B</td></tr>
+      <tr><td>Price / book (incl. AOCI)</td><td class="r">0.47x</td><td class="r">~0.93x</td></tr>
+      <tr><td>Risk-based capital ratio (Q3)</td><td class="r">415–435% (est.)</td><td class="r">524% (est.)</td></tr>
+      <tr><td>Holding company liquidity (30 Sep)</td><td class="r">$972M</td><td class="r">~$1.4B (vs $325M buffer)</td></tr>
+      <tr><td>Q3 cash returned to common</td><td class="r">$0</td><td class="r">$291M</td></tr>
+      <tr><td>Q3 common dividends</td><td class="r">none</td><td class="r">$61M</td></tr>
+    </table>
+    <table>
+      <tr><th>Capital flow</th><th>BHF</th><th>JXN</th></tr>
+      <tr><td>Upstream dividends in 2026</td><td>None to the holding company; any BLIC dividend needs Delaware approval</td><td>$325M distribution from the operating company in Q3</td></tr>
+      <tr><td>Buybacks in 2026</td><td>None (sale pending)</td><td>$230M in Q3 alone; authorization raised by $1B</td></tr>
+      <tr><td>Strategic status</td><td>Sale terminated; seeking another buyer</td><td>Independent, returning capital</td></tr>
+    </table>
+    <p>Three things stand out. First, Jackson's risk-based capital ratio is about 100 points higher, while Brighthouse sits at the low end of its own range and got there with help from its captive. That gap is the reason one regulator lets capital out and the other does not. Second, the market pays Jackson about twice Brighthouse's multiple of book for the privilege of receiving that capital: $291 million to common holders in one quarter, against nothing at Brighthouse all year. Third, the comparison shows the path for Brighthouse if it stays independent: rebuild the capital ratio toward 500%, start upstream dividends, and earn a Jackson-like multiple over several years.</p>
+    <p>What would Brighthouse need to close the gap? Roughly $850 million of additional statutory capital to lift a 425% ratio to 500% at today's required capital (my arithmetic on the $4.8 billion of total adjusted capital), or a similar cut in required capital through reinsurance of the legacy blocks, and a regulator willing to approve regular dividends. Brighthouse has been independent for nine years and is, in this respect, starting over.</p>
+
+    <hr class="sec">
+    <h3>The Risks</h3>
+    <p><b>The capital stays locked.</b> If Delaware does not approve dividends from Brighthouse Life Insurance Company for several years, common holders receive nothing while the holding company's $972 million covers about four years of interest and preferred dividends. My bear case, at $14.67, assumes nothing until 2030.</p>
+    <p><b>Markets and rates move against the hedges.</b> The legacy variable annuity and ULSG books make statutory capital sensitive to equity markets, interest rates and credit spreads. A market decline or a sharp move in rates can cut the risk-based capital ratio below the 400% target, which would end any prospect of dividends and could require new capital.</p>
+    <p><b>Credit losses in the portfolio.</b> $13.9 billion of privately placed bonds, $22.4 billion of mortgage loans including $2.2 billion of commercial loans above 80% loan-to-value, and $4.6 billion of limited partnerships. This week's sector sell-off priced private credit risk across the industry. Credit losses would hit statutory capital directly.</p>
+    <p><b>No buyer, or a cheap one.</b> The sale process has been run once to the end and failed on approvals. Private-capital buyers face a hostile regulatory climate; strategic buyers may offer far less than $70. A sale at $35 to $45 would still be above today's price, but well below the value this thesis implies for the bull case.</p>
+    <p><b>Ratings.</b> A downgrade of the insurers' financial strength ratings would hurt annuity sales, which depend on distribution partners' comfort with the carrier, and would raise the cost of the hedging program. A failed sale, a falling capital ratio and a 60% share price decline are the facts a rating committee reads together.</p>
+    <p><b>Actuarial reviews.</b> The annual review moved Run-off earnings by hundreds of millions in each of the last two years. A large unfavorable assumption change, especially on ULSG interest rates or policyholder behavior in the variable annuities, would reduce capital and book value at once.</p>
+    <p><b>The captive is doing the work.</b> The September capital ratio sits inside its range only because $600 million came up from Brighthouse Reinsurance Company of Delaware; the insurers consumed about $744 million of capital in the quarter. The captive's capacity to keep doing that is finite and undisclosed. If the fourth quarter consumes capital at anything like the third quarter's pace without another transfer, the ratio leaves the range and my 2027 distributions do not happen.</p>
+    <p><b>A sale that costs a fee.</b> If Talcott's August letter counts as an outstanding acquisition proposal under the merger agreement, a sale signed and completed within twelve months of termination would owe Aquarian $143.5 million, about $2.48 a share, and a buyer would price that in.</p>
+
+    <hr class="sec">
+    <h3>The Path From Here</h3>
+    <p>Brighthouse is a solvent, regulated insurer with $4.8 billion of statutory capital, a risk-based capital ratio inside its target range, $972 million at the holding company, a product that sells $2 billion a quarter, and adjusted earnings of about $16 a share before notable items. It is also a company whose capital cannot reach its shareholders without permission, after a year in which the regulator it needs permission from did not approve its sale in time.</p>
+    <p>At $26.83 the market is pricing that permission as close to never. My base case gives Delaware three years to let a modest stream of cash out and values the result at $32.52, with a sensitivity range that sits almost entirely above the current price. Weight that with the bear and bull cases and a 15% chance that another buyer pays around $50, and the anchor is about $35. Aquarian's termination fee adds nothing; the contract does not route this termination to it. That is a speculative buy: cheap on any measure that assumes the capital eventually moves, and exactly fairly priced on a measure that assumes it never does.</p>
+    <p>The evidence that will settle it comes in a defined order. The fourth-quarter results, around 22 February 2027, will report the year-end risk-based capital ratio, which is the first hard number on whether capital is rebuilding without help from the captive, and any word on a new sale process or a resumed buyback. The statutory annual statements in early 2027 will show Brighthouse Life Insurance Company's dividend capacity for 2027. Any Delaware-approved dividend to the holding company, or any resumption of buybacks, would be the clearest possible signal that the bottleneck has opened.</p>
+
+    <div class="note" style="margin-top:28px"><b>Disclaimer.</b> Not financial advice. Do your own research. All figures from company filings and public disclosures. Price at publish: $26.83 (11 December 2026).</div>
+    </div>
+  </section>
+
+  <section class="panel" data-panel="verdict">
+    <h1 class="verdict">Priced as if the capital never leaves Delaware.</h1>
+    <p class="sub">Brighthouse trades at 0.17 times book excluding AOCI and 38% of the price a buyer agreed to pay, because its main insurer cannot pay a dividend without regulatory approval. If the regulator lets even a modest stream of cash out from 2027, the shares are worth more than $30; if it never does, they are worth about today's price.</p>
+
+    <div class="callbar">
+      <span class="pill">Call<b style="color:var(--gain)">Speculative buy</b></span>
+      <span class="pill">Conviction<b>Low-moderate</b></span>
+      <span class="pill lean">Net overhang lean<b>Mixed, slightly positive</b></span>
+      <span class="pill">Recognition<b>Q4 print + year-end RBC · ~22 Feb 2027</b></span>
+    </div>
+
+    <div class="gauge">
+      <div class="gauge-head"><span class="l">Recognition gap</span><span class="t">resolves ~ Feb 2027 · year-end capital</span></div>
+      <div class="track">
+        <div class="axis"></div>
+        <div class="gapfill" style="left:33.54%;right:56.07%"></div>
+        <div class="mk p" style="left:33.54%"><div class="d"></div><div class="v">$26.83</div><div class="c">price now</div></div>
+        <div class="mk f" style="left:43.93%"><div class="d"></div><div class="v">~$35.14</div><div class="c">driver-adjusted</div></div>
+      </div>
+      <div class="gnote">axis $0–$80 · anchor = 25% bear distribution DCF ($14.67) + 45% base DCF ($32.52) + 15% bull DCF ($62.27) + 15% sale at $50 · my own DCF (thesis tab) runs ~$32.52 · ~31% upside to the anchor, ~21% to my DCF · no value for Aquarian's $225.5M reverse fee, which the merger agreement does not route to an outside-date termination</div>
+    </div>
+    <p>All three DCFs value the same thing: cash distributed to common holders after interest and preferred dividends, from 2027 to 2032, with 57.8 million diluted shares. They differ on when Delaware lets cash out, how much, and the discount rate (15% in the bear case, 14% in the base, 13% in the bull). The 15% weight on a sale at $50 is a judgment: Talcott has said in writing that it wants the company, and a strategic buyer would face an easier review. I expect either to pay well below Aquarian's $70 and well above today's price.</p>
+    <p>The analyst range in my data runs from $25 to $50, with a mean of $44 across six analysts, mostly set before this week. Those targets lean on book value and the deal price. Mine leans on the dividend bottleneck, which is why it sits lower.</p>
+    <div class="note"><b>Key levels.</b> About $52 is the 200-week line; $16.15 was the March 2020 low; $70.00 is the dead deal price and the 2017 first trade. The thesis needs a year-end risk-based capital ratio of 400% or more and the first upstream dividend to the holding company in 2027. I assign nothing to Aquarian's reverse termination fee.</div>
+  </section>
+
+  <section class="panel" data-panel="overhangs">
+    <h2>Overhang ledger</h2>
+    <p class="sub">Drivers the metrics don't show yet, scored materiality × unpriced × low-attention × linkage. Net lean mixed and slightly positive: the largest risk is priced in heavily after a 39% week, and two of the positives cost nothing at today's price.</p>
+
+    <div class="ohcard risk">
+      <div class="oh-top"><span class="arr">▼</span><span class="oh-title">Delaware keeps the capital locked</span><span class="oh-layer">regulatory · 1st-order</span><span class="oh-score">0.52</span></div>
+      <div class="sbar"><i style="width:52%"></i></div>
+      <div class="oh-mech">Any 2026 dividend from Brighthouse Life Insurance Company needs Delaware's approval, and the holding company received no distributions from its subsidiaries in nine months of 2025 or 2026. The regulator that did not approve the sale in thirteen months has no reason to rush. Without upstream cash, $972M at the holding company covers about four years of interest and preferred dividends and nothing for common holders.</div>
+      <div class="oh-foot"><div class="ff"><b>Priced in</b>High</div><div class="ff"><b>Attention</b>Low on the dividend mechanics</div><div class="ff"><b>Trigger</b>2027 statutory filings; first upstream dividend</div></div>
+    </div>
+
+    <div class="ohcard risk">
+      <div class="oh-top"><span class="arr">▼</span><span class="oh-title">Private credit and commercial mortgages</span><span class="oh-layer">sector · 2nd-order</span><span class="oh-score">0.42</span></div>
+      <div class="sbar"><i style="width:42%"></i></div>
+      <div class="oh-mech">The sector sold off on private-credit fears this week. Brighthouse holds $13.9B of private placements (18% of bonds), $22.4B of mortgage loans including $2.2B of commercial loans above 80% loan-to-value, and $4.6B of limited partnerships. Credit losses hit statutory capital directly and would push dividends further out.</div>
+      <div class="oh-foot"><div class="ff"><b>Priced in</b>Medium-high</div><div class="ff"><b>Attention</b>High for the sector</div><div class="ff"><b>Trigger</b>Q4 credit allowances and mortgage loan losses</div></div>
+    </div>
+
+    <div class="ohcard risk">
+      <div class="oh-top"><span class="arr">▼</span><span class="oh-title">The franchise after a failed sale</span><span class="oh-layer">micro · distribution</span><span class="oh-score">0.30</span></div>
+      <div class="sbar"><i style="width:30%"></i></div>
+      <div class="oh-mech">Annuities are sold through banks and broker-dealers that watch carrier strength. Thirteen months of pending sale, a public failure and a 60% share price fall give those partners a reason to steer clients elsewhere, and rating agencies a reason to look harder. Annuity sales were already down 12% year on year in Q3.</div>
+      <div class="oh-foot"><div class="ff"><b>Priced in</b>Medium</div><div class="ff"><b>Attention</b>Low</div><div class="ff"><b>Trigger</b>Q4 sales; rating agency actions</div></div>
+    </div>
+
+    <div class="ohcard up">
+      <div class="oh-top"><span class="arr">▲</span><span class="oh-title">The buyback ban is gone</span><span class="oh-layer">micro · capital</span><span class="oh-score">0.30</span></div>
+      <div class="sbar"><i style="width:30%"></i></div>
+      <div class="oh-mech">The merger agreement barred share repurchases until closing or termination. Termination lifted it. $441M remains on the 2023 authorization, and $916M of liquid assets sit at Brighthouse Financial itself. Most of that cash is spoken for by interest and preferred dividends, but even $50M bought at 0.17x book ex-AOCI retires about 3% of the shares and would tell me management believes upstream dividends are coming.</div>
+      <div class="oh-foot"><div class="ff"><b>Priced in</b>Low</div><div class="ff"><b>Attention</b>Low</div><div class="ff"><b>Trigger</b>Any repurchase in Q1 2027 or a statement on the Q4 call</div></div>
+    </div>
+
+    <div class="ohcard up">
+      <div class="oh-top"><span class="arr">▲</span><span class="oh-title">A second buyer with a cleaner approval path</span><span class="oh-layer">micro · M&amp;A</span><span class="oh-score">0.38</span></div>
+      <div class="sbar"><i style="width:38%"></i></div>
+      <div class="oh-mech">The board says it will keep pursuing a sale, and the company's books have been fully shopped. Bloomberg reported that Talcott Financial (Sixth Street) wrote to the board in August reaffirming it would bid if the Aquarian deal failed. A strategic insurer with an already-approved investment operation would face an easier review than a private-capital buyer like Talcott. At $26.83 a buyer could pay a large premium and still pay far less than Aquarian's $70.</div>
+      <div class="oh-foot"><div class="ff"><b>Priced in</b>Low</div><div class="ff"><b>Attention</b>Medium</div><div class="ff"><b>Trigger</b>Any announcement of a new process or bidder</div></div>
+    </div>
+
+    <div class="ohcard up">
+      <div class="oh-top"><span class="arr">▲</span><span class="oh-title">Capital rebuilds from earnings</span><span class="oh-layer">micro · 2nd-order</span><span class="oh-score">0.33</span></div>
+      <div class="sbar"><i style="width:33%"></i></div>
+      <div class="oh-mech">Adjusted earnings excluding notable items run near $960M a year, and nothing is being paid to common holders. If markets hold, statutory capital should rebuild toward the top of the 400–450% range, which is the precondition for Delaware approving dividends. The third quarter cuts against this: capital fell $744M before the captive's $600M transfer. Year-end 2026 statutory results are the first test.</div>
+      <div class="oh-foot"><div class="ff"><b>Priced in</b>Low</div><div class="ff"><b>Attention</b>Low</div><div class="ff"><b>Trigger</b>Year-end RBC ratio, ~22 Feb 2027</div></div>
+    </div>
+
+    <div class="ohcard dorm">
+      <div class="oh-top"><span class="arr">○</span><span class="oh-title">A capital call</span><span class="oh-layer">micro · dormant</span><span class="dtag">fires on anomaly</span></div>
+      <div class="oh-mech">The risk-based capital ratio is 415–435%, inside the target range. Held dormant: it fires only if a market or credit shock pushes it below 400%, at which point the holding company may have to contribute capital down to the insurers instead of receiving it, using the cash that currently covers interest and preferred dividends.</div>
+    </div>
+  </section>
+
+  <section class="panel" data-panel="numbers">
+    <h2>Numbers</h2>
+    <p class="eyebrow">Q3 2026, quarter to 30 September</p>
+    <div class="grid">
+      <div class="met"><div class="ml">Adj. earnings ex notables</div><div class="mv">$213M</div><div class="mn">$3.68 a share; $527M incl. $314M notables</div></div>
+      <div class="met"><div class="ml">Net income to common</div><div class="mv g">$302M</div><div class="mn">$5.21 a share</div></div>
+      <div class="met"><div class="ml">Annuity sales</div><div class="mv">$2.41B</div><div class="mn">−12% y/y; Shield Level $2.1B</div></div>
+      <div class="met"><div class="ml">Book value ex AOCI</div><div class="mv g">$161.36</div><div class="mn">per share; $57.59 incl. AOCI</div></div>
+      <div class="met"><div class="ml">Combined RBC ratio</div><div class="mv">415–435%</div><div class="mn">target 400–450%; 456% at YE25</div></div>
+      <div class="met"><div class="ml">Statutory capital (TAC)</div><div class="mv r">$4.8B</div><div class="mn">from $5.4B a year earlier; after a $600M captive dividend</div></div>
+    </div>
+    <p class="eyebrow">Holding company and capital return</p>
+    <div class="grid">
+      <div class="met"><div class="ml">Holding co. liquid assets</div><div class="mv">$972M</div><div class="mn">from $911M at year end</div></div>
+      <div class="met"><div class="ml">Upstream distributions</div><div class="mv r">$0</div><div class="mn">9M 2026 and 9M 2025, from BH Holdings</div></div>
+      <div class="met"><div class="ml">Fixed charges</div><div class="mv r">~$254M/yr</div><div class="mn">$152M interest + $102M preferred dividends</div></div>
+      <div class="met"><div class="ml">Buybacks</div><div class="mv r">$0</div><div class="mn">in 2026; $102M in 2025, $250M in 2024</div></div>
+      <div class="met"><div class="ml">Debt / preferred</div><div class="mv">$3.15B / $1.70B</div><div class="mn">ahead of common</div></div>
+      <div class="met"><div class="ml">Buyback authorization left</div><div class="mv">$441M</div><div class="mn">merger ban on repurchases lifted 7 Dec</div></div>
+    </div>
+    <h3>Scenario targets — price / book value excluding AOCI ($161.36 a share)</h3>
+    <table>
+      <tr><th>Scenario</th><th>Multiple</th><th class="r">Implied</th><th>Path</th></tr>
+      <tr><td class="b">Bear</td><td>0.09×</td><td class="r">~$14.50</td><td class="scen">No dividends until 2030, credit losses dent capital, no buyer (matches my $14.67 DCF)</td></tr>
+      <tr><td class="b">Base</td><td>0.20×</td><td class="r g">~$32.30</td><td class="scen">Delaware approves modest dividends from 2027, rising to $300M+ a year by 2030 (matches my $32.52 DCF)</td></tr>
+      <tr><td class="b">Bull</td><td>0.38×</td><td class="r g">~$61.30</td><td class="scen">Normal dividends from 2027 or a strategic sale near the Aquarian terms</td></tr>
+    </table>
+    <div class="note"><b>The gaps.</b> Brighthouse Life Insurance Company's 2027 ordinary dividend capacity will not be known until its 2026 statutory statements are filed. Whether Talcott's August letter counts as an outstanding acquisition proposal under the merger agreement, which would make a sale within twelve months owe Aquarian $143.5 million, is not public. How much more capital the captive reinsurer can send up is undisclosed. The year-end risk-based capital ratio is a range estimate until February. The fair value of private placements and commercial mortgage loans in a credit downturn is unobservable from the outside. Whether any buyer is in talks is unknown. My adjusted earnings and distribution paths are estimates; the company gives no multi-year capital return guidance while a sale is pending.</div>
+  </section>
+
+  <section class="panel" data-panel="bear">
+    <h2>Bear case</h2>
+    <p>The steelman, given equal room.</p>
+    <h3>The short thesis</h3>
+    <p>Brighthouse's book value is an accounting artifact. The $161 a share excludes $6 billion of unrealized losses that are real as long as rates stay high, and the remaining equity is dominated by statutory capital that regulators will not let leave. The holding company received nothing from its subsidiaries in the first nine months of 2025 or of 2026, every 2026 dividend from the main insurer needs Delaware's approval, and Delaware has just shown, by leaving the Aquarian application unresolved for thirteen months, that it is in no hurry to let anyone take money out of this balance sheet. Shareholders own a claim on capital that is, for practical purposes, the regulator's.</p>
+    <p>The capital is also shrinking, faster than the headline shows. Statutory total adjusted capital fell from $5.4 billion to $4.8 billion in a year, and the risk-based capital ratio from 456% at year-end to 415–435%, with no capital returned and no deal closed. Worse, the third quarter's figure includes $600 million moved up from the captive reinsurer; without it, the insurers burned about $744 million of capital in one quarter and the ratio would sit below the 400% floor. The bull case needs capital to rebuild from earnings. The last quarter shows the opposite, papered over by a one-time transfer. The legacy variable annuities and ULSG policies make that capital sensitive to every market move. The portfolio carries $13.9 billion of private placements, $2.2 billion of commercial mortgage loans above 80% loan-to-value and $4.6 billion of limited partnerships at the moment the market has decided private credit is the next problem. A recession or a commercial real estate wave would hit the capital ratio, push it below 400%, and turn the holding company's $972 million from a buffer for preferred dividends into a source of capital contributions down to the insurers.</p>
+    <p>The sale is not coming back at anything like $70. The best-funded buyers for a legacy annuity book are private-capital insurers, and the regulators have just shown they will not approve them on any reasonable timeline. A strategic buyer would bid on statutory capital after haircuts, and would know it is negotiating with a seller whose alternative is waiting years for dividends. The one suitor with a name, Talcott, is backed by Sixth Street, a private-capital buyer of exactly the kind Delaware has just left waiting for thirteen months. And the merger agreement may yet charge Brighthouse $143.5 million for selling within a year.</p>
+    <p>Meanwhile the franchise erodes. Distributors read headlines; a carrier that has spent a year in limbo and lost 60% of its market value is a harder sell to an advisor's client. Annuity sales were already down 12% year on year in the third quarter, and $3.2 billion of account value walked out the door net in that quarter alone. Rating agencies will want to see capital rebuilt before they relax, and every month of waiting is another month of about $9 million of preferred dividends and $13 million of interest paid out of a holding company that receives nothing. The market is right to price this at less than a fifth of book. It has seen this kind of insurer before, and the waiting usually costs more than the discount.</p>
+    <h3>Why the re-rate may never fire</h3>
+    <p>A re-rate needs one of two events, and each depends on someone else: Delaware approving dividends, or a buyer whom regulators will approve. None is in management's control, and none has a date. The stock spent 85 weeks below its 200-week line from 2018 and 53 weeks from 2020, and both times the patient holder waited a year or more. Life insurers in this position, with legacy guarantee books, tend to trade at deep discounts for years, because the market cannot see the statutory capital clearly and does not trust the regulator to release it. A 0.17 times book multiple can persist much longer than a bull thesis can.</p>
+    <h3>Pre-committed invalidations</h3>
+    <p>These are the conditions under which my speculative-buy call is wrong. If any of them happen, I will say so in a dated note.</p>
+    <table>
+      <tr><td>The year-end 2026 combined risk-based capital ratio, reported around 22 February 2027, is below 400%</td></tr>
+      <tr><td>Combined statutory total adjusted capital at 31 December 2026 is below $4.6 billion, or held at $4.6 billion or more only with another extraordinary dividend from the captive reinsurer</td></tr>
+      <tr><td>No dividend from Brighthouse Life Insurance Company to the holding company, and no common share buyback, has been announced by the Q2 2027 report (around early August 2027)</td></tr>
+      <tr><td>Holding company liquid assets fall below $750 million at any 2027 quarter end</td></tr>
+      <tr><td>Credit losses, measured as the increase in credit-loss allowances plus impairments, exceed $300 million in any single quarter</td></tr>
+      <tr><td>The board agrees to sell the company at any price below $26.83 a share</td></tr>
+    </table>
+  </section>
+
+  <section class="dd-signup">
+    <div class="eyebrow">the mailing list</div>
+    <h3>Get the work as it publishes</h3>
+    <p>One list: weekly 200-week moving average signal reports every Saturday, plus each new deep dive as it goes up.</p>
+    <form name="deepdive-notify" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="bot-field" class="dd-form">
+      <input type="hidden" name="form-name" value="deepdive-notify">
+      <input type="hidden" name="source" value="deep-dive-bhf">
+      <p style="display:none"><label>Leave blank: <input name="bot-field"></label></p>
+      <input type="email" name="email" placeholder="you@example.com" required aria-label="Email address">
+      <button type="submit">Subscribe</button>
+    </form>
+    <p class="dd-signup-note">No spam. Unsubscribe anytime.</p>
+  </section>
+
+  <section class="tool-rec">
+    <div class="tool-rec-head">
+      <div class="eyebrow">the terminal I use</div>
+      <span class="tool-rec-badge">referral link</span>
+    </div>
+    <h3>Godel Terminal</h3>
+    <p style="margin-bottom:10px">A browser-based research terminal with a Bloomberg-style command interface: DES, FOCUS, TAS, HDS. Real-time quotes, filings, financials, ownership and news, at $996 a year against Bloomberg's roughly $27,000.</p>
+    <p class="tool-rec-body">I use it for the filing and ownership work behind these deep dives. Research and analysis only; order execution and dealer chat sit with your broker. Fourteen-day trial.</p>
+    <figure class="tool-rec-shot">
+      <a href="https://app.godelterminal.com/?via=mungbeans" target="_blank" rel="noopener sponsored">
+        <img src="/images/godel-terminal-ganx.png" alt="Godel Terminal showing GANX: ownership, valuation ratios and a live filings feed" loading="lazy" width="2880" height="1557">
+      </a>
+      <figcaption>GANX in Godel: float, insider and institutional ownership, valuation ratios and the filings feed on one screen. That name is a position in <a href="/book/">The Book</a>.</figcaption>
+    </figure>
+    <div class="tool-rec-cta">
+      <a class="tool-rec-btn" href="https://app.godelterminal.com/?via=mungbeans" target="_blank" rel="noopener sponsored">Try Godel Terminal &rarr;</a>
+      <span class="tool-rec-code">code <b>mungbeans</b> &middot; 30% off your first month</span>
+    </div>
+    <p class="tool-inline">
+      <span class="tool-inline-label">also on the desk</span>
+      <a href="https://simplywall.st/register?referrer_code=a32b7ed506a963a86c00e64f87045877" target="_blank" rel="noopener sponsored">Simply Wall St</a>
+      &middot; visual company reports and write-ups, five free reports a month as a quick second read.
+    </p>
+    <p class="tool-rec-disc">Disclosure: these are referral links and mungbeans.io earns a commission if you subscribe, at no extra cost to you. The discount code is why Godel is here; the recommendation is because I pay for it myself. The site carries no advertising, and every paid link is <a href="/tools/">listed on one page</a>.</p>
+  </section>
+
+  <footer>
+    Thesis published 11 Dec 2026 at $26.83. Fundamentals from filings, the Q3 2026 release and financial supplement, the 7 Dec 2026 termination 8-K, and public disclosures. Recognition-gap anchor derived from three distribution DCFs and a sale scenario, weighted 25/45/15/15. Not investment advice. A record of reasoning.
+  </footer>
+
+</div>
+<script>
+  const tabs=[...document.querySelectorAll('.tab')];
+  const panels=[...document.querySelectorAll('.panel')];
+  tabs.forEach(t=>t.addEventListener('click',()=>{
+    tabs.forEach(x=>x.classList.remove('active'));
+    panels.forEach(x=>x.classList.remove('active'));
+    t.classList.add('active');
+    document.querySelector(`[data-panel="${t.dataset.p}"]`).classList.add('active');
+  }));
+</script>
+
+<script>
+// Live price for the masthead, using the same /.netlify/functions/quote proxy
+// the individual stock pages call. Server-side, CDN-cached, no API key. The
+// publish price stays hardcoded because it is history; only the current price
+// and the since-publish percentage are fetched, so the article cannot go stale
+// between builds.
+(function () {
+  var el = document.getElementById("livePx");
+  if (!el) return;
+  var symbol = el.dataset.symbol;
+  var publish = parseFloat(el.dataset.publish);
+  var shares = parseFloat(el.dataset.shares || "0");
+  var debt = parseFloat(el.dataset.netdebt || "0");
+
+  var since = el.dataset.since || "";
+
+  fetch("/.netlify/functions/quote?symbol=" + encodeURIComponent(symbol) +
+        (since ? "&since=" + encodeURIComponent(since) : ""))
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (q) {
+      if (!q || !q.price) return;
+      var px = q.price;
+
+      // The publish price and share count above are in the terms that applied
+      // on the publish date. A split since then changes the unit, not the
+      // value: restate both so "since publish" measures the business rather
+      // than the share count. Market cap is unaffected either way, since price
+      // and shares move in opposite directions by the same factor.
+      var sf = (typeof q.splitFactor === "number" && isFinite(q.splitFactor)
+                && q.splitFactor > 0) ? q.splitFactor : 1;
+      if (sf !== 1) {
+        publish = publish / sf;
+        shares = shares * sf;
+      }
+      var parts = ["<b>$" + px.toFixed(2) + "</b>"];
+      if (shares > 0) {
+        var cap = px * shares;
+        parts.push("cap <b>$" + (cap / 1e9).toFixed(2) + "B</b>");
+        if (debt) parts.push("EV <b>$" + ((cap + debt) / 1e9).toFixed(2) + "B</b>");
+      }
+      el.innerHTML = parts.join(" · ");
+
+      var perf = document.getElementById("livePerf");
+      if (perf && publish > 0) {
+        var chg = (px / publish - 1) * 100;
+        perf.className = chg >= 0 ? "g" : "r";
+        perf.textContent = (chg >= 0 ? "+" : "") + chg.toFixed(1) + "% since publish";
+      }
+      var stamp = document.getElementById("liveStamp");
+      if (stamp) stamp.textContent = " · live";
+    })
+    .catch(function () {});
+})();
+</script>
+</body>
+</html>
