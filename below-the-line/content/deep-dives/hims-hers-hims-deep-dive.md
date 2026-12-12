@@ -10,9 +10,9 @@ ticker_b: "LFMD"
 verdict: "value-trap"
 verdict_label: "Avoid — cheap on revenue, fully priced on what each member earns"
 performance_price_at_publish: "$19.73"
-performance_since: "-24.6%"
-performance_price_current: "$14.87"
-performance_as_of: "2026-12-05"
+performance_since: "-34.6%"
+performance_price_current: "$12.91"
+performance_as_of: "2026-12-12"
 ---
 
 The full deep dive lives at [/deep-dives/hims/](/deep-dives/hims/).

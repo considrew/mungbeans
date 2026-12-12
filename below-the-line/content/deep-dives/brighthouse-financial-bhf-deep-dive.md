@@ -12,7 +12,7 @@ verdict_label: "Speculative buy — priced as if the capital never leaves Delawa
 performance_price_at_publish: "$26.83"
 performance_since: "+0.0%"
 performance_price_current: "$26.83"
-performance_as_of: "2026-12-11"
+performance_as_of: "2026-12-12"
 ---
 
 The full deep dive lives at [/deep-dives/bhf/](/deep-dives/bhf/).

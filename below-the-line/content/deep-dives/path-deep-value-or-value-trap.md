@@ -8,10 +8,10 @@ ticker: "PATH"
 verdict: "deep-value"
 verdict_label: "Deep Value"
 pct_below_200wma: "30"
-performance_since: "-5.0%"
+performance_since: "-17.2%"
 performance_price_at_publish: "$10.99"
-performance_price_current: "$10.44"
-performance_as_of: "2026-12-05"
+performance_price_current: "$9.10"
+performance_as_of: "2026-12-12"
 ---
 
 ## The Setup

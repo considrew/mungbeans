@@ -8,10 +8,10 @@ ticker: "ADBE"
 verdict: "deep-value"
 verdict_label: "Deep Value"
 pct_below_200wma: "38"
-performance_since: "-18.1%"
+performance_since: "-22.1%"
 performance_price_at_publish: "$266.90"
-performance_price_current: "$218.60"
-performance_as_of: "2026-12-05"
+performance_price_current: "$207.89"
+performance_as_of: "2026-12-12"
 ---
 
 ## The Setup

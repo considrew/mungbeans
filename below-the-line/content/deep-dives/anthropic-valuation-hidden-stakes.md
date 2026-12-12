@@ -9,10 +9,10 @@ ticker_b: "SKM"
 verdict: "mixed"
 verdict_label: "SKM: Interesting / ZM: Emerging"
 pct_below_200wma: "0"
-performance_since: "-7.2%"
+performance_since: "-10.2%"
 performance_price_at_publish: "$97.15"
-performance_price_current: "$90.15"
-performance_as_of: "2026-12-05"
+performance_price_current: "$87.23"
+performance_as_of: "2026-12-12"
 ---
 
 ## The Setup

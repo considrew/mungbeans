@@ -1,334 +1,549 @@
 {
-  "date": "2026-12-05",
-  "date_display": "December 05, 2026",
-  "blog_slug": "2026-12-05-weekly-signal-report",
+  "date": "2026-12-12",
+  "date_display": "December 12, 2026",
+  "blog_slug": "2026-12-12-weekly-signal-report",
   "blog_generated": true,
   "newly_below": [
     {
-      "symbol": "MDB",
-      "name": "MongoDB Inc.",
-      "pct_from_wma": -16.08,
-      "rsi_14": 32.0
-    },
-    {
-      "symbol": "LUNR",
-      "name": "Intuitive Machines Inc.",
-      "pct_from_wma": -6.95,
-      "rsi_14": 35.6
-    },
-    {
-      "symbol": "SOFI",
-      "name": "SoFi Technologies Inc.",
-      "pct_from_wma": -4.54,
-      "rsi_14": 28.1
-    },
-    {
-      "symbol": "SHOO",
-      "name": "Steven Madden, Ltd.",
-      "pct_from_wma": -4.44,
-      "rsi_14": 32.5
-    },
-    {
-      "symbol": "CENT",
-      "name": "Central Garden & Pet Company",
-      "pct_from_wma": -4.32,
-      "rsi_14": 33.0
-    },
-    {
-      "symbol": "ESTC",
-      "name": "Elastic N.V.",
-      "pct_from_wma": -3.97,
-      "rsi_14": 39.4
-    },
-    {
-      "symbol": "RITM",
-      "name": "Rithm Capital Corp.",
-      "pct_from_wma": -3.68,
-      "rsi_14": 35.5
-    },
-    {
-      "symbol": "EXE",
-      "name": "Expand Energy Corporation",
-      "pct_from_wma": -3.48,
-      "rsi_14": 37.1
-    },
-    {
-      "symbol": "WFRD",
-      "name": "Weatherford International plc",
-      "pct_from_wma": -3.36,
-      "rsi_14": 39.1
-    },
-    {
-      "symbol": "MUR",
-      "name": "Murphy Oil Corporation",
-      "pct_from_wma": -3.02,
-      "rsi_14": 43.5
-    },
-    {
-      "symbol": "BSBR",
-      "name": "Banco Santander Brasil",
-      "pct_from_wma": -2.91,
-      "rsi_14": 39.0
-    },
-    {
-      "symbol": "DLO",
-      "name": "DLocal Limited",
-      "pct_from_wma": -2.85,
-      "rsi_14": 37.4
-    },
-    {
-      "symbol": "MTDR",
-      "name": "Matador Resources Company",
-      "pct_from_wma": -2.48,
-      "rsi_14": 42.8
-    },
-    {
-      "symbol": "WAL",
-      "name": "Western Alliance Bancorporation",
-      "pct_from_wma": -1.98,
-      "rsi_14": 28.5
-    },
-    {
-      "symbol": "NVAX",
-      "name": "Novavax Inc.",
-      "pct_from_wma": -1.87,
-      "rsi_14": 46.0
-    },
-    {
-      "symbol": "NVST",
-      "name": "Envista Holdings Corporation",
-      "pct_from_wma": -1.87,
-      "rsi_14": 36.4
-    },
-    {
-      "symbol": "SYM",
-      "name": "Symbotic Inc.",
-      "pct_from_wma": -1.67,
-      "rsi_14": 48.9
-    },
-    {
-      "symbol": "KWR",
-      "name": "Quaker Chemical Corporation",
-      "pct_from_wma": -1.53,
-      "rsi_14": 40.7
-    },
-    {
-      "symbol": "CEVA",
-      "name": "CEVA, Inc.",
-      "pct_from_wma": -1.51,
-      "rsi_14": 47.0
-    },
-    {
-      "symbol": "NBIS",
-      "name": "Nebius Group N.V.",
-      "pct_from_wma": -1.42,
-      "rsi_14": 25.7
-    },
-    {
-      "symbol": "SPXC",
-      "name": "SPX Technologies, Inc.",
-      "pct_from_wma": -1.36,
-      "rsi_14": 22.8
-    },
-    {
-      "symbol": "DSGX",
-      "name": "The Descartes Systems Group Inc.",
-      "pct_from_wma": -1.09,
-      "rsi_14": 57.3
-    },
-    {
-      "symbol": "HVT",
-      "name": "Haverty Furniture Companies, Inc.",
-      "pct_from_wma": -1.02,
-      "rsi_14": 36.9
-    },
-    {
-      "symbol": "MTLS",
-      "name": "Materialise NV",
-      "pct_from_wma": -0.75,
-      "rsi_14": 43.2
-    },
-    {
-      "symbol": "UMH",
-      "name": "UMH Properties, Inc.",
-      "pct_from_wma": -0.63,
-      "rsi_14": 27.6
-    },
-    {
-      "symbol": "MMSI",
-      "name": "Merit Medical Systems, Inc.",
-      "pct_from_wma": -0.43,
-      "rsi_14": 39.0
-    },
-    {
-      "symbol": "AMKR",
-      "name": "Amkor Technology Inc.",
-      "pct_from_wma": -0.14,
-      "rsi_14": 35.2
-    },
-    {
-      "symbol": "AZO",
-      "name": "AutoZone Inc.",
-      "pct_from_wma": -0.1,
-      "rsi_14": 57.8
-    },
-    {
-      "symbol": "OBDC",
-      "name": "Blue Owl Capital Corporation",
-      "pct_from_wma": -0.1,
-      "rsi_14": 49.0
-    }
-  ],
-  "newly_recovered": [
-    {
-      "symbol": "VKTX",
-      "name": "Viking Therapeutics, Inc.",
-      "pct_from_wma": 0.46
-    },
-    {
-      "symbol": "HLI",
-      "name": "Houlihan Lokey, Inc.",
-      "pct_from_wma": 0.56
-    },
-    {
-      "symbol": "BXSL",
-      "name": "Blackstone Secured Lending Fund",
-      "pct_from_wma": 0.64
-    },
-    {
-      "symbol": "EVLV",
-      "name": "Evolv Technologies Holdings, Inc.",
-      "pct_from_wma": 0.77
-    },
-    {
-      "symbol": "NHI",
-      "name": "National Health Investors, Inc.",
-      "pct_from_wma": 0.79
-    },
-    {
-      "symbol": "ICLR",
-      "name": "ICON plc",
-      "pct_from_wma": 1.16
-    },
-    {
-      "symbol": "CNNE",
-      "name": "Cannae Holdings, Inc.",
-      "pct_from_wma": 1.18
-    },
-    {
-      "symbol": "HOFT",
-      "name": "Hooker Furnishings Corporation",
-      "pct_from_wma": 1.26
-    },
-    {
-      "symbol": "RSI",
-      "name": "Rush Street Interactive Inc.",
-      "pct_from_wma": 1.3
-    },
-    {
-      "symbol": "NTGR",
-      "name": "NETGEAR, Inc.",
-      "pct_from_wma": 1.76
-    },
-    {
-      "symbol": "NRIX",
-      "name": "Nurix Therapeutics, Inc.",
-      "pct_from_wma": 1.97
+      "symbol": "APLD",
+      "name": "Applied Digital Corporation",
+      "pct_from_wma": -22.8,
+      "rsi_14": 20.3
     },
     {
       "symbol": "NWL",
       "name": "Newell Brands Inc.",
-      "pct_from_wma": 2.77
+      "pct_from_wma": -10.66,
+      "rsi_14": 45.2
+    },
+    {
+      "symbol": "CRGY",
+      "name": "Crescent Energy Company",
+      "pct_from_wma": -10.38,
+      "rsi_14": 31.8
+    },
+    {
+      "symbol": "HOFT",
+      "name": "Hooker Furnishings Corporation",
+      "pct_from_wma": -9.51,
+      "rsi_14": 47.1
+    },
+    {
+      "symbol": "HAL",
+      "name": "Halliburton Company",
+      "pct_from_wma": -8.85,
+      "rsi_14": 32.0
+    },
+    {
+      "symbol": "CAMT",
+      "name": "Camtek Ltd.",
+      "pct_from_wma": -8.05,
+      "rsi_14": 27.2
+    },
+    {
+      "symbol": "SD",
+      "name": "SandRidge Energy, Inc.",
+      "pct_from_wma": -8.0,
+      "rsi_14": 30.4
+    },
+    {
+      "symbol": "HBAN",
+      "name": "Huntington Bancshares Incorporated",
+      "pct_from_wma": -7.91,
+      "rsi_14": 21.7
+    },
+    {
+      "symbol": "MGY",
+      "name": "Magnolia Oil & Gas Corporation",
+      "pct_from_wma": -7.86,
+      "rsi_14": 31.7
+    },
+    {
+      "symbol": "BLBD",
+      "name": "Blue Bird Corporation",
+      "pct_from_wma": -7.85,
+      "rsi_14": 15.0
     },
     {
       "symbol": "FIZZ",
       "name": "National Beverage Corp.",
-      "pct_from_wma": 3.02
+      "pct_from_wma": -7.44,
+      "rsi_14": 58.1
     },
     {
-      "symbol": "DT",
-      "name": "Dynatrace, Inc.",
-      "pct_from_wma": 3.03
+      "symbol": "NBR",
+      "name": "Nabors Industries Ltd.",
+      "pct_from_wma": -7.29,
+      "rsi_14": 38.5
     },
     {
-      "symbol": "AMT",
-      "name": "American Tower Corporation",
-      "pct_from_wma": 3.43
+      "symbol": "TITN",
+      "name": "Titan Machinery Inc.",
+      "pct_from_wma": -7.26,
+      "rsi_14": 35.1
     },
     {
-      "symbol": "UDR",
-      "name": "UDR, Inc.",
-      "pct_from_wma": 3.72
+      "symbol": "MVBF",
+      "name": "MVB Financial Corp.",
+      "pct_from_wma": -7.13,
+      "rsi_14": 16.2
     },
     {
-      "symbol": "MCD",
-      "name": "McDonald's Corporation",
-      "pct_from_wma": 3.81
+      "symbol": "AAOI",
+      "name": "Applied Optoelectronics, Inc.",
+      "pct_from_wma": -6.91,
+      "rsi_14": 20.1
     },
     {
-      "symbol": "LDOS",
-      "name": "Leidos Holdings Inc.",
-      "pct_from_wma": 4.62
+      "symbol": "GPOR",
+      "name": "Gulfport Energy Corporation",
+      "pct_from_wma": -6.81,
+      "rsi_14": 33.4
     },
     {
-      "symbol": "RBLX",
-      "name": "Roblox Corporation",
-      "pct_from_wma": 5.13
+      "symbol": "CYTK",
+      "name": "Cytokinetics, Incorporated",
+      "pct_from_wma": -6.72,
+      "rsi_14": 30.6
     },
     {
-      "symbol": "BEAM",
-      "name": "Beam Therapeutics Inc.",
-      "pct_from_wma": 5.34
+      "symbol": "ICLR",
+      "name": "ICON plc",
+      "pct_from_wma": -6.69,
+      "rsi_14": 61.4
     },
     {
-      "symbol": "CDRE",
-      "name": "Cadre Holdings, Inc.",
-      "pct_from_wma": 5.54
+      "symbol": "TMDX",
+      "name": "TransMedics Group, Inc.",
+      "pct_from_wma": -6.69,
+      "rsi_14": 50.2
     },
     {
-      "symbol": "CDW",
-      "name": "CDW Corporation",
-      "pct_from_wma": 5.54
+      "symbol": "PIPR",
+      "name": "Piper Sandler Companies",
+      "pct_from_wma": -6.61,
+      "rsi_14": 21.8
+    },
+    {
+      "symbol": "BRKR",
+      "name": "Bruker Corporation",
+      "pct_from_wma": -6.49,
+      "rsi_14": 45.3
     },
     {
       "symbol": "OCGN",
       "name": "Ocugen Inc.",
-      "pct_from_wma": 6.29
+      "pct_from_wma": -6.16,
+      "rsi_14": 38.0
     },
     {
-      "symbol": "IRWD",
-      "name": "Ironwood Pharmaceuticals, Inc.",
-      "pct_from_wma": 6.42
+      "symbol": "APAM",
+      "name": "Artisan Partners Asset Management Inc.",
+      "pct_from_wma": -6.06,
+      "rsi_14": 34.8
     },
     {
-      "symbol": "BWXT",
-      "name": "BWX Technologies Inc.",
-      "pct_from_wma": 7.21
+      "symbol": "CHRD",
+      "name": "Chord Energy Corporation",
+      "pct_from_wma": -5.77,
+      "rsi_14": 36.2
     },
     {
-      "symbol": "RGTI",
-      "name": "Rigetti Computing Inc.",
-      "pct_from_wma": 11.98
+      "symbol": "TEM",
+      "name": "Tempus AI Inc.",
+      "pct_from_wma": -5.69,
+      "rsi_14": 45.3
     },
     {
-      "symbol": "AKAM",
-      "name": "Akamai Technologies Inc.",
-      "pct_from_wma": 12.66
+      "symbol": "HLI",
+      "name": "Houlihan Lokey, Inc.",
+      "pct_from_wma": -5.62,
+      "rsi_14": 46.2
     },
     {
-      "symbol": "IONQ",
-      "name": "IonQ Inc.",
-      "pct_from_wma": 14.48
+      "symbol": "CNNE",
+      "name": "Cannae Holdings, Inc.",
+      "pct_from_wma": -5.14,
+      "rsi_14": 54.1
     },
     {
-      "symbol": "CAMP",
-      "name": "CAMP4 THERAPEUTICS CORPORATION",
-      "pct_from_wma": 14.77
+      "symbol": "LKFN",
+      "name": "Lakeland Financial Corporation",
+      "pct_from_wma": -5.02,
+      "rsi_14": 36.4
     },
     {
-      "symbol": "GTLB",
-      "name": "GitLab Inc.",
-      "pct_from_wma": 15.01
+      "symbol": "GME",
+      "name": "GameStop Corp.",
+      "pct_from_wma": -4.95,
+      "rsi_14": 54.4
+    },
+    {
+      "symbol": "DT",
+      "name": "Dynatrace, Inc.",
+      "pct_from_wma": -4.77,
+      "rsi_14": 44.2
+    },
+    {
+      "symbol": "ORA",
+      "name": "Ormat Technologies, Inc.",
+      "pct_from_wma": -4.43,
+      "rsi_14": 28.7
+    },
+    {
+      "symbol": "OXY",
+      "name": "Occidental Petroleum Corporation",
+      "pct_from_wma": -4.32,
+      "rsi_14": 36.0
+    },
+    {
+      "symbol": "OIS",
+      "name": "Oil States International, Inc.",
+      "pct_from_wma": -4.29,
+      "rsi_14": 33.2
+    },
+    {
+      "symbol": "GNW",
+      "name": "Genworth Financial, Inc.",
+      "pct_from_wma": -4.23,
+      "rsi_14": 13.9
+    },
+    {
+      "symbol": "TSLX",
+      "name": "Sixth Street Specialty Lending, Inc.",
+      "pct_from_wma": -4.22,
+      "rsi_14": 36.4
+    },
+    {
+      "symbol": "WEX",
+      "name": "WEX Inc.",
+      "pct_from_wma": -4.17,
+      "rsi_14": 39.4
+    },
+    {
+      "symbol": "JKHY",
+      "name": "Jack Henry & Associates, Inc.",
+      "pct_from_wma": -4.1,
+      "rsi_14": 44.5
+    },
+    {
+      "symbol": "DNOW",
+      "name": "DNOW Inc.",
+      "pct_from_wma": -4.05,
+      "rsi_14": 31.5
+    },
+    {
+      "symbol": "BXSL",
+      "name": "Blackstone Secured Lending Fund",
+      "pct_from_wma": -4.01,
+      "rsi_14": 31.7
+    },
+    {
+      "symbol": "CDW",
+      "name": "CDW Corporation",
+      "pct_from_wma": -3.66,
+      "rsi_14": 56.1
+    },
+    {
+      "symbol": "NXE",
+      "name": "NexGen Energy Ltd.",
+      "pct_from_wma": -3.64,
+      "rsi_14": 19.3
+    },
+    {
+      "symbol": "SWKS",
+      "name": "Skyworks Solutions Inc.",
+      "pct_from_wma": -3.45,
+      "rsi_14": 52.3
+    },
+    {
+      "symbol": "MLR",
+      "name": "Miller Industries, Inc.",
+      "pct_from_wma": -3.27,
+      "rsi_14": 20.1
+    },
+    {
+      "symbol": "PNFP",
+      "name": "Pinnacle Financial Partners Inc.",
+      "pct_from_wma": -3.02,
+      "rsi_14": 32.4
+    },
+    {
+      "symbol": "AON",
+      "name": "Aon plc",
+      "pct_from_wma": -2.83,
+      "rsi_14": 49.8
+    },
+    {
+      "symbol": "PAYX",
+      "name": "Paychex, Inc.",
+      "pct_from_wma": -2.8,
+      "rsi_14": 42.9
+    },
+    {
+      "symbol": "APO",
+      "name": "Apollo Global Management, Inc.",
+      "pct_from_wma": -2.79,
+      "rsi_14": 36.2
+    },
+    {
+      "symbol": "ECVT",
+      "name": "Ecovyst Inc.",
+      "pct_from_wma": -2.79,
+      "rsi_14": 43.3
+    },
+    {
+      "symbol": "UPS",
+      "name": "United Parcel Service Inc.",
+      "pct_from_wma": -2.69,
+      "rsi_14": 58.0
+    },
+    {
+      "symbol": "SON",
+      "name": "Sonoco Products Company",
+      "pct_from_wma": -2.52,
+      "rsi_14": 38.5
+    },
+    {
+      "symbol": "APOG",
+      "name": "Apogee Enterprises, Inc.",
+      "pct_from_wma": -2.44,
+      "rsi_14": 59.8
+    },
+    {
+      "symbol": "MRVI",
+      "name": "Maravai LifeSciences Holdings, Inc.",
+      "pct_from_wma": -2.35,
+      "rsi_14": 44.1
+    },
+    {
+      "symbol": "ROP",
+      "name": "Roper Technologies, Inc.",
+      "pct_from_wma": -2.33,
+      "rsi_14": 62.0
+    },
+    {
+      "symbol": "CRUS",
+      "name": "Cirrus Logic Inc.",
+      "pct_from_wma": -2.32,
+      "rsi_14": 45.6
+    },
+    {
+      "symbol": "STEP",
+      "name": "StepStone Group Inc.",
+      "pct_from_wma": -2.2,
+      "rsi_14": 39.4
+    },
+    {
+      "symbol": "LPX",
+      "name": "Louisiana-Pacific Corporation",
+      "pct_from_wma": -2.17,
+      "rsi_14": 64.2
+    },
+    {
+      "symbol": "BOH",
+      "name": "Bank of Hawaii Corporation",
+      "pct_from_wma": -2.1,
+      "rsi_14": 19.5
+    },
+    {
+      "symbol": "BC",
+      "name": "Brunswick Corporation",
+      "pct_from_wma": -2.09,
+      "rsi_14": 45.3
+    },
+    {
+      "symbol": "BDC",
+      "name": "Belden Inc.",
+      "pct_from_wma": -1.97,
+      "rsi_14": 36.4
+    },
+    {
+      "symbol": "CAR",
+      "name": "Avis Budget Group, Inc.",
+      "pct_from_wma": -1.75,
+      "rsi_14": 49.4
+    },
+    {
+      "symbol": "SAP",
+      "name": "SAP SE",
+      "pct_from_wma": -1.73,
+      "rsi_14": 42.1
+    },
+    {
+      "symbol": "KNSL",
+      "name": "Kinsale Capital Group, Inc.",
+      "pct_from_wma": -1.68,
+      "rsi_14": 56.8
+    },
+    {
+      "symbol": "VERA",
+      "name": "Vera Therapeutics, Inc.",
+      "pct_from_wma": -1.57,
+      "rsi_14": 39.5
+    },
+    {
+      "symbol": "EL",
+      "name": "The Est\u00e9e Lauder Companies Inc.",
+      "pct_from_wma": -1.48,
+      "rsi_14": 54.3
+    },
+    {
+      "symbol": "TROW",
+      "name": "T. Rowe Price Group Inc.",
+      "pct_from_wma": -1.4,
+      "rsi_14": 36.0
+    },
+    {
+      "symbol": "APPF",
+      "name": "AppFolio Inc.",
+      "pct_from_wma": -1.19,
+      "rsi_14": 45.7
+    },
+    {
+      "symbol": "GLBE",
+      "name": "Global-E Online Ltd.",
+      "pct_from_wma": -1.15,
+      "rsi_14": 46.4
+    },
+    {
+      "symbol": "MCFT",
+      "name": "MasterCraft Boat Holdings, Inc.",
+      "pct_from_wma": -1.15,
+      "rsi_14": 40.4
+    },
+    {
+      "symbol": "LAW",
+      "name": "CS Disco, Inc.",
+      "pct_from_wma": -1.08,
+      "rsi_14": 65.9
+    },
+    {
+      "symbol": "FLGT",
+      "name": "Fulgent Genetics",
+      "pct_from_wma": -0.99,
+      "rsi_14": 62.6
+    },
+    {
+      "symbol": "RCUS",
+      "name": "Arcus Biosciences, Inc.",
+      "pct_from_wma": -0.94,
+      "rsi_14": 22.9
+    },
+    {
+      "symbol": "EPAC",
+      "name": "Enerpac Tool Group Corp.",
+      "pct_from_wma": -0.93,
+      "rsi_14": 46.7
+    },
+    {
+      "symbol": "SW",
+      "name": "Smurfit Westrock plc",
+      "pct_from_wma": -0.86,
+      "rsi_14": 40.2
+    },
+    {
+      "symbol": "DAKT",
+      "name": "Daktronics, Inc.",
+      "pct_from_wma": -0.84,
+      "rsi_14": 32.7
+    },
+    {
+      "symbol": "DBD",
+      "name": "Diebold Nixdorf, Incorporated",
+      "pct_from_wma": -0.81,
+      "rsi_14": 29.4
+    },
+    {
+      "symbol": "MGEE",
+      "name": "MGE Energy, Inc.",
+      "pct_from_wma": -0.64,
+      "rsi_14": 49.7
+    },
+    {
+      "symbol": "NTGR",
+      "name": "NETGEAR, Inc.",
+      "pct_from_wma": -0.6,
+      "rsi_14": 47.2
+    },
+    {
+      "symbol": "BANC",
+      "name": "Banc of California, Inc.",
+      "pct_from_wma": -0.53,
+      "rsi_14": 21.8
+    },
+    {
+      "symbol": "SFNC",
+      "name": "Simmons First National Corporation",
+      "pct_from_wma": -0.45,
+      "rsi_14": 22.7
+    },
+    {
+      "symbol": "NHI",
+      "name": "National Health Investors, Inc.",
+      "pct_from_wma": -0.42,
+      "rsi_14": 34.0
+    },
+    {
+      "symbol": "TXT",
+      "name": "Textron Inc.",
+      "pct_from_wma": -0.4,
+      "rsi_14": 53.0
+    },
+    {
+      "symbol": "EIX",
+      "name": "Edison International",
+      "pct_from_wma": -0.13,
+      "rsi_14": 61.7
+    },
+    {
+      "symbol": "GBCI",
+      "name": "Glacier Bancorp Inc.",
+      "pct_from_wma": -0.07,
+      "rsi_14": 34.6
+    },
+    {
+      "symbol": "CMT",
+      "name": "Core Molding Technologies, Inc.",
+      "pct_from_wma": -0.01,
+      "rsi_14": 22.3
+    }
+  ],
+  "newly_recovered": [
+    {
+      "symbol": "AAON",
+      "name": "AAON, Inc.",
+      "pct_from_wma": 0.03
+    },
+    {
+      "symbol": "ZTO",
+      "name": "ZTO Express (Cayman) Inc.",
+      "pct_from_wma": 0.38
+    },
+    {
+      "symbol": "AZO",
+      "name": "AutoZone Inc.",
+      "pct_from_wma": 0.42
+    },
+    {
+      "symbol": "TREE",
+      "name": "LendingTree, Inc.",
+      "pct_from_wma": 2.76
+    },
+    {
+      "symbol": "BR",
+      "name": "Broadridge Financial Solutions, Inc.",
+      "pct_from_wma": 3.91
+    },
+    {
+      "symbol": "MMSI",
+      "name": "Merit Medical Systems, Inc.",
+      "pct_from_wma": 7.12
+    },
+    {
+      "symbol": "VNDA",
+      "name": "Vanda Pharmaceuticals Inc.",
+      "pct_from_wma": 10.69
     }
   ]
 }

@@ -9,13 +9,13 @@ ticker_b: "ANF"
 verdict: "deep-value"
 verdict_label: "Winner: LULU"
 pct_below_200wma: "50"
-performance_since: "-35.0%"
-performance_since_b: "+125.0%"
+performance_since: "-39.4%"
+performance_since_b: "+118.3%"
 performance_price_at_publish: "$157.78"
 performance_price_at_publish_b: "$81.86"
-performance_price_current: "$102.56"
-performance_price_current_b: "$184.17"
-performance_as_of: "2026-12-05"
+performance_price_current: "$95.68"
+performance_price_current_b: "$178.66"
+performance_as_of: "2026-12-12"
 ---
 
 *A mungbeans.io stock faceoff — March 14, 2026*

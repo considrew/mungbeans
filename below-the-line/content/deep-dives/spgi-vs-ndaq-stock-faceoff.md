@@ -9,13 +9,13 @@ ticker_b: "NDAQ"
 verdict: "deep-value"
 verdict_label: "Winner: SPGI"
 pct_below_200wma: "1"
-performance_since: "+11.0%"
-performance_since_b: "+30.1%"
+performance_since: "+8.9%"
+performance_since_b: "+30.2%"
 performance_price_at_publish: "$422.49"
 performance_price_at_publish_b: "$85.53"
-performance_price_current: "$469.16"
-performance_price_current_b: "$111.24"
-performance_as_of: "2026-12-05"
+performance_price_current: "$459.89"
+performance_price_current_b: "$111.33"
+performance_as_of: "2026-12-12"
 ---
 
 *A mungbeans.io stock faceoff — March 14, 2026*
