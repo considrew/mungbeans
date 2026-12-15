@@ -50,5 +50,14 @@ Effort: S is under an hour, M is half a day, L is more.
 
 ---
 
+## Status (2026-12-15, PR from `claude/sleepy-heisenberg-w8srbk`)
+- Done in the PR: items 1, 3, 4, 6, 7, 8, 9, 10 (scorecard without the SPY comparison, which needs SPY prices at each publish date), 11 (CORS only; caching was already in place), 12.
+- Resolved without code:
+  - item 2: the 11-28 failure was "cannot pull with rebase: You have unstaged changes" in an older version of the step, which later commits already fixed.
+  - item 5 was wrong: the scheduled send is the last job of `build-deploy.yml`, and `weekly-email.yml` is for manual retries.
+- Found while writing tests: `calculate_rsi` returned 0 instead of 100 when a stock had no down weeks in the window, which listed steady risers as oversold. AES has RSI 0 in the current data. Fixed and tested.
+- Also: every workflow moved off Node 20 actions (`checkout@v5`, `setup-python@v6`); Dependabot added for pip and Actions.
+
 ## Pass log
 - **2026-12-15 pass 1.** Reviewed workflows and the last 60 Actions runs (9 failures since May; the recent ones are push races), the Netlify Functions, the requirements file, and model IDs. The hygiene cleanup from `docs/repo-hygiene-audit.md` is done, apart from the README. Items 1–12 added.
+- **2026-12-15 fix pass.** The PR fixes items 1, 3, 4, 6–12, plus an RSI bug. 7 new offline tests (run by `pipeline-tests.yml`). Hugo 0.139.0 build passes and the deep-dive feed parses as valid XML.

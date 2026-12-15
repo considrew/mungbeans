@@ -18,6 +18,8 @@ Environment variables required:
 """
 from __future__ import annotations
 
+import hashlib
+import hmac
 import json
 import os
 import sys
@@ -31,6 +33,22 @@ from pathlib import Path
 
 DATA_DIR = Path(__file__).parent.parent / 'assets' / 'data'
 CROSSINGS_FILE = DATA_DIR / 'crossings.json'
+
+
+
+def unsubscribe_url(recipient: str) -> str:
+    """
+    Signed unsubscribe link. The Netlify function accepts it from anywhere
+    (including Gmail/Yahoo one-click POSTs) only when sig matches
+    HMAC-SHA256(UNSUBSCRIBE_SECRET, lowercased email)[:32].
+    """
+    email = recipient.lower().strip()
+    url = f"https://mungbeans.io/.netlify/functions/unsubscribe?email={urllib.parse.quote(email)}"
+    secret = os.environ.get("UNSUBSCRIBE_SECRET")
+    if secret:
+        sig = hmac.new(secret.encode(), email.encode(), hashlib.sha256).hexdigest()[:32]
+        url += f"&sig={sig}"
+    return url
 
 
 def load_crossings() -> dict:
@@ -495,7 +513,7 @@ def send_emails(crossings: dict, subscribers: list[str]):
     print(f"Highlights: {len(highlights['wow'])} WOW, {len(highlights['bean_cheap'])} Bean Score +2σ")
 
     for recipient in subscribers:
-        unsub_url = f"https://mungbeans.io/.netlify/functions/unsubscribe?email={urllib.parse.quote(recipient)}"
+        unsub_url = unsubscribe_url(recipient)
         subject, html = build_email_html(crossings, unsub_url, highlights)
 
         payload = json.dumps({
@@ -503,6 +521,11 @@ def send_emails(crossings: dict, subscribers: list[str]):
             "to": [{"email_address": {"address": recipient}}],
             "subject": subject,
             "htmlbody": html,
+            # RFC 8058 one-click unsubscribe (Gmail/Yahoo bulk-sender requirement).
+            "mime_headers": {
+                "List-Unsubscribe": f"<{unsub_url}>",
+                "List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
+            },
         })
 
         req = urllib.request.Request(

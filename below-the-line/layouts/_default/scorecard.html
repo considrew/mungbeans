@@ -1,0 +1,42 @@
+{{ define "main" }}
+{{- $calls := where (where site.RegularPages "Section" "deep-dives") "Params.performance_price_at_publish" "!=" nil -}}
+{{- $returns := slice -}}
+{{- range $calls -}}
+  {{- with .Params.performance_since -}}
+    {{- $returns = $returns | append (float (replaceRE `[+%\s]` "" .)) -}}
+  {{- end -}}
+{{- end -}}
+<article class="scorecard-page">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+
+  {{- with $returns }}
+  {{- $sum := 0.0 }}{{ $up := 0 }}
+  {{- range . }}{{ $sum = add $sum . }}{{ if gt . 0 }}{{ $up = add $up 1 }}{{ end }}{{ end }}
+  <p><strong>{{ len . }} calls tracked.</strong>
+    Average return since publish: {{ printf "%+.1f" (div $sum (float (len .))) }}%.
+    {{ $up }} of {{ len . }} are up.</p>
+  {{- end }}
+
+  <table>
+    <thead>
+      <tr><th>Published</th><th>Deep dive</th><th>Ticker</th><th>Verdict</th><th>Price at publish</th><th>Latest</th><th>Since publish</th></tr>
+    </thead>
+    <tbody>
+    {{- range $calls.ByDate.Reverse }}
+      <tr>
+        <td>{{ .Date.Format "2006-01-02" }}</td>
+        <td><a href="{{ .RelPermalink }}">{{ .Title }}</a></td>
+        <td>{{ .Params.ticker }}</td>
+        <td>{{ .Params.verdict_label | default .Params.verdict }}</td>
+        <td>{{ .Params.performance_price_at_publish }}</td>
+        <td>{{ .Params.performance_price_current }}{{ with .Params.performance_as_of }} <small>({{ . }})</small>{{ end }}</td>
+        {{- $s := .Params.performance_since }}
+        <td style="{{ if and $s (hasPrefix $s "-") }}color:#f85149{{ else if $s }}color:#3fb950{{ end }}">{{ $s | default "—" }}</td>
+      </tr>
+    {{- end }}
+    </tbody>
+  </table>
+  <p><small>Educational research, not financial advice. See the <a href="/disclaimer/">disclaimer</a>.</small></p>
+</article>
+{{ end }}

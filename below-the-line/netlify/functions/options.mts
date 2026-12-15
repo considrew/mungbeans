@@ -211,7 +211,8 @@ export default async (req: Request) => {
     {
       headers: {
         "Cache-Control": "public, max-age=30, s-maxage=60, stale-while-revalidate=300",
-        "Access-Control-Allow-Origin": "*",
+        // Only our own pages call this; no third-party site should spend the Yahoo quota.
+        "Access-Control-Allow-Origin": "https://mungbeans.io",
       },
     }
   );

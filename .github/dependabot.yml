@@ -1,0 +1,13 @@
+version: 2
+updates:
+  # Weekly PRs for the pinned Python set the Saturday pipeline installs.
+  - package-ecosystem: "pip"
+    directory: "/below-the-line"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 3
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"

@@ -22,17 +22,17 @@ jobs:
 
       - name: Checkout repository
         if: steps.gate.outputs.run == 'true'
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Set up Python
         if: steps.gate.outputs.run == 'true'
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.11'
 
       - name: Install Python dependencies
         if: steps.gate.outputs.run == 'true'
-        run: pip install pandas yfinance
+        run: pip install -r below-the-line/requirements-lock.txt
 
       - name: Run Bean Score computation
         if: steps.gate.outputs.run == 'true'

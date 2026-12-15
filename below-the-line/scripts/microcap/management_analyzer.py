@@ -43,10 +43,14 @@ OUTPUT_DIR = REPO_ROOT / "assets" / "data"
 PROFILES_FILE = OUTPUT_DIR / "management_profiles.json"
 SCORES_FILE = OUTPUT_DIR / "management_scores.json"
 
-# Gemini models — Flash for cost-efficient batch runs (free tier),
-# Pro for deeper analysis on high-scoring companies
-MODEL_FAST = "gemini-2.0-flash"
-MODEL_DEEP = "gemini-2.5-pro-preview-06-05"
+# Gemini models: Flash for cost-efficient batch runs, a stronger model for
+# deeper analysis on high-scoring companies. Dated IDs get retired: both
+# gemini-2.0-flash and gemini-2.5-pro-preview-06-05 are past their published
+# shutdown dates on the Gemini API deprecations page, so
+# the defaults are Google's maintained -latest alias; override per run with
+# GEMINI_MODEL_FAST / GEMINI_MODEL_DEEP (e.g. a current Pro model ID).
+MODEL_FAST = os.environ.get("GEMINI_MODEL_FAST", "gemini-flash-latest")
+MODEL_DEEP = os.environ.get("GEMINI_MODEL_DEEP", "gemini-flash-latest")
 
 # Rate limiting
 API_DELAY = 1.0          # seconds between API calls
