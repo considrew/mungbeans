@@ -62,3 +62,4 @@ Effort: S is under an hour, M is half a day, L is more.
 - **2026-12-15 pass 1.** Reviewed workflows and the last 60 Actions runs (9 failures since May; the recent ones are push races), the Netlify Functions, the requirements file, and model IDs. The hygiene cleanup from `docs/repo-hygiene-audit.md` is done, apart from the README. Items 1–12 added.
 - **2026-12-15 fix pass.** The PR fixes items 1, 3, 4, 6–12, plus an RSI bug. 7 new offline tests (run by `pipeline-tests.yml`). Hugo 0.139.0 build passes and the deep-dive feed parses as valid XML.
 - **2026-12-15 pass 3 (16:18 UTC).** `main` hasn't moved and PR #13 is still open, so no item changed. This pass went to desirepath.
+- **2026-12-15 pass 4 (20:17 UTC).** `main` hasn't moved and PR #13 is still open, so no item changed. This pass went to tvparty-live.
