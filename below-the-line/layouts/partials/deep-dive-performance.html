@@ -1,0 +1,33 @@
+{{- /*
+  Returns the performance slots of a deep dive: one dict per ticker
+  (ticker, ticker_b ... ticker_e) that has a return or a note.
+    ticker, since, pub, current, as_of, note
+  as_of is per ticker (performance_as_of_<suffix>). Pages written before the
+  updater stored per-ticker dates fall back to performance_as_of for priced
+  tickers. A "no longer priced" ticker never borrows a date.
+  Also returns dates: the distinct as_of values, so a caller can print one
+  "as of" when every ticker shares it.
+*/ -}}
+{{- $p := . -}}
+{{- $slots := slice -}}
+{{- $dates := slice -}}
+{{- range $sfx := slice "" "_b" "_c" "_d" "_e" -}}
+  {{- $t := index $p.Params (printf "ticker%s" $sfx) -}}
+  {{- $since := index $p.Params (printf "performance_since%s" $sfx) -}}
+  {{- $note := index $p.Params (printf "performance_note%s" $sfx) -}}
+  {{- if and $t (or $since $note) -}}
+    {{- $asOf := "" -}}
+    {{- if $since -}}
+      {{- $asOf = index $p.Params (printf "performance_as_of%s" $sfx) | default $p.Params.performance_as_of | default "" -}}
+      {{- with $asOf }}{{ $dates = $dates | append . }}{{ end -}}
+    {{- end -}}
+    {{- $slots = $slots | append (dict
+        "ticker" $t
+        "since" $since
+        "note" $note
+        "pub" (index $p.Params (printf "performance_price_at_publish%s" $sfx))
+        "current" (index $p.Params (printf "performance_price_current%s" $sfx))
+        "as_of" $asOf) -}}
+  {{- end -}}
+{{- end -}}
+{{- return dict "slots" $slots "dates" (uniq $dates) -}}

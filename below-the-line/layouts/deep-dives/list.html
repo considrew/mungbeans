@@ -34,21 +34,20 @@
           {{ if .Params.verdict }}
           <span class="stat-badge {{ if eq .Params.verdict "deep-value" }}recovered{{ else if eq .Params.verdict "value-trap" }}below{{ else }}approaching{{ end }}">{{ .Params.verdict_label | default .Params.verdict }}</span>
           {{ end }}
-          {{ if .Params.performance_since }}
-          {{ $perf := .Params.performance_since }}
-          {{ $isPositive := hasPrefix $perf "+" }}
-          {{ $isZero := eq $perf "+0.0%" }}
-          <span class="stat-badge performance-badge {{ if $isZero }}perf-neutral{{ else if $isPositive }}perf-positive{{ else }}perf-negative{{ end }}">
-            {{ .Params.ticker }} {{ $perf }}
-          </span>
-          {{ range $suffix := slice "b" "c" "d" "e" }}
-            {{ with index $card.Params (printf "performance_since_%s" $suffix) }}
-            {{ $p := . }}
-            <span class="stat-badge performance-badge {{ if eq $p "+0.0%" }}perf-neutral{{ else if hasPrefix $p "+" }}perf-positive{{ else }}perf-negative{{ end }}">
-              {{ index $card.Params (printf "ticker_%s" $suffix) }} {{ $p }}
+          {{ $perf := partial "deep-dive-performance.html" . }}
+          {{ range $perf.slots }}
+            {{ if .since }}
+            <span class="stat-badge performance-badge {{ if eq .since "+0.0%" }}perf-neutral{{ else if hasPrefix .since "+" }}perf-positive{{ else }}perf-negative{{ end }}">
+              {{ .ticker }} {{ .since }}
             </span>
+            {{ else }}
+            <span class="stat-badge performance-badge perf-neutral">{{ .ticker }} {{ .note }}</span>
             {{ end }}
           {{ end }}
+          {{ if eq (len $perf.dates) 1 }}
+          <span class="performance-detail">as of {{ index $perf.dates 0 }}</span>
+          {{ else if gt (len $perf.dates) 1 }}
+          <span class="performance-detail">as of {{ range $i, $s := where $perf.slots "as_of" "!=" "" }}{{ if $i }} · {{ end }}{{ $s.ticker }} {{ $s.as_of }}{{ end }}</span>
           {{ end }}
         </div>
       </a>

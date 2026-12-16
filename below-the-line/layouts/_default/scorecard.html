@@ -32,7 +32,7 @@
         <td>{{ .Params.performance_price_at_publish }}</td>
         <td>{{ .Params.performance_price_current }}{{ with .Params.performance_as_of }} <small>({{ . }})</small>{{ end }}</td>
         {{- $s := .Params.performance_since }}
-        <td style="{{ if and $s (hasPrefix $s "-") }}color:#f85149{{ else if $s }}color:#3fb950{{ end }}">{{ $s | default "—" }}</td>
+        <td style="{{ if and $s (hasPrefix $s "-") }}color:#f85149{{ else if $s }}color:#3fb950{{ end }}">{{ $s | default (.Params.performance_note | default "—") }}</td>
       </tr>
     {{- end }}
     </tbody>

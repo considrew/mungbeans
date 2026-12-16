@@ -80,40 +80,29 @@
             {{ end }}
           {{ end }}
         </div>
-        {{/* Performance tracking badges */}}
-        {{ if .Params.performance_since }}
+        {{/* Performance tracking badges: one per ticker, with its own date or note */}}
+        {{ $perf := partial "deep-dive-performance.html" . }}
+        {{ with $perf.slots }}
+        {{ $oneDate := eq (len $perf.dates) 1 }}
         <div class="post-summary-stats" style="margin-top: 8px;">
-          {{/* Primary ticker performance */}}
-          {{ $perf := .Params.performance_since }}
-          {{ $isPositive := hasPrefix $perf "+" }}
-          {{ $isZero := eq $perf "+0.0%" }}
-          <span class="stat-badge performance-badge {{ if $isZero }}perf-neutral{{ else if $isPositive }}perf-positive{{ else }}perf-negative{{ end }}">
-            <span class="perf-label">Since publish</span> {{ .Params.ticker }} {{ $perf }}
-          </span>
-          {{/* Additional ticker performance badges (b through e) */}}
-          {{ range $suffix := slice "b" "c" "d" "e" }}
-            {{ $perfKey := printf "performance_since_%s" $suffix }}
-            {{ $tickerKey := printf "ticker_%s" $suffix }}
-            {{ with index $.Params $perfKey }}
-              {{ $p := . }}
-              {{ $isPos := hasPrefix $p "+" }}
-              {{ $isZ := eq $p "+0.0%" }}
-              <span class="stat-badge performance-badge {{ if $isZ }}perf-neutral{{ else if $isPos }}perf-positive{{ else }}perf-negative{{ end }}">
-                <span class="perf-label">Since publish</span> {{ index $.Params $tickerKey }} {{ $p }}
-              </span>
+          {{ range . }}
+            {{ if .since }}
+            <span class="stat-badge performance-badge {{ if eq .since "+0.0%" }}perf-neutral{{ else if hasPrefix .since "+" }}perf-positive{{ else }}perf-negative{{ end }}">
+              <span class="perf-label">Since publish</span> {{ .ticker }} {{ .since }}
+            </span>
+            {{ else }}
+            <span class="stat-badge performance-badge perf-neutral">{{ .ticker }} {{ .note }}</span>
             {{ end }}
           {{ end }}
           <span class="performance-detail">
-            <span>{{ .Params.ticker }}: {{ .Params.performance_price_at_publish }} → {{ .Params.performance_price_current }}</span>
-            {{ range $suffix := slice "b" "c" "d" "e" }}
-              {{ $pubKey := printf "performance_price_at_publish_%s" $suffix }}
-              {{ $curKey := printf "performance_price_current_%s" $suffix }}
-              {{ $tickerKey := printf "ticker_%s" $suffix }}
-              {{ with index $.Params $pubKey }}
-                <span>{{ index $.Params $tickerKey }}: {{ . }} → {{ index $.Params $curKey }}</span>
+            {{ range . }}
+              {{ if .since }}
+              <span>{{ .ticker }}: {{ .pub }} → {{ .current }}{{ if and .as_of (not $oneDate) }} (as of {{ .as_of }}){{ end }}</span>
+              {{ else }}
+              <span>{{ .ticker }}: {{ .pub }} → {{ .note }}</span>
               {{ end }}
             {{ end }}
-            <span>as of {{ .Params.performance_as_of }}</span>
+            {{ if $oneDate }}<span>as of {{ index $perf.dates 0 }}</span>{{ end }}
           </span>
         </div>
         {{ end }}
