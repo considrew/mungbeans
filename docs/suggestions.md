@@ -50,6 +50,27 @@ Effort: S is under an hour, M is half a day, L is more.
 
 ---
 
+## Added 2026-12-16, pass 5 (00:18 UTC)
+
+### 13. Deep-dive returns for 4 tickers are never updated, and one is shown as current
+- **Evidence:**
+  - `below-the-line/scripts/update_deep_dive_performance.py:106-109` (primary ticker) and `:139-153` (`ticker_b` to `ticker_e`) price tickers only from `stocks.json` and skip anything missing.
+  - Four deep-dive tickers aren't in the 2026-12-12 `stocks.json`: LILA (`berkshire-hidden-holdings-lila-lamr-dpz.md`), CGEN (`introducing-the-microcap-screener-cgen.md`), SATS (`irdm-vs-sats-stock-faceoff.md`) and MRAM (`mram-vs-nvec-spintronics-thesis.md`).
+  - SATS keeps `performance_since_b: "-10.1%"` and `performance_price_current_b: "$97.39"` from whenever it was last priced. The file's single `performance_as_of: "2026-12-12"` makes that stale figure read as this week's.
+  - CGEN, the lead ticker of its piece, has never had a return written, so `/scorecard/` shows "—" for it.
+- **Do:**
+  - In the updater, fall back to `yf.Ticker(t).history(period="5d")` for tickers missing from `stocks.json`.
+  - Write a per-ticker `performance_as_of_<suffix>` so a stale secondary can't borrow the primary's date.
+  - If a ticker can't be priced (delisted or acquired), write `performance_note_<suffix>: "no longer priced"` rather than leaving the old number.
+- Effort S.
+
+### 14. Stored returns ignore stock splits
+- **Evidence:**
+  - `update_deep_dive_performance.py:104-111` divides today's close by the nominal `performance_price_at_publish`, with no split factor.
+  - The live price widget already handles this: `netlify/functions/quote.mts:29-40` (`splitsSince`) returns a `splitFactor` for splits after the publish date. But the stored `performance_since` that the list page, RSS and `/scorecard/` read doesn't use it.
+  - A 2-for-1 split after publish would show as -50%.
+- **Do:** in the updater, read `yf.Ticker(t).splits` after the article `date`, multiply the publish price's share basis by the product, and add a unit test with a synthetic split alongside `scripts/tests/test_signals.py`. Effort S.
+
 ## Status (2026-12-15, PR from `claude/sleepy-heisenberg-w8srbk`)
 - Done in the PR: items 1, 3, 4, 6, 7, 8, 9, 10 (scorecard without the SPY comparison, which needs SPY prices at each publish date), 11 (CORS only; caching was already in place), 12.
 - Resolved without code:
@@ -63,3 +84,4 @@ Effort: S is under an hour, M is half a day, L is more.
 - **2026-12-15 fix pass.** The PR fixes items 1, 3, 4, 6–12, plus an RSI bug. 7 new offline tests (run by `pipeline-tests.yml`). Hugo 0.139.0 build passes and the deep-dive feed parses as valid XML.
 - **2026-12-15 pass 3 (16:18 UTC).** `main` hasn't moved and PR #13 is still open, so no item changed. This pass went to desirepath.
 - **2026-12-15 pass 4 (20:17 UTC).** `main` hasn't moved and PR #13 is still open, so no item changed. This pass went to tvparty-live.
+- **2026-12-16 pass 5 (00:18 UTC).** `main` hasn't moved and PR #13 is still open; its CI (Pipeline Tests, Hugo build) is green. Read the deep-dive performance updater and cross-checked every deep-dive ticker against `stocks.json`. Added items 13 and 14.
