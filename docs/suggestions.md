@@ -85,3 +85,4 @@ Effort: S is under an hour, M is half a day, L is more.
 - **2026-12-15 pass 3 (16:18 UTC).** `main` hasn't moved and PR #13 is still open, so no item changed. This pass went to desirepath.
 - **2026-12-15 pass 4 (20:17 UTC).** `main` hasn't moved and PR #13 is still open, so no item changed. This pass went to tvparty-live.
 - **2026-12-16 pass 5 (00:18 UTC).** `main` hasn't moved and PR #13 is still open; its CI (Pipeline Tests, Hugo build) is green. Read the deep-dive performance updater and cross-checked every deep-dive ticker against `stocks.json`. Added items 13 and 14.
+- **2026-12-16 pass 6 (04:18 UTC).** PR #13 is on `main` and live (`/scorecard/` returns 200). Not on `main` yet: `48ba4bf` (deep-dive pricing for LILA, CGEN, SATS and MRAM, plus split adjustment), so items 13 and 14 are still open on the live site.
