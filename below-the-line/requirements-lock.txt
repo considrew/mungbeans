@@ -16,7 +16,7 @@ idna==3.22
     # via requests
 lxml==6.2.1
     # via yfinance
-numpy==2.4.6
+numpy==2.5.5
     # via
     #   -r requirements.txt
     #   pandas
