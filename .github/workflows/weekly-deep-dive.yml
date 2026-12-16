@@ -133,7 +133,7 @@ jobs:
           hugo --minify
 
       - name: Deploy to Netlify
-        uses: nwtgck/actions-netlify@v3
+        uses: nwtgck/actions-netlify@v4
         with:
           publish-dir: './below-the-line/public'
           production-deploy: true
