@@ -1,143 +1,45 @@
-# Below The Line
+# mungbeans.io
 
-A simple stock screening tool that tracks when quality stocks drop below their 200-week moving average.
+Independent, ad-free equity research: about 2,000 US stocks tracked against their 200-week moving average, the Bean Score (FCF-yield dislocation), an AI-exposure map, a micro-cap innovation screen, and weekly single-stock deep dives.
 
-## Quick Start
+The Hugo site lives in `below-the-line/`. Netlify builds from there (`netlify.toml` sets `base = "below-the-line"`).
 
-### Prerequisites
+## Run it locally
 
-- [Hugo](https://gohugo.io/installation/) (extended version)
-- Python 3.9+
-- [Alpha Vantage API key](https://www.alphavantage.co/support/#api-key) (free tier works)
-
-### Local Development
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/yourusername/below-the-line.git
-   cd below-the-line
-   ```
-
-2. **Install Python dependencies**
-   ```bash
-   pip install pandas requests
-   ```
-
-3. **Set your API key**
-   ```bash
-   export ALPHA_VANTAGE_KEY="your_api_key_here"
-   ```
-
-4. **Update stock data** (optional - sample data included)
-   ```bash
-   python scripts/update_stocks.py
-   ```
-
-5. **Run Hugo dev server**
-   ```bash
-   hugo server -D
-   ```
-
-6. **Open** http://localhost:1313
-
-## Project Structure
-
-```
-below-the-line/
-├── .github/workflows/    # GitHub Actions for weekly builds
-├── assets/data/          # Stock data JSON (generated)
-├── content/
-│   ├── stocks/           # Stock pages (generated from JSON)
-│   ├── about.md
-│   └── disclaimer.md
-├── layouts/
-│   ├── _default/         # Base templates
-│   ├── stocks/           # Stock page templates
-│   └── index.html        # Homepage
-├── scripts/
-│   └── update_stocks.py  # Data pipeline
-├── static/css/           # Stylesheets
-└── hugo.toml             # Hugo configuration
+```bash
+cd below-the-line
+pip install -r requirements.txt     # pandas, yfinance, requests, PyYAML
+npm install                         # Netlify Functions dependencies
+hugo server                         # http://localhost:1313 (Hugo 0.139.0, extended)
 ```
 
-## Data Pipeline
+The data files in `below-the-line/assets/data/` are committed, so the site builds without running the pipeline. To refresh them: `python scripts/update_stocks.py` (slow; about 2,000 yfinance calls). Set `SKIP_EMAIL=true SKIP_BLOG=true` when running it by hand.
 
-The `scripts/update_stocks.py` script:
+## What runs when
 
-1. Fetches weekly price data from Alpha Vantage
-2. Calculates 200-week moving average
-3. Calculates 14-week RSI
-4. Detects historical touches of the 200WMA
-5. Outputs `assets/data/stocks.json`
+| Workflow | Trigger | What it does |
+| --- | --- | --- |
+| `build-deploy.yml` | Saturdays 06:00 UTC, or manual | Pulls prices and fundamentals with yfinance, recomputes signals, Bean Score and AI exposure, writes the weekly blog post, commits, builds, deploys to Netlify, then sends the weekly email |
+| `weekly-deep-dive.yml` | Push of a run under `docs/deep-dive-runs/` on a `claude/**` branch, or manual | Validates a deep dive written by the scheduled Claude task, merges it to `main`, builds and deploys |
+| `pr-hugo-check.yml` | Pull requests to `main` | Builds the site with the pinned Hugo version |
+| `ai-exposure.yml`, `bean-score.yml`, `microcap-screener.yml`, `weekly-email.yml` | Manual | One-off re-runs of a single stage |
 
-Run it weekly (Saturday recommended) to get Friday close data.
+Every workflow that commits to `main` rebases and retries its push up to 3 times, because the Saturday jobs land within minutes of each other.
 
-### Rate Limits
+## Where things are
 
-Alpha Vantage free tier: 25 calls/day, 5 calls/minute
+- `below-the-line/scripts/`: the data pipeline (`update_stocks.py`, `bean_score.py`, `ai_exposure.py`, `dislocation_scores.py`, `send_weekly_email.py`, `deep_dive/`, `microcap/`).
+- `below-the-line/assets/data/`: pipeline output read by Hugo at build time.
+- `below-the-line/content/`: deep dives, weekly reports, screens and methodology pages. Stock pages are generated from `stocks.json` by `content/stocks/_content.gotmpl`.
+- `below-the-line/netlify/functions/`: quote and options proxies, the subscribe welcome email, and unsubscribe.
+- `below-the-line/CLAUDE.md`: a detailed architecture reference (schema, templates, gotchas).
+- `docs/`: methodology, the deep-dive framework, handoffs, and `docs/suggestions.md` (open work).
 
-The script processes ~50 stocks with 12-second delays between calls. For more stocks:
-- Run across multiple days (the script can be modified to resume)
-- Upgrade to Alpha Vantage premium ($50/month)
+## Secrets
 
-## Deployment
-
-### Option 1: Cloudflare Pages (Recommended)
-
-1. Create a Cloudflare Pages project
-2. Add repository secrets in GitHub:
-   - `ALPHA_VANTAGE_KEY`
-   - `CLOUDFLARE_API_TOKEN`
-   - `CLOUDFLARE_ACCOUNT_ID`
-3. Push to main branch
-4. GitHub Actions will build and deploy weekly
-
-### Option 2: GitHub Pages
-
-1. Uncomment the GitHub Pages deployment step in `.github/workflows/build-deploy.yml`
-2. Comment out the Cloudflare deployment step
-3. Enable GitHub Pages in repository settings
-4. Set source to "GitHub Actions"
-
-### Option 3: Netlify
-
-1. Uncomment the Netlify deployment step
-2. Add `NETLIFY_AUTH_TOKEN` and `NETLIFY_SITE_ID` secrets
-
-## Customization
-
-### Adding Stocks
-
-Edit the `STOCK_UNIVERSE` list in `scripts/update_stocks.py`:
-
-```python
-STOCK_UNIVERSE = [
-    'AAPL', 'MSFT', 'GOOGL',  # Add your stocks here
-]
-```
-
-### Changing the Domain
-
-Edit `hugo.toml`:
-
-```toml
-baseURL = 'https://yourdomain.com/'
-```
-
-## Signals Explained
-
-| Signal | Meaning |
-|--------|---------|
-| **YES** | Stock is below 200-week moving average |
-| **NO** | Stock is above 200-week moving average |
-| **↓ Approaching** | Getting closer to the line (week-over-week) |
-| **↑ Moving away** | Getting further from the line |
-| **RSI < 30** | Short-term oversold condition |
+GitHub Actions: `NETLIFY_AUTH_TOKEN`, `NETLIFY_SITE_ID`, `ZOHO_EMAIL`, `ZEPTOMAIL_API_TOKEN`, `UNSUBSCRIBE_SECRET`.
+Netlify (Functions): `ZOHO_EMAIL`, `ZEPTOMAIL_API_TOKEN`, `UNSUBSCRIBE_SECRET` (same value as in GitHub; it signs unsubscribe links).
 
 ## Legal
 
-This is an educational tool, not financial advice. See `/disclaimer/` for full details.
-
-## License
-
-MIT
+Educational research, not financial advice. See `/disclaimer/`.

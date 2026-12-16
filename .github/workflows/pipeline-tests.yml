@@ -1,0 +1,31 @@
+name: Pipeline Tests
+
+# Offline unit tests for published numbers (RSI, 200-week touch episodes,
+# weekly crossings). No network: the tests build synthetic price series.
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'below-the-line/scripts/**'
+      - 'below-the-line/requirements*.txt'
+      - '.github/workflows/pipeline-tests.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  unittest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - run: pip install -r below-the-line/requirements-lock.txt
+      - name: Run tests
+        run: |
+          cd below-the-line
+          python -m unittest discover -s scripts/tests -v

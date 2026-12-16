@@ -43,13 +43,13 @@ jobs:
 
     steps:
       - name: Checkout the submitted branch
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           ref: ${{ inputs.branch || github.ref }}
           fetch-depth: 0
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.11'
 
@@ -114,8 +114,18 @@ jobs:
           # The Hugo build rewrites tracked files (hugo_stats.json); drop those
           # so the rebase has a clean tree.
           git checkout -- .
-          git pull --rebase origin main
-          git push origin HEAD:main
+          # Several Saturday workflows push to main within minutes; retry like build-deploy.yml.
+          pushed=0
+          for attempt in 1 2 3; do
+            if git pull --rebase origin main && git push origin HEAD:main; then
+              pushed=1
+              break
+            fi
+            git rebase --abort 2>/dev/null || true
+            echo "Push attempt $attempt failed; retrying in 10s..."
+            sleep 10
+          done
+          test "$pushed" -eq 1
 
       - name: Rebuild on the pushed commit
         run: |

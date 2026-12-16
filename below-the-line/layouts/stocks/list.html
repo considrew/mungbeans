@@ -41,6 +41,7 @@
   <main class="stocks-list-page">
     <h1>All Stocks</h1>
     <p class="page-desc">{{ $data.summary.total_stocks }} stocks tracked. Data as of {{ $data.generated_readable }}. <a href="/screens/">Browse weekly screens &rarr;</a> · <a href="/ai-exposure/">AI Exposure Hub &rarr;</a></p>
+    {{ partial "stale-data-notice.html" $data.generated_iso }}
 
     {{ partial "tool-strip.html" (dict "ctx" . "at" "stocks-list") }}
 

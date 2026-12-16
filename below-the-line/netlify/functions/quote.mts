@@ -120,7 +120,8 @@ export default async (req: Request) => {
         headers: {
           // CDN caches per-symbol for 5 minutes; browsers for 1.
           "Cache-Control": "public, max-age=60, s-maxage=300, stale-while-revalidate=600",
-          "Access-Control-Allow-Origin": "*",
+          // Only our own pages call this; no third-party site should spend the Yahoo quota.
+          "Access-Control-Allow-Origin": "https://mungbeans.io",
         },
       }
     );

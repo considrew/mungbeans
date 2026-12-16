@@ -497,6 +497,7 @@
 
   <footer class="site-footer">
     <p>Data updated weekly (Friday close). Last update: {{ $data.generated_readable }}</p>
+    {{ partial "stale-data-notice.html" $data.generated_iso }}
     <p>© {{ now.Year }} mungbeans.io. <a href="/tools/">Tools</a> · <a href="/disclaimer/">Disclaimer</a> · <a href="/privacy/">Privacy</a></p>
   </footer>
 

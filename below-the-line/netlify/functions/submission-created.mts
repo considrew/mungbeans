@@ -9,6 +9,7 @@
  * to Zoho SMTP via nodemailer when ZOHO_APP_PASSWORD is set.
  */
 import nodemailer from "nodemailer";
+import { createHmac } from "node:crypto";
 
 export const SUBSCRIBE_FORMS = new Set(["notify", "deepdive-notify"]);
 
@@ -17,7 +18,10 @@ export function buildWelcomeEmail(subscriberEmail: string): {
   html: string;
   unsubUrl: string;
 } {
-  const unsubUrl = `https://mungbeans.io/.netlify/functions/unsubscribe?email=${encodeURIComponent(subscriberEmail)}`;
+  const email = subscriberEmail.toLowerCase().trim();
+  const secret = Netlify.env.get("UNSUBSCRIBE_SECRET");
+  const sig = secret ? `&sig=${createHmac("sha256", secret).update(email).digest("hex").slice(0, 32)}` : "";
+  const unsubUrl = `https://mungbeans.io/.netlify/functions/unsubscribe?email=${encodeURIComponent(email)}${sig}`;
   const subject = "Welcome to mungbeans.io — weekly signals & deep dives";
 
   const html = `<!DOCTYPE html>

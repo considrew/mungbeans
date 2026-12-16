@@ -1,0 +1,33 @@
+{{- /* Deep-dive feed. Same shape as Hugo's built-in RSS template, but each item's
+       description leads with the verdict and the price at publish, so readers
+       see the call without clicking through. */ -}}
+{{- $pages := where .RegularPages "Draft" false -}}
+{{- $limit := .Site.Config.Services.RSS.Limit -}}
+{{- if ge $limit 1 -}}{{- $pages = $pages | first $limit -}}{{- end -}}
+{{- printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{{ .Title }} on {{ .Site.Title }}</title>
+    <link>{{ .Permalink }}</link>
+    <description>Forensic single-stock deep dives from {{ .Site.Title }}, each with a verdict and the price at publish.</description>
+    <language>{{ site.Language.LanguageCode }}</language>
+    {{- with $pages }}{{ with (index . 0).Lastmod }}
+    <lastBuildDate>{{ .Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</lastBuildDate>
+    {{- end }}{{ end }}
+    {{- with .OutputFormats.Get "RSS" }}
+    {{ printf "<atom:link href=%q rel=\"self\" type=%q />" .Permalink .MediaType | safeHTML }}
+    {{- end }}
+    {{- range $pages }}
+    {{- $lead := slice -}}
+    {{- with .Params.verdict_label }}{{ $lead = $lead | append (printf "Verdict: %s." .) }}{{ end -}}
+    {{- with .Params.performance_price_at_publish }}{{ $lead = $lead | append (printf "Price at publish: %s." .) }}{{ end -}}
+    <item>
+      <title>{{ .Title }}</title>
+      <link>{{ .Permalink }}</link>
+      <pubDate>{{ .PublishDate.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</pubDate>
+      <guid>{{ .Permalink }}</guid>
+      <description>{{ delimit ($lead | append (.Description | default .Summary | plainify)) " " }}</description>
+    </item>
+    {{- end }}
+  </channel>
+</rss>

@@ -1,4 +1,7 @@
+# Direct dependencies. CI installs the pinned set in requirements-lock.txt;
+# regenerate it with: uv pip compile --python-version 3.11 --python-platform linux requirements.txt -o requirements-lock.txt
 pandas>=2.0.0
+numpy
 requests>=2.28.0
 yfinance>=0.2.0
 PyYAML>=6.0

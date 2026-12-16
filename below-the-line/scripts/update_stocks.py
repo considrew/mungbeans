@@ -1088,8 +1088,12 @@ def calculate_rsi(prices: pd.Series, periods: int = 14) -> pd.Series:
     loss = -delta.where(delta < 0, 0)
     avg_gain = gain.rolling(window=periods).mean()
     avg_loss = loss.rolling(window=periods).mean()
-    rs = avg_gain / avg_loss.replace(0, float('inf'))
+    rs = avg_gain / avg_loss
     rsi = 100 - (100 / (1 + rs))
+    # No losses in the window: all gains is RSI 100 (it used to come out as 0,
+    # which flagged steady risers as oversold); a perfectly flat window is 50.
+    rsi = rsi.where(~((avg_loss == 0) & (avg_gain > 0)), 100.0)
+    rsi = rsi.where(~((avg_loss == 0) & (avg_gain == 0)), 50.0)
     return rsi
 
 

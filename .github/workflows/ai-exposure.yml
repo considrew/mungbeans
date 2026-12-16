@@ -27,17 +27,17 @@ jobs:
     timeout-minutes: 20
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           fetch-depth: 0
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.11'
 
       - name: Install Python dependencies
-        run: pip install numpy pyyaml
+        run: pip install -r below-the-line/requirements-lock.txt
 
       - name: Recompute AI Exposure scores
         run: |

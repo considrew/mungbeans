@@ -1,0 +1,19 @@
+{{- /* Shows a notice in the browser when the weekly data is more than 8 days old
+       (a missed Saturday run). Checked client-side because a missed run also
+       means no rebuild, so a build-time check would never fire.
+       Usage: {{ partial "stale-data-notice.html" $data.generated_iso }} */ -}}
+{{- with . }}
+<p class="stale-data-notice" data-generated="{{ . }}" hidden
+   style="margin:0.75rem 0;padding:0.6rem 0.9rem;border:1px solid #d29922;border-radius:6px;color:#d29922;font-size:0.9rem;">
+  These signals are from <span class="stale-data-date">{{ . }}</span>. This week's update hasn't run yet, so treat them as out of date.
+</p>
+<script>
+(function () {
+  var el = document.currentScript.previousElementSibling;
+  var generated = new Date(el.getAttribute("data-generated") + "T00:00:00Z");
+  if (isNaN(generated)) return;
+  var ageDays = (Date.now() - generated.getTime()) / 86400000;
+  if (ageDays > 8) el.hidden = false;
+})();
+</script>
+{{- end }}
