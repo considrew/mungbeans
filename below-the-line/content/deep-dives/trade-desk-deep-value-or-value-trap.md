@@ -8,10 +8,10 @@ ticker: "TTD"
 verdict: "turnaround"
 verdict_label: "GARP (w/ Execution Risk)"
 pct_below_200wma: "62"
-performance_since: "-41.1%"
+performance_since: "-38.6%"
 performance_price_at_publish: "$25.26"
-performance_price_current: "$14.87"
-performance_as_of: "2026-12-12"
+performance_price_current: "$15.50"
+performance_as_of: "2026-12-19"
 ---
 
 ## The Setup

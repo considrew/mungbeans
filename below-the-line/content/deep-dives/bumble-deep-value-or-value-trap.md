@@ -8,10 +8,10 @@ ticker: "BMBL"
 verdict: "value-trap"
 verdict_label: "Value Trap w/ Turnaround Optionality"
 pct_below_200wma: "76.5"
-performance_since: "+88.1%"
+performance_since: "+89.0%"
 performance_price_at_publish: "$3.19"
-performance_price_current: "$6.00"
-performance_as_of: "2026-12-12"
+performance_price_current: "$6.03"
+performance_as_of: "2026-12-19"
 ---
 
 *A mungbeans.io forensic deep-dive — February 8, 2026*

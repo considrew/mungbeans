@@ -9,9 +9,9 @@ canonical_url: "/deep-dives/geni-q2-review/"
 verdict: "speculative-buy"
 verdict_label: "Constructive — the gate is GAAP, not the platform"
 performance_price_at_publish: "$7.59"
-performance_since: "-25.8%"
-performance_price_current: "$5.63"
-performance_as_of: "2026-12-12"
+performance_since: "-14.9%"
+performance_price_current: "$6.46"
+performance_as_of: "2026-12-19"
 ---
 
 The full review lives at [/deep-dives/geni-q2-review/](/deep-dives/geni-q2-review/).

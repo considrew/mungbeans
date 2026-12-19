@@ -12,7 +12,7 @@ verdict_label: "Wait — the rally priced the funding plan before the backlog pr
 performance_price_at_publish: "$120.46"
 performance_since: "+0.0%"
 performance_price_current: "$120.46"
-performance_as_of: "2026-12-18"
+performance_as_of: "2026-12-19"
 ---
 
 The full deep dive lives at [/deep-dives/orcl/](/deep-dives/orcl/).

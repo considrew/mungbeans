@@ -8,10 +8,10 @@ ticker: "SIRI"
 verdict: "deep-value"
 verdict_label: "Deep Value — Munger-Grade Cash Cow"
 pct_below_200wma: "39.3"
-performance_since: "+54.1%"
+performance_since: "+53.0%"
 performance_price_at_publish: "$20.68"
-performance_price_current: "$31.86"
-performance_as_of: "2026-12-12"
+performance_price_current: "$31.64"
+performance_as_of: "2026-12-19"
 ---
 
 *A mungbeans.io forensic deep-dive — February 8, 2026*

@@ -9,13 +9,13 @@ ticker_b: "APPF"
 verdict: "deep-value"
 verdict_label: "Winner: APPF"
 pct_below_200wma: "1"
-performance_since: "+32.6%"
-performance_since_b: "+18.6%"
+performance_since: "+30.0%"
+performance_since_b: "+23.2%"
 performance_price_at_publish: "$99.29"
 performance_price_at_publish_b: "$172.50"
-performance_price_current: "$131.70"
-performance_price_current_b: "$204.67"
-performance_as_of: "2026-12-12"
+performance_price_current: "$129.12"
+performance_price_current_b: "$212.46"
+performance_as_of: "2026-12-19"
 ---
 
 *A mungbeans.io stock faceoff — March 14, 2026*

@@ -10,9 +10,9 @@ ticker_b: "MBLY"
 verdict: "value-trap"
 verdict_label: "Avoid — cheap against its line, still dear against its cash"
 performance_price_at_publish: "$35.24"
-performance_since: "-12.1%"
-performance_price_current: "$30.98"
-performance_as_of: "2026-12-12"
+performance_since: "-1.5%"
+performance_price_current: "$34.71"
+performance_as_of: "2026-12-19"
 ---
 
 The full deep dive lives at [/deep-dives/amba/](/deep-dives/amba/).

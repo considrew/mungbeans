@@ -10,9 +10,9 @@ ticker_b: "JXN"
 verdict: "speculative-buy"
 verdict_label: "Speculative buy — priced as if the capital never leaves Delaware"
 performance_price_at_publish: "$26.83"
-performance_since: "+0.0%"
-performance_price_current: "$26.83"
-performance_as_of: "2026-12-12"
+performance_since: "+3.7%"
+performance_price_current: "$27.83"
+performance_as_of: "2026-12-19"
 ---
 
 The full deep dive lives at [/deep-dives/bhf/](/deep-dives/bhf/).
