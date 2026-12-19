@@ -1,0 +1,903 @@
+{
+  "generated_at": "2026-12-19T00:49:05+00:00",
+  "price_date": "2026-12-18",
+  "weights": {
+    "move": 0.38,
+    "news": 0.24,
+    "size": 0.1,
+    "rvol": 0.12,
+    "line": 0.16
+  },
+  "excluded_already_covered": [
+    "ADBE",
+    "AMBA",
+    "BB",
+    "BHF",
+    "BMBL",
+    "CELH",
+    "CGEN",
+    "DIS",
+    "DPZ",
+    "FIS",
+    "GASS",
+    "GENI",
+    "GOOGL",
+    "HD",
+    "HIMS",
+    "IRDM",
+    "LULU",
+    "NKE",
+    "NVDA",
+    "NVEC",
+    "PAR",
+    "PATH",
+    "PYPL",
+    "SIRI",
+    "SPGI",
+    "TTD",
+    "ZM",
+    "ZTS"
+  ],
+  "candidates": [
+    {
+      "ticker": "JBL",
+      "name": "Jabil Inc.",
+      "sector": "Technology - Electronic Components",
+      "market_cap": 23916554240,
+      "close": 312.96,
+      "close_date": "2026-12-18",
+      "prev_week_close": 233.01,
+      "week_return_pct": 34.31,
+      "max_day_move_pct": 20.99,
+      "rvol": 2.62,
+      "wma_200": 178.22,
+      "pct_from_wma": 75.6,
+      "crossed_below_200wma_this_week": false,
+      "headlines": [
+        {
+          "title": "Weekly earnings results: Jabil surges on guidance while Micron, Nike and Accenture disappoint",
+          "publisher": "Investing.com",
+          "date": "2026-12-18",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/weekly-earnings-results-jabil-surges-211945263.html"
+        },
+        {
+          "title": "Amazon's STMicro Deal: 11 Of 19 Past Suppliers Fell",
+          "publisher": "Trefis",
+          "date": "2026-12-18",
+          "url": "https://www.trefis.com/stock/stm/articles/635450/amazon-gets-to-buy-stmicro-stock-at-40-80/2026-12-18"
+        },
+        {
+          "title": "Astera Labs Just Gained 32% in a Week. Take Profits, or Buy More?",
+          "publisher": "TIKR",
+          "date": "2026-12-18",
+          "url": "https://www.tikr.com/blog/astera-labs-just-gained-32-in-a-week-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261218-39pfc2q5"
+        },
+        {
+          "title": "NVIDIA Executive Sees Robotics Training Budgets Rising as Much as 10-Fold in a Year",
+          "publisher": "MarketBeat",
+          "date": "2026-12-17",
+          "url": "https://www.marketbeat.com/instant-alerts/event-nvidia-executive-sees-robotics-training-budgets-rising-as-much-as-10-fold-in-a-year-2026-12-17/?utm_source=yahoofinance&utm_medium=yahoofinance"
+        },
+        {
+          "title": "Jabil Stock Soars 21% in Its Best Day Since 2009",
+          "publisher": "24/7 Wall St.",
+          "date": "2026-12-17",
+          "url": "https://247wallst.com/investing/2026/12/17/jabil-stock-soars-21-in-its-best-day-since-2009/"
+        },
+        {
+          "title": "From AI Ambition to Earnings Acceleration: Is Wall Street Underpricing Jabil?",
+          "publisher": "MarketBeat",
+          "date": "2026-12-17",
+          "url": "https://www.marketbeat.com/articles/from-ai-ambition-to-earnings-acceleration-is-wall-street-underpricing-jabil/?utm_source=yahoofinance&utm_medium=yahoofinance"
+        },
+        {
+          "title": "Jabil\u2019s AI sales are set to nearly double as its customer base widens",
+          "publisher": "Proactive",
+          "date": "2026-12-17",
+          "url": "https://www.proactiveinvestors.com/companies/news/1103781/jabil-s-ai-sales-are-set-to-nearly-double-as-its-customer-base-widens-1103781.html"
+        },
+        {
+          "title": "Jabil Stocks Climb 6.8% as Raised $50.4 Billion Outlook Keeps Buyers Coming",
+          "publisher": "GuruFocus.com",
+          "date": "2026-12-17",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/jabil-stocks-climb-6-8-175556283.html"
+        },
+        {
+          "title": "3 Things Investors Should Know About Jabil's Q1",
+          "publisher": "Motley Fool",
+          "date": "2026-12-17",
+          "url": "https://www.fool.com/earnings/takeaways/2026/12/17/jabil-3-key-takeaways-for-long-term-investors/"
+        },
+        {
+          "title": "Jabil Raises AI Revenue Outlook to $27.6 Billion: Can Capacity Keep Up?",
+          "publisher": "Zacks",
+          "date": "2026-12-17",
+          "url": "https://finance.yahoo.com/technology/ai/articles/jabil-raises-ai-revenue-outlook-154100780.html"
+        }
+      ],
+      "viewership_score": 70.7,
+      "score_parts": {
+        "move": 0.98,
+        "rvol": 0.41,
+        "size": 0.46,
+        "line": 0.0,
+        "news": 1.0
+      },
+      "rank": 1
+    },
+    {
+      "ticker": "ALKS",
+      "name": "Alkermes plc",
+      "sector": "Healthcare - Drug Manufacturers - Specialty & Generic",
+      "market_cap": 8981087232,
+      "close": 69.58,
+      "close_date": "2026-12-18",
+      "prev_week_close": 53.45,
+      "week_return_pct": 30.18,
+      "max_day_move_pct": 27.2,
+      "rvol": 3.12,
+      "wma_200": 31.61,
+      "pct_from_wma": 120.1,
+      "crossed_below_200wma_this_week": false,
+      "headlines": [
+        {
+          "title": "ALKS' Alixorexton Meets Goal in Idiopathic Hypersomnia Study, Stock Up",
+          "publisher": "Zacks",
+          "date": "2026-12-17",
+          "url": "https://finance.yahoo.com/healthcare/articles/alks-alixorexton-meets-goal-idiopathic-145700118.html"
+        },
+        {
+          "title": "What Sent Alkermes Stock Higher?",
+          "publisher": "Trefis",
+          "date": "2026-12-17",
+          "url": "https://www.trefis.com/stock/alks/articles/635856/what-sent-alkermes-stock-higher/2026-12-17"
+        },
+        {
+          "title": "Alkermes (ALKS) Stock Gets Fair Value Bump As Orexin 2 Optimism Builds",
+          "publisher": "Simply Wall St.",
+          "date": "2026-12-17",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/alkermes-alks-stock-gets-fair-120928094.html"
+        },
+        {
+          "title": "Alkermes\u2019 Phase II sleep disorder win marks \u201cturning point\u201d for orexin class",
+          "publisher": "Clinical Trials Arena",
+          "date": "2026-12-17",
+          "url": "https://www.clinicaltrialsarena.com/news/alkermes-alixorexton-phase-ii-vibrance-3-idiopathic-hypersomnia/"
+        },
+        {
+          "title": "Alkermes (ALKS) Stock May Be Reasonable Following Positive Sleep Trial News",
+          "publisher": "Simply Wall St.",
+          "date": "2026-12-17",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/alkermes-alks-stock-may-reasonable-051021388.html"
+        },
+        {
+          "title": "Alkermes (ALKS) Stock Reaches Heights Not Seen in Years",
+          "publisher": "Insider Monkey",
+          "date": "2026-12-17",
+          "url": "https://finance.yahoo.com/healthcare/articles/alkermes-alks-stock-reaches-heights-040944344.html"
+        },
+        {
+          "title": "ALKS Stock Clocks Best Day In Over 10 Years After \u2018Outstanding\u2019 Mid-Stage Sleep Disorder Trial Data",
+          "publisher": "Stocktwits",
+          "date": "2026-12-16",
+          "url": "https://stocktwits.com/news-articles/markets/equity/alks-stock-clocks-best-day-in-over-10-years-after-outstanding-mid-stage-sleep-disorder-trial-data/cNdGVO6RacR"
+        },
+        {
+          "title": "Alkermes Rises And Shines On A First In Sleep-Wake Disorders",
+          "publisher": "Investor's Business Daily",
+          "date": "2026-12-16",
+          "url": "https://www.investors.com/news/technology/alkermes-stock-idiopathic-hypersomnia-treatment/?src=A00220&yptr=yahoo"
+        },
+        {
+          "title": "Is Alkermes (ALKS) Undervalued As Alixorexton Phase 2 Data Supports A Phase 3 Trial?",
+          "publisher": "Simply Wall St.",
+          "date": "2026-12-16",
+          "url": "https://finance.yahoo.com/healthcare/articles/alkermes-alks-undervalued-alixorexton-phase-211211585.html"
+        },
+        {
+          "title": "Sector Update: Healthcare Stocks Advance Late Afternoon",
+          "publisher": "MT Newswires",
+          "date": "2026-12-16",
+          "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-advance-afternoon-205101479.html"
+        }
+      ],
+      "viewership_score": 66.3,
+      "score_parts": {
+        "move": 0.86,
+        "rvol": 0.53,
+        "size": 0.32,
+        "line": 0.0,
+        "news": 1.0
+      },
+      "rank": 2
+    },
+    {
+      "ticker": "WOLF",
+      "name": "Wolfspeed Inc.",
+      "sector": "Technology - Semiconductors",
+      "market_cap": 955364928,
+      "close": 30.4,
+      "close_date": "2026-12-18",
+      "prev_week_close": 17.83,
+      "week_return_pct": 70.5,
+      "max_day_move_pct": 36.69,
+      "rvol": 2.42,
+      "wma_200": 27.44,
+      "pct_from_wma": 10.8,
+      "crossed_below_200wma_this_week": false,
+      "headlines": [
+        {
+          "title": "Micron, Samsung make multibillion-dollar US semiconductor investments",
+          "publisher": "Manufacturing Dive",
+          "date": "2026-12-18",
+          "url": "https://www.manufacturingdive.com/news/micron-samsung-multibillion-dollar-us-semiconductor-investments/886203/"
+        },
+        {
+          "title": "Wolfspeed Stock Soars 37% After Micron Pays a 20% Premium for a Stake",
+          "publisher": "24/7 Wall St.",
+          "date": "2026-12-18",
+          "url": "https://247wallst.com/investing/2026/12/18/wolfspeed-stock-soars-37-after-micron-pays-a-20-premium-for-a-stake/"
+        },
+        {
+          "title": "Why Wolfspeed Stock Soared This Week, and Why I'd Wait",
+          "publisher": "Motley Fool",
+          "date": "2026-12-18",
+          "url": "https://www.fool.com/coverage/market-movers/2026/12/18/why-wolfspeed-stock-soared-this-week-and-why-i-d-wait/"
+        },
+        {
+          "title": "Wolfspeed Stock Explodes 30% After $600 Million Micron Deal",
+          "publisher": "GuruFocus.com",
+          "date": "2026-12-18",
+          "url": "https://finance.yahoo.com/technology/articles/wolfspeed-stock-explodes-30-600-115847551.html"
+        },
+        {
+          "title": "Wolfspeed, Inc. (WOLF) Soars 36.7%: Is Further Upside Left in the Stock?",
+          "publisher": "Zacks",
+          "date": "2026-12-18",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wolfspeed-inc-wolf-soars-36-112200408.html"
+        },
+        {
+          "title": "Micron Unveils $25 Billion AI Memory Project With Wolfspeed",
+          "publisher": "GuruFocus.com",
+          "date": "2026-12-18",
+          "url": "https://finance.yahoo.com/technology/ai/articles/micron-unveils-25-billion-ai-094134042.html"
+        },
+        {
+          "title": "Micron Commits $25 Billion to New York HBM Capacity. That\u2019s a Vote That Memory Pricing Holds",
+          "publisher": "TIKR",
+          "date": "2026-12-18",
+          "url": "https://www.tikr.com/blog/micron-commits-25-billion-to-new-york-hbm-capacity-thats-a-vote-that-memory-pricing-holds?ref=yahoofinance&tlnk=yf-261218-qj8f2g2c"
+        },
+        {
+          "title": "Wolfspeed (WOLF) Scores Big as Partner Launches $25 Billion Program",
+          "publisher": "Insider Monkey",
+          "date": "2026-12-18",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wolfspeed-wolf-scores-big-partner-023446913.html"
+        },
+        {
+          "title": "Why Wolfspeed Stock Is Up Today",
+          "publisher": "Motley Fool",
+          "date": "2026-12-17",
+          "url": "https://www.fool.com/investing/2026/12/17/why-wolfspeed-stock-just-jumped/"
+        },
+        {
+          "title": "Stocks to Watch Recap: Moderna, Nvidia, Micron",
+          "publisher": "The Wall Street Journal",
+          "date": "2026-12-17",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026/card/stocks-to-watch-on-thursday-nvidia-sandisk-micron-xACmtPWFeGpMKNAgRJUV?siteid=yhoof2&yptr=yahoo"
+        }
+      ],
+      "viewership_score": 66.3,
+      "score_parts": {
+        "move": 1.0,
+        "rvol": 0.35,
+        "size": 0.0,
+        "line": 0.0,
+        "news": 1.0
+      },
+      "rank": 3
+    },
+    {
+      "ticker": "NBIS",
+      "name": "Nebius Group N.V.",
+      "sector": "Technology - AI Infrastructure",
+      "market_cap": 24688744448,
+      "close": 106.17,
+      "close_date": "2026-12-18",
+      "prev_week_close": 84.29,
+      "week_return_pct": 25.96,
+      "max_day_move_pct": 9.57,
+      "rvol": 0.72,
+      "wma_200": 102.94,
+      "pct_from_wma": 3.1,
+      "crossed_below_200wma_this_week": false,
+      "headlines": [
+        {
+          "title": "Nvidia reportedly upping chip compliance controls amid smuggling scandal",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-18",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-reportedly-upping-chip-compliance-controls-amid-smuggling-scandal-152203156.html"
+        },
+        {
+          "title": "Renting GPUs Now Means Paying \u201cas Much as 40% or 50%\u201d Upfront. That\u2019s Bad News for CoreWeave",
+          "publisher": "TIKR",
+          "date": "2026-12-18",
+          "url": "https://www.tikr.com/blog/renting-gpus-now-means-paying-as-much-as-40-or-50-upfront-thats-bad-news-for-coreweave?ref=yahoofinance&tlnk=yf-261218-8j55hqmm"
+        },
+        {
+          "title": "IREN Stock\u2019s Massive Sell-Off May Be Overlooking One Key Detail",
+          "publisher": "TipRanks",
+          "date": "2026-12-18",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/iren-stock-massive-sell-off-211600375.html"
+        },
+        {
+          "title": "Opinion: \u201cI Could See CoreWeave Defaulting,\u201d and Nebius and IREN Too, per Ed Elson. Shareholders Rank Last",
+          "publisher": "TIKR",
+          "date": "2026-12-18",
+          "url": "https://www.tikr.com/blog/opinion-i-could-see-coreweave-defaulting-and-nebius-and-iren-too-per-ed-elson-shareholders-rank-last?ref=yahoofinance&tlnk=yf-261218-ch5vx8rp"
+        },
+        {
+          "title": "Musk Says Grok 4.8 Is \u201cNot Yet a Leading Model.\u201d SpaceX\u2019s AI Story Now Rides on Grok 3.6T",
+          "publisher": "TIKR",
+          "date": "2026-12-18",
+          "url": "https://www.tikr.com/blog/musk-says-grok-4-8-is-not-yet-a-leading-model-spacexs-ai-story-now-rides-on-grok-3-6t?ref=yahoofinance&tlnk=yf-261218-6xpjgw56"
+        },
+        {
+          "title": "CoreWeave Stock Is Down More Than 50% Since Joining the Nasdaq-100. Index Funds Must Sell It by December 21, But Demand Could Be 10x Supply.",
+          "publisher": "Barchart",
+          "date": "2026-12-18",
+          "url": "https://www.barchart.com/story/news/9351658/coreweave-stock-is-down-more-than-50-since-joining-the-nasdaq-100-index-funds-must-sell-it-by-december-21-but-demand-could-be-10x-supply"
+        },
+        {
+          "title": "Nebius Group (NBIS) Jumped, But What Is Drawing Fresh Attention?",
+          "publisher": "Simply Wall St.",
+          "date": "2026-12-18",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nebius-group-nbis-jumped-drawing-140707856.html"
+        },
+        {
+          "title": "Baird Slashed Nebius\u2019s Target by 45% Yet Big Money Piling In at $103 Points Me To The \u2018Buy\u2019 Button",
+          "publisher": "24/7 Wall St.",
+          "date": "2026-12-18",
+          "url": "https://247wallst.com/investing/2026/12/18/baird-slashed-nebiuss-target-by-45-yet-big-money-piling-in-at-103-points-me-to-the-buy-button/"
+        },
+        {
+          "title": "Rezolve AI Is Buying Time, But Can Its Stock Shake Off the Short Sellers?",
+          "publisher": "MarketBeat",
+          "date": "2026-12-18",
+          "url": "https://www.marketbeat.com/articles/rezolve-ai-is-buying-time-but-can-its-stock-shake-off-the-short-sellers/?utm_source=yahoofinance&utm_medium=yahoofinance"
+        },
+        {
+          "title": "US Semiconductor Shares Decline as Micron Revenue Outlook Overshadows First-Quarter Earnings Beat",
+          "publisher": "InvestorsHub",
+          "date": "2026-12-18",
+          "url": "https://investorshub.advfn.com/market-news/article/42171/us-semiconductor-shares-decline-as-micron-revenue-outlook-overshadows-first-quarter-earnings-beat"
+        }
+      ],
+      "viewership_score": 63.2,
+      "score_parts": {
+        "move": 0.74,
+        "rvol": 0.0,
+        "size": 0.46,
+        "line": 0.4,
+        "news": 1.0
+      },
+      "rank": 4
+    },
+    {
+      "ticker": "ORCL",
+      "name": "Oracle Corporation",
+      "sector": "Technology - Enterprise Software",
+      "market_cap": 302978859008,
+      "close": 120.46,
+      "close_date": "2026-12-18",
+      "prev_week_close": 97.18,
+      "week_return_pct": 23.96,
+      "max_day_move_pct": 9.86,
+      "rvol": 2.07,
+      "wma_200": 149.13,
+      "pct_from_wma": -19.2,
+      "crossed_below_200wma_this_week": false,
+      "headlines": [
+        {
+          "title": "Apple and 4 More Stocks Get Analyst Attention",
+          "publisher": "Barrons.com",
+          "date": "2026-12-18",
+          "url": "https://www.barrons.com/articles/apple-and-4-more-stocks-get-analyst-attention-c47b1426?siteid=yhoof2&yptr=yahoo"
+        },
+        {
+          "title": "3 Trending Stocks Analysts Are Watching Today, December 18",
+          "publisher": "TipRanks",
+          "date": "2026-12-18",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-trending-stocks-analysts-watching-222115264.html"
+        },
+        {
+          "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today\u2019s Market",
+          "publisher": "Barrons.com",
+          "date": "2026-12-18",
+          "url": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo"
+        },
+        {
+          "title": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment",
+          "publisher": "The Wall Street Journal",
+          "date": "2026-12-18",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b?siteid=yhoof2&yptr=yahoo"
+        },
+        {
+          "title": "This Market Bounce Is for Real. Act Accordingly.",
+          "publisher": "Barrons.com",
+          "date": "2026-12-18",
+          "url": "https://www.barrons.com/articles/market-bounce-real-act-accordingly-41f0ffd8?siteid=yhoof2&yptr=yahoo"
+        },
+        {
+          "title": "Renting GPUs Now Means Paying \u201cas Much as 40% or 50%\u201d Upfront. That\u2019s Bad News for CoreWeave",
+          "publisher": "TIKR",
+          "date": "2026-12-18",
+          "url": "https://www.tikr.com/blog/renting-gpus-now-means-paying-as-much-as-40-or-50-upfront-thats-bad-news-for-coreweave?ref=yahoofinance&tlnk=yf-261218-8j55hqmm"
+        },
+        {
+          "title": "Weekly earnings results: Jabil surges on guidance while Micron, Nike and Accenture disappoint",
+          "publisher": "Investing.com",
+          "date": "2026-12-18",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/weekly-earnings-results-jabil-surges-211945263.html"
+        },
+        {
+          "title": "Michael Burry sees new risk for Nvidia and Oracle stock",
+          "publisher": "TheStreet",
+          "date": "2026-12-18",
+          "url": "https://www.thestreet.com/investing/stocks/michael-burry-sees-new-risk-for-nvidia-and-oracle-stock"
+        },
+        {
+          "title": "Cloudflare\u2019s $8.6 Billion AI Deal Is \u201cVery Likely OpenAI,\u201d per Bernstein. That\u2019s a Big Risk for Cloudflare",
+          "publisher": "TIKR",
+          "date": "2026-12-18",
+          "url": "https://www.tikr.com/blog/cloudflares-8-6-billion-ai-deal-is-very-likely-openai-per-bernstein-thats-a-big-risk-for-cloudflare?ref=yahoofinance&tlnk=yf-261218-7ffqvm4r"
+        },
+        {
+          "title": "Energy Transfer Stock: Regulators Approve Its Pipeline for Oracle\u2019s Data Center",
+          "publisher": "24/7 Wall St.",
+          "date": "2026-12-18",
+          "url": "https://247wallst.com/investing/2026/12/18/energy-transfer-stock-regulators-approve-its-pipeline-for-oracles-data-center/"
+        }
+      ],
+      "viewership_score": 61.5,
+      "score_parts": {
+        "move": 0.68,
+        "rvol": 0.27,
+        "size": 0.83,
+        "line": 0.0,
+        "news": 1.0
+      },
+      "rank": 5
+    },
+    {
+      "ticker": "XENE",
+      "name": "Xenon Pharmaceuticals Inc.",
+      "sector": "Healthcare - Biotechnology",
+      "market_cap": 4061125376,
+      "close": 52.14,
+      "close_date": "2026-12-18",
+      "prev_week_close": 41.32,
+      "week_return_pct": 26.19,
+      "max_day_move_pct": 24.88,
+      "rvol": 2.92,
+      "wma_200": 41.56,
+      "pct_from_wma": 25.5,
+      "crossed_below_200wma_this_week": false,
+      "headlines": [
+        {
+          "title": "Praxis Sinks 11% as FDA Publishes Epilepsy Drug Rejection Letter: Needham Sees \u201cA Buying Opportunity\u201d",
+          "publisher": "TIKR",
+          "date": "2026-12-18",
+          "url": "https://www.tikr.com/blog/praxis-sinks-11-as-fda-publishes-epilepsy-drug-rejection-letter-needham-sees-a-buying-opportunity?ref=yahoofinance&tlnk=yf-261218-wxjfrhm3"
+        },
+        {
+          "title": "Sector Update: Healthcare Stocks Advance Late Afternoon",
+          "publisher": "MT Newswires",
+          "date": "2026-12-17",
+          "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-advance-afternoon-204604140.html"
+        },
+        {
+          "title": "Is Xenon Stock A Buy Before The FDA Decides?",
+          "publisher": "Trefis",
+          "date": "2026-12-17",
+          "url": "https://www.trefis.com/stock/xene/articles/635754/is-xenon-stock-a-buy-before-the-fda-decides/2026-12-17"
+        },
+        {
+          "title": "Xenon Pharmaceuticals stock up 25% on Phase III MDD victory",
+          "publisher": "Clinical Trials Arena",
+          "date": "2026-12-17",
+          "url": "https://www.clinicaltrialsarena.com/news/xenon-pharmaceuticals-stock-up-25-on-phase-iii-mdd-victory/"
+        },
+        {
+          "title": "Xenon's Azetukalner Hits Primary Goal in Phase III Depression Study",
+          "publisher": "Zacks",
+          "date": "2026-12-17",
+          "url": "https://finance.yahoo.com/healthcare/articles/xenons-azetukalner-hits-primary-goal-143300649.html"
+        },
+        {
+          "title": "XENE Stock Gets Wall Street Price Target Hikes After \u2018Surprisingly Good\u2019 Depression Trial Results",
+          "publisher": "Stocktwits",
+          "date": "2026-12-17",
+          "url": "https://stocktwits.com/news-articles/markets/equity/xene-stock-gets-wall-street-price-target-hikes-after-surprisingly-good-depression-trial-results/cNdcLpoRa2O"
+        },
+        {
+          "title": "Xenon Pharmaceuticals (XENE) Makes a Monster Rally. Here\u2019s Why",
+          "publisher": "Insider Monkey",
+          "date": "2026-12-17",
+          "url": "https://finance.yahoo.com/healthcare/articles/xenon-pharmaceuticals-xene-makes-monster-041530362.html"
+        },
+        {
+          "title": "Xenon Pharmaceuticals Stock Has The Bull Case Changed After Phase 3 Depression Results",
+          "publisher": "Simply Wall St.",
+          "date": "2026-12-17",
+          "url": "https://finance.yahoo.com/healthcare/articles/xenon-pharmaceuticals-stock-bull-case-012547691.html"
+        },
+        {
+          "title": "The Surprise Reason Xenon Pharmaceuticals Just Catapulted 25%",
+          "publisher": "Investor's Business Daily",
+          "date": "2026-12-16",
+          "url": "https://www.investors.com/news/technology/xenon-pharmaceuticals-stock-depression-treatment/?src=A00220&yptr=yahoo"
+        },
+        {
+          "title": "Sector Update: Healthcare Stocks Advance Late Afternoon",
+          "publisher": "MT Newswires",
+          "date": "2026-12-16",
+          "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-advance-afternoon-205101479.html"
+        }
+      ],
+      "viewership_score": 60.2,
+      "score_parts": {
+        "move": 0.75,
+        "rvol": 0.48,
+        "size": 0.2,
+        "line": 0.0,
+        "news": 1.0
+      },
+      "rank": 6
+    },
+    {
+      "ticker": "ARM",
+      "name": "Arm Holdings plc",
+      "sector": "Technology - Semiconductors",
+      "market_cap": 167936491520,
+      "close": 195.25,
+      "close_date": "2026-12-18",
+      "prev_week_close": 156.95,
+      "week_return_pct": 24.4,
+      "max_day_move_pct": 12.77,
+      "rvol": 1.23,
+      "wma_200": 150.89,
+      "pct_from_wma": 29.4,
+      "crossed_below_200wma_this_week": false,
+      "headlines": [
+        {
+          "title": "Arm Holdings Stocks Slip 2.29% as the AI Chip Rally Cools",
+          "publisher": "GuruFocus.com",
+          "date": "2026-12-18",
+          "url": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-stocks-slip-2-181149596.html"
+        },
+        {
+          "title": "ARM's Expanding AI Opportunity: Is the Stock Still a Hold?",
+          "publisher": "Zacks",
+          "date": "2026-12-18",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/arms-expanding-ai-opportunity-stock-162700764.html"
+        },
+        {
+          "title": "3 AI Infrastructure Stocks Retail Investors Are Watching After Anthropic\u2019s IPO",
+          "publisher": "Simply Wall St.",
+          "date": "2026-12-18",
+          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-retail-140818202.html"
+        },
+        {
+          "title": "US Stock Market Today: S&P 500 Futures Ease As Rising Yields Test Risk Appetite",
+          "publisher": "Simply Wall St.",
+          "date": "2026-12-18",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-131048771.html"
+        },
+        {
+          "title": "Arm Holdings (ARM) Backs Open Source AI Hardware Standard For Robotics",
+          "publisher": "Simply Wall St.",
+          "date": "2026-12-17",
+          "url": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-arm-backs-open-231629441.html"
+        },
+        {
+          "title": "Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over?",
+          "publisher": "Motley Fool",
+          "date": "2026-12-17",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/"
+        },
+        {
+          "title": "Update: US Equity Indexes Jump as Semiconductor Mega-Caps Rally Amid Gains in Treasury Yields, Crude Oil",
+          "publisher": "MT Newswires",
+          "date": "2026-12-17",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-jump-semiconductor-221258722.html"
+        },
+        {
+          "title": "Palantir Soars 6% in AI Rally as Karp Says Sovereign AI Copycats\u2019 Products \u201cWill Never Work\u201d",
+          "publisher": "TIKR",
+          "date": "2026-12-17",
+          "url": "https://www.tikr.com/blog/palantir-soars-6-in-ai-rally-as-karp-says-sovereign-ai-copycats-products-will-never-work?ref=yahoofinance&tlnk=yf-261217-x958wj2w"
+        },
+        {
+          "title": "Nebius Soars 10% as Anthropic\u2019s $17 Billion Chip Loan Talks Lift Neoclouds",
+          "publisher": "TIKR",
+          "date": "2026-12-17",
+          "url": "https://www.tikr.com/blog/nebius-soars-10-as-anthropics-17-billion-chip-loan-talks-lift-neoclouds?ref=yahoofinance&tlnk=yf-261217-4rm7gv4c"
+        },
+        {
+          "title": "Oracle Soars 7% as Chip Export Relief Revives AI Trade and Stargate Pipeline Wins Approval",
+          "publisher": "TIKR",
+          "date": "2026-12-17",
+          "url": "https://www.tikr.com/blog/oracle-soars-7-as-chip-export-relief-revives-ai-trade-and-stargate-pipeline-wins-approval?ref=yahoofinance&tlnk=yf-261217-c28rjv6p"
+        }
+      ],
+      "viewership_score": 58.6,
+      "score_parts": {
+        "move": 0.7,
+        "rvol": 0.06,
+        "size": 0.74,
+        "line": 0.0,
+        "news": 1.0
+      },
+      "rank": 7
+    },
+    {
+      "ticker": "FLEX",
+      "name": "Flex Ltd.",
+      "sector": "Technology - Electronic Components",
+      "market_cap": 26198466560,
+      "close": 88.81,
+      "close_date": "2026-12-18",
+      "prev_week_close": 70.91,
+      "week_return_pct": 25.24,
+      "max_day_move_pct": 9.15,
+      "rvol": 1.54,
+      "wma_200": 49.27,
+      "pct_from_wma": 80.3,
+      "crossed_below_200wma_this_week": false,
+      "headlines": [
+        {
+          "title": "Jabil Stock Soars 21% in Its Best Day Since 2009",
+          "publisher": "24/7 Wall St.",
+          "date": "2026-12-17",
+          "url": "https://247wallst.com/investing/2026/12/17/jabil-stock-soars-21-in-its-best-day-since-2009/"
+        },
+        {
+          "title": "Jabil Raises AI Revenue Outlook to $27.6 Billion: Can Capacity Keep Up?",
+          "publisher": "Zacks",
+          "date": "2026-12-17",
+          "url": "https://finance.yahoo.com/technology/ai/articles/jabil-raises-ai-revenue-outlook-154100780.html"
+        },
+        {
+          "title": "Is Jabil Worth Buying as AI Growth Meets a Premium Earnings Price?",
+          "publisher": "Zacks",
+          "date": "2026-12-17",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/jabil-worth-buying-ai-growth-153900289.html"
+        },
+        {
+          "title": "Jabil Rises 16.2% in a Month: Can Its Earnings Growth Fuel More Gains?",
+          "publisher": "Zacks",
+          "date": "2026-12-17",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/jabil-rises-16-2-month-153800658.html"
+        },
+        {
+          "title": "How Much Of Flex's Rise Did The Business Earn?",
+          "publisher": "Trefis",
+          "date": "2026-12-17",
+          "url": "https://www.trefis.com/stock/flex/articles/635861/how-much-of-flex-s-rise-did-the-business-earn/2026-12-17"
+        },
+        {
+          "title": "Billionaire Investor Doubled Down on Flex Ahead of Its AI Spinoff, but the Stock Kept Sliding",
+          "publisher": "Benzinga",
+          "date": "2026-12-16",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-investor-doubled-down-flex-160006755.html"
+        },
+        {
+          "title": "Flex's Acquisition-Led Expansion: Can Growth Outpace Rising Debt?",
+          "publisher": "Zacks",
+          "date": "2026-12-16",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/flexs-acquisition-led-expansion-growth-121700033.html"
+        },
+        {
+          "title": "Airbus Stock Leads A Search For Developed Market Exporters In A Stronger Dollar",
+          "publisher": "Simply Wall St.",
+          "date": "2026-12-16",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/airbus-stock-leads-search-developed-121154183.html"
+        },
+        {
+          "title": "How Will Jabil Stock React To Its Upcoming Earnings?",
+          "publisher": "Trefis",
+          "date": "2026-12-15",
+          "url": "https://www.trefis.com/stock/jbl/articles/634844/how-will-jabil-stock-react-to-its-upcoming-earnings-3/2026-12-15"
+        },
+        {
+          "title": "3 Top-Ranked Electronics Miscellaneous Products Stocks to Buy for 2027",
+          "publisher": "Zacks",
+          "date": "2026-12-15",
+          "url": "https://finance.yahoo.com/technology/articles/3-top-ranked-electronics-miscellaneous-132200042.html"
+        }
+      ],
+      "viewership_score": 57.8,
+      "score_parts": {
+        "move": 0.72,
+        "rvol": 0.14,
+        "size": 0.47,
+        "line": 0.0,
+        "news": 1.0
+      },
+      "rank": 8
+    },
+    {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices Inc.",
+      "sector": "Technology - Semiconductors",
+      "market_cap": 695590977536,
+      "close": 512.84,
+      "close_date": "2026-12-18",
+      "prev_week_close": 420.28,
+      "week_return_pct": 22.02,
+      "max_day_move_pct": 11.6,
+      "rvol": 0.78,
+      "wma_200": 206.38,
+      "pct_from_wma": 148.5,
+      "crossed_below_200wma_this_week": false,
+      "headlines": [
+        {
+          "title": "Nvidia\u2019s Pricing Power Is \u201cShrinking Before Our Eyes,\u201d Investors Expect. AMD and Broadcom Get the Opening",
+          "publisher": "TIKR",
+          "date": "2026-12-18",
+          "url": "https://www.tikr.com/blog/nvidias-pricing-power-is-shrinking-before-our-eyes-investors-expect-amd-and-broadcom-get-the-opening?ref=yahoofinance&tlnk=yf-261218-hfph6rrw"
+        },
+        {
+          "title": "Wells Fargo Names 8 Semiconductor \u201cTop Picks\u201d for 2027, Expects 42% Industry Growth",
+          "publisher": "TipRanks",
+          "date": "2026-12-18",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-names-8-semiconductor-211525851.html"
+        },
+        {
+          "title": "\u201c22% of Communist Chinese Compute Is Our Chips,\u201d Says Sen. Ricketts. Nvidia\u2019s Export Fight Just Got Harder",
+          "publisher": "TIKR",
+          "date": "2026-12-18",
+          "url": "https://www.tikr.com/blog/22-of-communist-chinese-compute-is-our-chips-says-sen-ricketts-nvidias-export-fight-just-got-harder?ref=yahoofinance&tlnk=yf-261218-c236grqm"
+        },
+        {
+          "title": "GOP Lawmakers Thinking About Lutnick Replacement, Says Allen",
+          "publisher": "Bloomberg",
+          "date": "2026-12-18",
+          "url": "https://finance.yahoo.com/video/gop-lawmakers-thinking-lutnick-replacement-192807647.html"
+        },
+        {
+          "title": "Wall Street isn't buying Micron's earnings, Anthropic setting pace for AI model revenues",
+          "publisher": "Yahoo Finance Video",
+          "date": "2026-12-18",
+          "url": "https://finance.yahoo.com/video/wall-street-isnt-buying-microns-earnings-anthropic-setting-pace-for-ai-model-revenues-183832070.html"
+        },
+        {
+          "title": "Nvidia \u201cHas Now Been Removed From the Broader Semi-Trade,\u201d per Ted Mortonson. Its Troubles Won\u2019t Sink Broadcom and AMD",
+          "publisher": "TIKR",
+          "date": "2026-12-18",
+          "url": "https://www.tikr.com/blog/nvidia-has-now-been-removed-from-the-broader-semi-trade-per-ted-mortonson-its-troubles-wont-sink-broadcom-and-amd?ref=yahoofinance&tlnk=yf-261218-23m64ffg"
+        },
+        {
+          "title": "Intel Stocks Fall 4.31% as GF Securities Cuts Target on PC Weakness",
+          "publisher": "GuruFocus.com",
+          "date": "2026-12-18",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-fall-4-31-181540734.html"
+        },
+        {
+          "title": "Arm Holdings Stocks Slip 2.29% as the AI Chip Rally Cools",
+          "publisher": "GuruFocus.com",
+          "date": "2026-12-18",
+          "url": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-stocks-slip-2-181149596.html"
+        },
+        {
+          "title": "The Biggest AI Opportunity of 2027 Might Not Be Where You Think",
+          "publisher": "24/7 Wall St.",
+          "date": "2026-12-18",
+          "url": "https://247wallst.com/investing/2026/12/18/the-biggest-ai-opportunity-of-2027-might-not-be-where-you-think-2/"
+        },
+        {
+          "title": "Wells Fargo Sets $650 AMD Stock Target on AI Chip Growth",
+          "publisher": "GuruFocus.com",
+          "date": "2026-12-18",
+          "url": "https://finance.yahoo.com/technology/ai/articles/wells-fargo-sets-650-amd-170313571.html"
+        }
+      ],
+      "viewership_score": 57.4,
+      "score_parts": {
+        "move": 0.63,
+        "rvol": 0.0,
+        "size": 0.95,
+        "line": 0.0,
+        "news": 1.0
+      },
+      "rank": 9
+    },
+    {
+      "ticker": "LSCC",
+      "name": "Lattice Semiconductor Corporation",
+      "sector": "Technology - Semiconductors",
+      "market_cap": 21195894784,
+      "close": 185.09,
+      "close_date": "2026-12-18",
+      "prev_week_close": 149.03,
+      "week_return_pct": 24.2,
+      "max_day_move_pct": 8.47,
+      "rvol": 1.87,
+      "wma_200": 78.78,
+      "pct_from_wma": 134.9,
+      "crossed_below_200wma_this_week": false,
+      "headlines": [
+        {
+          "title": "Lattice Semiconductor Is Up 68% in a Month. Is the Post-Quantum Encryption Push Really That Good?",
+          "publisher": "TIKR",
+          "date": "2026-12-18",
+          "url": "https://www.tikr.com/blog/lattice-semiconductor-is-up-68-in-a-month-is-the-post-quantum-encryption-push-really-that-good?ref=yahoofinance&tlnk=yf-261218-4wjpgmjv"
+        },
+        {
+          "title": "Chip Stocks Enter Bull Market \u2013 CRDO, LSCC, COHR, MRVL Lead Year-End Rebound",
+          "publisher": "Stocktwits",
+          "date": "2026-12-18",
+          "url": "https://stocktwits.com/news-articles/markets/equity/chip-stocks-enter-bull-market-crdo-lscc-cohr-mrvl-lead-year-end-rebound/cNddQcARaPh"
+        },
+        {
+          "title": "Lattice (LSCC) Surges 8.5%: Is This an Indication of Further Gains?",
+          "publisher": "Zacks",
+          "date": "2026-12-17",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-lscc-surges-8-5-134500370.html"
+        },
+        {
+          "title": "This Unsung Semiconductor Stock Keeps Rallying Higher While the Market Falls",
+          "publisher": "Motley Fool",
+          "date": "2026-12-16",
+          "url": "https://www.fool.com/investing/2026/12/16/this-hidden-semiconductor-stock-keeps-rallying-higher-while-the-market-falls/"
+        },
+        {
+          "title": "ASE Technology Poised for Healthy Growth: Should You Buy the Stock?",
+          "publisher": "Zacks",
+          "date": "2026-12-16",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ase-technology-poised-healthy-growth-145900967.html"
+        },
+        {
+          "title": "Dow Jones Futures: Techs Signal Strong Open Again. Anthropic, Nvidia, Cloudflare Are Early Movers.",
+          "publisher": "Investor's Business Daily",
+          "date": "2026-12-16",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-dow-nvidia-hit-new-lows-anthropic-spacex-cloudflare/?src=A00220&yptr=yahoo"
+        },
+        {
+          "title": "Is Buying Lattice Stock At Its High A Mistake?",
+          "publisher": "Trefis",
+          "date": "2026-12-16",
+          "url": "https://www.trefis.com/stock/lscc/articles/635332/is-buying-lattice-stock-at-its-high-a-mistake/2026-12-16"
+        },
+        {
+          "title": "5 stocks poised to gain from data center post-quantum cryptography upgrades",
+          "publisher": "Investing.com",
+          "date": "2026-12-16",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-poised-gain-data-122619343.html"
+        },
+        {
+          "title": "3 AI Chip Stocks Investors May Watch Outside China",
+          "publisher": "Simply Wall St.",
+          "date": "2026-12-15",
+          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-investors-221201301.html"
+        },
+        {
+          "title": "Lattice Semiconductor Is Up 109% in 2026: Take Profits, or Buy More?",
+          "publisher": "TIKR",
+          "date": "2026-12-15",
+          "url": "https://www.tikr.com/blog/lattice-semiconductor-is-up-98-in-2026-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261215-q4ch9656"
+        }
+      ],
+      "viewership_score": 57.3,
+      "score_parts": {
+        "move": 0.69,
+        "rvol": 0.22,
+        "size": 0.44,
+        "line": 0.0,
+        "news": 1.0
+      },
+      "rank": 10
+    }
+  ]
+}

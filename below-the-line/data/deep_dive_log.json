@@ -402,5 +402,105 @@
       }
     ],
     "logged_at": "2026-12-12T01:05:21+00:00"
+  },
+  {
+    "ticker": "ORCL",
+    "company": "Oracle",
+    "published": "2026-12-18",
+    "price_at_publish": 120.46,
+    "url": "/deep-dives/orcl/",
+    "stub": "oracle-orcl-deep-dive.md",
+    "verdict": "wait",
+    "shortlist_rank": 5,
+    "viewership_score": 61.5,
+    "week_return_pct": 23.96,
+    "shortlist": [
+      "JBL",
+      "ALKS",
+      "WOLF",
+      "NBIS",
+      "ORCL",
+      "XENE",
+      "ARM",
+      "FLEX",
+      "AMD",
+      "LSCC"
+    ],
+    "selection_rationale": "ORCL rose 24% this week after fiscal Q2 revenue beat guidance by nearly $1 billion and management said its AI build-out is fully funded, yet it remains 19% below its 200-week line after falling 71% from its 2025 peak. It is the most widely followed name on the list, with deep disclosure and a live debate over whether its data-center spending earns its cost of capital. JBL scored higher on a guidance-driven jump but sits 76% above its line with a less contested story; WOLF's move rests on Micron's stake purchase in a post-restructuring company with little history; ALKS is a single Phase 2 readout.",
+    "sources": [
+      {
+        "title": "Oracle Q2 FY2027 results (Form 8-K, Ex. 99.1, 14 Dec 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
+      },
+      {
+        "title": "Oracle Q2 FY2027 Form 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+      },
+      {
+        "title": "Oracle Q1 FY2027 Form 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm"
+      },
+      {
+        "title": "Oracle FY2026 Form 10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm"
+      },
+      {
+        "title": "Oracle 2026 proxy statement (DEF 14A)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526402816/orcl-20260925.htm"
+      },
+      {
+        "title": "Oracle Investor Day 2026 release (Form 8-K, Ex. 99.1, 28 Oct 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526435853/d75538dex991.htm"
+      },
+      {
+        "title": "Oracle common stock and notes offerings (Form 8-K, 2 Nov 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526447507/d131790d8k.htm"
+      },
+      {
+        "title": "Larry Ellison cancels plan to sell Oracle stock (Form 8-K, Ex. 99.1, 12 Sep 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389753/d20034dex991.htm"
+      },
+      {
+        "title": "Oracle appoints Hilary Maxson CFO (Form 8-K, Apr 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526142939/d132760d8k.htm"
+      },
+      {
+        "title": "Oracle Q2 FY2027 earnings call transcript (Motley Fool)",
+        "url": "https://www.fool.com/earnings/call-transcripts/2026/12/15/oracle-orcl-q2-2027-earnings-call-transcript/"
+      },
+      {
+        "title": "Oracle says it is fully funded through 2030 for its AI build-out (TechCrunch)",
+        "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
+      },
+      {
+        "title": "Oracle to refund $13.3bn in customer prepayments after US chip rule (Let's Data Science)",
+        "url": "https://letsdatascience.com/news/oracle-to-refund-133bn-in-customer-prepayments-after-us-chip-368fbce7"
+      },
+      {
+        "title": "BIS interim final rule restricting remote access to advanced US AI chips (Ashurst Perkins Coie)",
+        "url": "https://www.ashurstperkinscoie.com/en/insights/bis-issues-interim-final-rule-restricting-remote-access-to-advanced-us-ai-chips/"
+      },
+      {
+        "title": "S&P kept Oracle investment grade (Fortune, Sep 2026)",
+        "url": "https://fortune.com/2026/09/18/sp-kept-oracle-investment-grade-its-own-numbers-dont-support-that-call/"
+      },
+      {
+        "title": "Oracle goes for high-stakes ratings gamble in AI strategy (Reuters via The Star, Aug 2026)",
+        "url": "https://www.thestar.com.my/tech/tech-news/2026/08/05/analysis-oracle-corp-goes-for-high-stakes-ratings-gamble-in-ai-strategy"
+      },
+      {
+        "title": "CoreWeave Q3 2026 results (Form 8-K, Ex. 99.1)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm"
+      },
+      {
+        "title": "CoreWeave Q3 2026 Form 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm"
+      },
+      {
+        "title": "Oracle XBRL company facts (SEC)",
+        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341439.json"
+      }
+    ],
+    "logged_at": "2026-12-19T01:10:27+00:00"
   }
 ]
