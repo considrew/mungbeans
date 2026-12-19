@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KMCNBWBVVE"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-KMCNBWBVVE');
+</script>
+<script src="/js/referral-events.js" defer></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ORCL · Deep Dive — mungbeans</title>
+<meta name="description" content="Oracle rose 24% in a week on a strong quarter and a fully funded claim. The 10-Q shows the backlog flat since May and $13.3 billion of prepayments to refund. At $120.46 it sits above my $91.42 DCF and 19% below its 200-week line. I would wait.">
+<link rel="canonical" href="https://mungbeans.io/deep-dives/orcl/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="mungbeans.io">
+<meta property="og:title" content="Oracle (ORCL): The Rally Priced the Funding Plan, the 10-Q Priced the Backlog — mungbeans.io">
+<meta property="og:description" content="Oracle rose 24% in a week on a strong quarter and a fully funded claim. The 10-Q shows the backlog flat since May and $13.3 billion of prepayments to refund. At $120.46 it sits above my $91.42 DCF and 19% below its 200-week line. I would wait.">
+<meta property="og:url" content="https://mungbeans.io/deep-dives/orcl/">
+<meta property="og:image" content="https://mungbeans.io/images/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-18">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@mungbeans_io">
+<meta name="twitter:title" content="Oracle (ORCL): The Rally Priced the Funding Plan, the 10-Q Priced the Backlog — mungbeans.io">
+<meta name="twitter:description" content="Oracle rose 24% in a week on a strong quarter and a fully funded claim. The 10-Q shows the backlog flat since May and $13.3 billion of prepayments to refund. At $120.46 it sits above my $91.42 DCF and 19% below its 200-week line. I would wait.">
+<meta name="twitter:image" content="https://mungbeans.io/images/og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Oracle (ORCL): The Rally Priced the Funding Plan, the 10-Q Priced the Backlog",
+  "description": "Oracle rose 24% in a week on a strong quarter and a fully funded claim. The 10-Q shows the backlog flat since May and $13.3 billion of prepayments to refund. At $120.46 it sits above my $91.42 DCF and 19% below its 200-week line. I would wait.",
+  "datePublished": "2026-12-18",
+  "url": "https://mungbeans.io/deep-dives/orcl/",
+  "mainEntityOfPage": "https://mungbeans.io/deep-dives/orcl/",
+  "image": "https://mungbeans.io/images/og-image.png",
+  "author": {"@type": "Organization", "name": "mungbeans.io", "url": "https://mungbeans.io/"},
+  "publisher": {"@type": "Organization", "name": "mungbeans.io", "url": "https://mungbeans.io/"}
+}
+</script>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#15120e; --card:#1d1914; --card2:#241f18;
+    --ink:#ece6da; --dim:#a89e8c; --faint:#6f6757; --line:#332c22;
+    --gain:#8fbf6f; --bench:#c9a24a; --trim:#d4a24a; --closed:#5fa8b5; --loss:#c2604f;
+    --gain-soft:rgba(143,191,111,.12); --loss-soft:rgba(194,96,79,.12);
+    --bench-soft:rgba(201,162,74,.12); --faint-soft:rgba(111,103,87,.10);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);
+    font-family:"Newsreader",Georgia,serif;line-height:1.55;
+    -webkit-font-smoothing:antialiased;padding:clamp(16px,4vw,52px);font-size:17px}
+  .wrap{max-width:840px;margin:0 auto}
+  .mono{font-family:"IBM Plex Mono",monospace;font-variant-numeric:tabular-nums}
+  .eyebrow{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--faint)}
+  h2{font-weight:500;font-size:23px;letter-spacing:-.01em;margin-bottom:4px}
+  h3{font-weight:600;font-size:16px;margin:22px 0 8px;color:var(--ink)}
+  p{margin-bottom:13px;color:#d8d1c4}
+  p.sub{color:var(--dim);font-size:15px}
+  b,strong{color:var(--ink);font-weight:600}
+  em{color:var(--bench)}
+
+  /* masthead */
+  .mast{display:flex;justify-content:space-between;align-items:baseline;
+    border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:22px;flex-wrap:wrap;gap:6px}
+  .mast .brand{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--ink)}
+  .mast .brand span{color:var(--faint)}
+  .mast .asof{font-family:"IBM Plex Mono",monospace;font-size:10.5px;color:var(--faint)}
+
+  .ticker-row{display:flex;align-items:baseline;gap:12px;margin-bottom:8px;flex-wrap:wrap}
+  .tk{font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:13px;letter-spacing:.1em;
+    color:var(--gain);border:1px solid var(--gain);padding:2px 8px;border-radius:3px;background:var(--gain-soft)}
+  .nm{color:var(--dim);font-size:15px}
+  .px{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--dim)}
+  .px b{color:var(--ink)} .px .up{color:var(--gain)}
+
+  .perf-since{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--faint);margin-bottom:18px}
+  hr.sec{border:none;border-top:1px solid var(--line);margin:28px 0}
+
+  /* tabs */
+  .tabs{display:flex;gap:2px;border-bottom:1px solid var(--line);margin-bottom:26px;
+    overflow-x:auto;scrollbar-width:none}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--faint);background:none;border:none;border-bottom:2px solid transparent;
+    padding:10px 14px;cursor:pointer;white-space:nowrap;transition:color .15s,border-color .15s}
+  .tab:hover{color:var(--dim)}
+  .tab.active{color:var(--ink);border-bottom-color:var(--gain)}
+  .tab .n{color:var(--faint);margin-right:6px}
+  .tab.active .n{color:var(--gain)}
+  .panel{display:none;animation:fade .2s ease}
+  .panel.active{display:block}
+  @keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+
+  /* verdict */
+  .verdict{font-size:clamp(24px,4vw,34px);line-height:1.18;font-weight:500;letter-spacing:-.01em;
+    margin-bottom:12px;max-width:20ch}
+  .callbar{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 24px}
+  .pill{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;
+    padding:6px 11px;border-radius:4px;border:1px solid var(--line)}
+  .pill b{display:block;font-size:14px;letter-spacing:0;text-transform:none;margin-top:2px}
+  .pill.lean{border-color:rgba(143,191,111,.4)} .pill.lean b{color:var(--gain)}
+
+  /* gauge */
+  .gauge{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:20px 22px 16px;margin:8px 0 6px}
+  .gauge-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:18px}
+  .gauge-head .l{font-size:14px;color:var(--ink);font-weight:500}
+  .gauge-head .t{font-family:"IBM Plex Mono",monospace;font-size:10.5px;color:var(--gain);
+    background:var(--gain-soft);border:1px solid rgba(143,191,111,.3);padding:3px 8px;border-radius:3px}
+  .track{position:relative;height:44px;margin:0 4px}
+  .axis{position:absolute;top:50%;left:0;right:0;height:1px;background:var(--line)}
+  .gapfill{position:absolute;top:calc(50% - 12px);height:24px;border-radius:4px;
+    background:repeating-linear-gradient(45deg,var(--gain-soft),var(--gain-soft) 6px,transparent 6px,transparent 12px);
+    border-left:1px dashed rgba(143,191,111,.5);border-right:1px dashed rgba(143,191,111,.5)}
+  .mk{position:absolute;top:50%;transform:translate(-50%,-50%);text-align:center}
+  .mk .d{width:10px;height:10px;border-radius:50%;margin:0 auto 6px}
+  .mk .v{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--ink);font-weight:500}
+  .mk .c{font-size:10px;color:var(--dim);text-transform:uppercase;letter-spacing:.06em;white-space:nowrap;margin-top:1px}
+  .mk.p .d{background:var(--ink)} .mk.f .d{background:transparent;border:2px solid var(--gain)}
+  .gnote{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--faint);margin-top:20px}
+
+  /* overhang cards */
+  .ohcard{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:15px 17px;margin-bottom:10px}
+  .oh-top{display:flex;align-items:center;gap:9px;margin-bottom:8px}
+  .arr{font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:14px;width:16px}
+  .up .arr{color:var(--gain)} .risk .arr{color:var(--loss)} .dorm .arr{color:var(--faint)}
+  .oh-title{font-weight:600;font-size:15.5px;flex:1}
+  .oh-layer{font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--dim);text-transform:uppercase;letter-spacing:.06em}
+  .oh-score{font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:15px}
+  .up .oh-score{color:var(--gain)} .risk .oh-score{color:var(--loss)} .dorm .oh-score{color:var(--faint)}
+  .sbar{height:3px;background:var(--line);border-radius:2px;margin:9px 0 11px;overflow:hidden}
+  .sbar i{display:block;height:100%}
+  .up .sbar i{background:var(--gain)} .risk .sbar i{background:var(--loss)} .dorm .sbar i{background:var(--faint)}
+  .oh-mech{font-size:14.5px;color:#d8d1c4;line-height:1.5}
+  .oh-foot{display:flex;gap:16px;margin-top:10px;flex-wrap:wrap}
+  .ff{font-size:12px;color:var(--faint)}
+  .ff b{font-family:"IBM Plex Mono",monospace;font-size:10px;text-transform:uppercase;letter-spacing:.05em;
+    color:var(--dim);font-weight:500;display:block;margin-bottom:1px}
+  .dorm{opacity:.66}
+  .dtag{font-family:"IBM Plex Mono",monospace;font-size:9px;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--faint);border:1px solid var(--line);padding:2px 6px;border-radius:3px}
+
+  /* metric grid + tables */
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:9px;margin:14px 0}
+  .met{background:var(--card);border:1px solid var(--line);border-radius:7px;padding:12px 14px}
+  .met .ml{font-family:"IBM Plex Mono",monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);margin-bottom:6px}
+  .met .mv{font-family:"IBM Plex Mono",monospace;font-size:19px;font-weight:500;color:var(--ink)}
+  .met .mv.g{color:var(--gain)} .met .mv.r{color:var(--loss)}
+  .met .mn{font-size:11px;color:var(--faint);margin-top:4px;line-height:1.35}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-family:"IBM Plex Mono",monospace;font-size:13px}
+  th{text-align:left;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);
+    font-weight:500;padding:8px 10px;border-bottom:1px solid var(--line)}
+  td{padding:9px 10px;border-bottom:1px solid var(--line);color:#d8d1c4}
+  td.r,th.r{text-align:right}
+  tr .scen{font-family:"Newsreader",serif;color:var(--dim);font-size:12px}
+  .g{color:var(--gain)} .r{color:var(--loss)} .b{color:var(--bench)}
+
+  .note{background:var(--card);border:1px solid var(--line);border-left:2px solid var(--bench);
+    border-radius:6px;padding:13px 16px;margin:16px 0;font-size:14px;color:var(--dim)}
+  .note b{color:var(--ink)}
+  /* thesis tab prose */
+  .thesis-body h3{margin-top:32px}
+  .thesis-body table{font-size:12px}
+
+  /* mailing list + referral blocks */
+  .dd-signup{margin:30px 0 20px;padding:20px 22px;background:var(--card);border:1px solid var(--line);
+    border-left:2px solid var(--gain);border-radius:9px}
+  .dd-signup h3{margin:6px 0 8px;font-size:20px;font-weight:500}
+  .dd-signup p{font-size:14.5px;color:var(--dim);margin-bottom:14px}
+  .dd-form{display:flex;gap:8px;flex-wrap:wrap}
+  .dd-form input[type="email"]{flex:1;min-width:210px;background:var(--bg);color:var(--ink);
+    border:1px solid var(--line);border-radius:5px;padding:10px 13px;font-family:"IBM Plex Mono",monospace;
+    font-size:13px;outline:none}
+  .dd-form input[type="email"]:focus{border-color:var(--gain)}
+  .dd-form button{font-family:"IBM Plex Mono",monospace;font-size:12.5px;letter-spacing:.05em;
+    background:var(--gain-soft);color:var(--gain);border:1px solid var(--gain);padding:10px 20px;
+    border-radius:5px;cursor:pointer;white-space:nowrap}
+  .dd-form button:hover{background:rgba(143,191,111,.22)}
+  .dd-signup-note{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--faint);margin:10px 0 0}
+
+  .tool-rec{margin:20px 0 26px;padding:20px 22px;background:var(--card);border:1px solid var(--line);
+    border-left:2px solid var(--bench);border-radius:9px}
+  .tool-rec-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+  .tool-rec-badge{font-family:"IBM Plex Mono",monospace;font-size:9.5px;letter-spacing:.12em;
+    text-transform:uppercase;color:var(--faint);border:1px solid var(--line);padding:3px 8px;border-radius:3px}
+  .tool-rec h3{margin:8px 0 10px;font-size:20px;font-weight:500}
+  .tool-rec-body{color:var(--dim);font-size:14.5px;margin-bottom:16px}
+  .tool-rec-shot{margin:0 0 16px 0}
+  .tool-rec-shot img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:6px}
+  .tool-rec-shot figcaption{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--faint);margin-top:8px;line-height:1.5}
+  .tool-rec-shot figcaption a{color:var(--dim)}
+  .tool-rec-cta{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+  .tool-rec-btn{display:inline-block;font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.04em;
+    background:var(--bench-soft);color:var(--bench);border:1px solid var(--bench);padding:10px 20px;
+    border-radius:5px;text-decoration:none}
+  .tool-rec-code{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--dim)}
+  .tool-rec-code b{color:var(--gain)}
+  .tool-inline{border-top:1px solid var(--line);padding-top:12px;margin:14px 0 12px;font-size:13.5px;color:var(--dim)}
+  .tool-inline-label{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.12em;
+    text-transform:uppercase;color:var(--faint);margin-right:6px}
+  .tool-inline a{color:var(--bench);text-decoration:none;font-weight:500}
+  .tool-inline a:hover{text-decoration:underline}
+  .tool-rec-disc{font-size:12px;color:var(--faint);line-height:1.6;margin:0}
+  .tool-rec-disc a{color:var(--dim)}
+
+  footer{margin-top:28px;border-top:1px solid var(--line);padding-top:14px;font-size:11px;color:var(--faint);line-height:1.6}
+  @media(max-width:560px){.px{margin-left:0;width:100%}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="mast">
+    <a class="brand" href="/" style="text-decoration:none">mungbeans <span>// deep dive</span></a>
+    <div class="asof">18 dec 2026 · published</div>
+  </div>
+
+  <div class="ticker-row">
+    <a class="tk" href="/stocks/orcl/" style="text-decoration:none">ORCL</a>
+    <span class="nm">Oracle · NYSE · the database company that became an AI landlord</span>
+    <span class="px" id="livePx" data-symbol="ORCL" data-since="2026-12-18" data-publish="120.46" data-shares="3256685285"><b>$120.46</b> · cap <b>$392.3B</b></span>
+  </div>
+  <div class="perf-since">published 18 dec at $120.46 · <span class="g" id="livePerf">+0.0% since publish</span><span id="liveStamp"></span></div>
+
+  <div class="tabs" id="tabs">
+    <button class="tab active" data-p="thesis"><span class="n">01</span>Thesis</button>
+    <button class="tab" data-p="verdict"><span class="n">02</span>Verdict</button>
+    <button class="tab" data-p="overhangs"><span class="n">03</span>Overhangs</button>
+    <button class="tab" data-p="numbers"><span class="n">04</span>Numbers</button>
+    <button class="tab" data-p="bear"><span class="n">05</span>Bear case</button>
+  </div>
+
+  <section class="panel active" data-panel="thesis">
+    <h2>Oracle (ORCL): The Rally Priced the Funding Plan, the 10-Q Priced the Backlog</h2>
+    <p class="sub">Published 18 December 2026 — the full thesis, unchanged.</p>
+
+    <div class="thesis-body">
+    <h3>Why This Takes A Full Read</h3>
+    <p>Oracle closed Friday at $120.46, up 24.0% on the week from $97.18, its largest weekly gain since April. The cause was its fiscal second-quarter report on Monday, 14 December: revenue of $22.1 billion, up 38% and nearly $1 billion above guidance, cloud infrastructure revenue up 146% to $10.0 billion, and a statement that the company is "fully funded" for its fiscal 2027 to 2030 build-out after raising $20 billion of stock and bonds in November. The stock rose 9.9% on Tuesday, another 3.8% on Wednesday and 6.8% on Thursday. On 7 December it had closed at $94.80, 71% below its September 2025 peak of $328.33.</p>
+    <p>Even after the rally, Oracle sits 19% below its 200-week moving average of about $149. That is rare for this company. The site's data, going back to 1990, counts 23 visits below the line, with an average return of 41.6% after touching it, but most of those visits were short and shallow. The two long ones are the instructive ones: from August 1990 Oracle spent 56 weeks under the line, fell 53% below it and was down 3% a year later; from August 2001 it spent 169 weeks under, fell 58% below and was down 35% a year later. This visit began in September 2026, after a shorter one in June and July, and at the December low the stock was 35% below its line. Those two long visits both followed periods when Oracle's growth story had outrun its cash. This one does too.</p>
+    <p>I went through the second-quarter 10-Q, the earnings release, the call, the 2026 10-K, the proxy, the October Investor Day release, the November offering documents, and the filings of CoreWeave, the closest pure-play comparison. Three things decide the call, and the release that drove the rally covered only the third, in its own framing. First, the 10-Q filed the day after the call shows $13.3 billion of customer prepayments that Oracle now has to refund because of a new US rule on Chinese customers' access to AI chips. The release and the call did not mention the refunds. Second, remaining performance obligations fell $26 billion in the quarter to $638 billion, back to where they were in May. The call blamed contract removals under the same rule without giving an amount; my arithmetic puts them at $46 billion or more. Third, the "fully funded" claim rests on $110 billion of prepayments, customer-supplied hardware and vendor financing, on top of $263 billion of data-center leases that have not yet started and are not on the balance sheet.</p>
+    <p>My call is wait at $120.46. My base-case DCF is $91.42 a share on 3.26 billion fully diluted shares, and a probability-weighted anchor across bear, base and bull cases is about $97.50. The stock is above both. The rally priced the funding plan as solved; the 10-Q says the backlog that is meant to pay for it just shrank, and the money customers paid up front is partly going back out. I want to see the 17 February licensing deadline and the March quarter before the plan earns the benefit of the doubt.</p>
+
+    <hr class="sec">
+    <h3>The Company: Forty Years of Shrinking the Share Count, Then a Year of Growing It</h3>
+    <p>Oracle was founded in 1977 by Larry Ellison and two colleagues to sell a relational database, and for most of its history the capital allocation was simple: a database and applications business that needed little capital threw off cash, and the cash went to acquisitions and then to buybacks. The acquisitions built the applications franchise. PeopleSoft came in 2005, Sun Microsystems in 2010, NetSuite in 2016 and Cerner in 2022, the last costing $27.7 billion in cash net of cash acquired in fiscal 2023, the largest single outlay in the company's history until the data centers.</p>
+    <p>The buybacks were larger still. Between fiscal 2012 and fiscal 2022 Oracle spent about $153 billion repurchasing its own stock, peaking at $36.1 billion in fiscal 2019 alone, and the diluted share count fell from 5.10 billion to 2.79 billion. Capital expenditure from fiscal 2012 to 2021 ran between $0.6 billion and $2.1 billion a year. Oracle borrowed to fund part of the buyback, and stockholders' equity fell to $1.1 billion by May 2023. For a business with very high returns on capital and steady cash, that was a reasonable trade: shrink the equity, lever the cash flow.</p>
+    <table>
+      <tr><th>Fiscal year</th><th class="r">Revenue</th><th class="r">Capex</th><th class="r">Buybacks</th><th class="r">Diluted shares</th></tr>
+      <tr><td>FY2019</td><td class="r">$39.5B</td><td class="r">$1.7B</td><td class="r">$36.1B</td><td class="r">3.73B</td></tr>
+      <tr><td>FY2022</td><td class="r">$42.4B</td><td class="r">$4.5B</td><td class="r">$16.3B</td><td class="r">2.79B</td></tr>
+      <tr><td>FY2024</td><td class="r">$53.0B</td><td class="r">$6.9B</td><td class="r">$1.2B</td><td class="r">2.82B</td></tr>
+      <tr><td>FY2025</td><td class="r">$57.4B</td><td class="r">$21.2B</td><td class="r">$0.6B</td><td class="r">2.87B</td></tr>
+      <tr><td>FY2026</td><td class="r">$67.4B</td><td class="r">$55.7B</td><td class="r">$0.1B</td><td class="r">2.91B</td></tr>
+      <tr><td>H1 FY2027</td><td class="r">$41.4B</td><td class="r">$59.3B</td><td class="r">$0</td><td class="r">3.05B</td></tr>
+    </table>
+    <p>The table shows the turn. In September 2025 Oracle disclosed a backlog that had jumped to $455 billion on a handful of very large AI infrastructure contracts, the stock hit $328.33, and the company committed to building data centers on a scale it had never attempted. Capex went from $6.9 billion in fiscal 2024 to $55.7 billion in fiscal 2026, and to $59.3 billion in just the first half of fiscal 2027. Free cash flow went from $11.8 billion in fiscal 2024 to negative $23.7 billion in fiscal 2026 and negative $29.8 billion in the six months to November.</p>
+    <p>The stock has traded that commitment ever since. From the $328.33 peak on 10 September 2025 it fell to $136.48 on 5 February 2026, gained 27% in a single week in April and reached $248.15 on 1 June. It fell 8.5% on 11 June, the day after the fourth-quarter report, and kept falling. S&amp;P cut the rating to BBB− on 9 July, when the stock closed at $144.22. The October Investor Day, with its fiscal 2030 targets and the cap on new capital raises, lifted it 10.7% in a day, to $144.54. After the November share sale at $116 it kept sliding, to $94.80 on 7 December. Every leg of that path turned on the same question: does the cash arrive before the money runs out? The market has answered yes and no several times in fifteen months, and this week it answered yes again.</p>
+    <p>To pay for it, Oracle reversed thirty years of policy. In February 2026 it sold $5 billion of 6.50% mandatory convertible preferred stock and set up a $20 billion at-the-market program, which it used up in the quarter to August, selling 141 million shares for net proceeds of $19.9 billion, about $141 a share. In November it sold another 86.2 million shares at $116 alongside $10 billion of notes. The basic share count stood at 3.14 billion on 10 December, up from 2.88 billion in May. A company that spent a decade buying stock at $30 to $90 is now selling it at $116 to $141 to build data centers. That is a reasonable trade if the data centers earn their cost of capital. The rest of this piece is about whether they will.</p>
+
+    <h3>The Management Team</h3>
+    <p>Larry Ellison, 82, is co-founder, executive chair and chief technology officer, and owns 1,158 million shares, 38.2% of the company, as of the September 2026 proxy. He is the strategy. Of those shares, 413 million are pledged against personal loans used for outside ventures; the board's governance committee says he can repay them without selling. On 12 September 2026 Oracle announced that he had cancelled a 10b5-1 plan, adopted in June, that would have let him sell up to 50 million shares; nothing was sold under it, and he has no other plans to sell. His fiscal 2026 pay was $13.2 million.</p>
+    <p>Since September 2025 the company has had two chief executives. Clay Magouyrk, 40, joined Oracle from Amazon Web Services and built Oracle Cloud Infrastructure; he runs the infrastructure business, which is now most of the growth and nearly all of the capital. Mike Sicilia, 55, ran Oracle's industry applications business, which includes Oracle Health, and runs applications. Safra Catz, 64, who was chief executive or co-chief executive from 2014 to 2025, is executive vice chair. Hilary Maxson, 48, became chief financial officer in April 2026 from Schneider Electric, where she was group CFO from 2020. She owns no Oracle stock in the proxy table; her base salary is $950,000 with a $2.5 million target bonus.</p>
+    <p>Two insider trades from September frame the stakes. On 22 September, Sicilia sold 22,562 shares at $151.59. A week later, director Stephen Rusckowski bought 25,000 shares at $139.35, the only open-market purchase in the insider records I have. The larger sale came earlier: in June, executive vice chair Jeffrey Henley exercised options and sold 400,000 shares at $156 to $166, and in November he adopted a new 10b5-1 plan. All of these are small against a $392 billion company. The bigger point about management is structural: the company's direction is set by its controlling shareholder, its infrastructure is run by a 40-year-old engineer, and its funding plan was presented by a CFO eight months into the job. Execution on the build-out is the job, and Magouyrk has delivered on the engineering, with Abilene finished ahead of schedule. Financial disclosure is where I have the reservation, for reasons the next sections set out.</p>
+
+    <hr class="sec">
+    <h3>The Business: One Old Cash Engine, One New Capital Sink</h3>
+    <p>Oracle reports revenue by offering: cloud (split into infrastructure and applications), software (license and support), hardware and services. Second-quarter revenue by line:</p>
+    <table>
+      <tr><th>Line</th><th class="r">Q2 FY27</th><th class="r">Q2 FY26</th><th class="r">Growth</th><th class="r">Share</th></tr>
+      <tr><td>Cloud infrastructure (IaaS)</td><td class="r">$10,037M</td><td class="r">$4,079M</td><td class="r">146%</td><td class="r">45%</td></tr>
+      <tr><td>Cloud applications (SaaS)</td><td class="r">$4,291M</td><td class="r">$3,898M</td><td class="r">10%</td><td class="r">19%</td></tr>
+      <tr><td>Software support</td><td class="r">$4,844M</td><td class="r">$4,938M</td><td class="r">−2%</td><td class="r">22%</td></tr>
+      <tr><td>Software license</td><td class="r">$793M</td><td class="r">$939M</td><td class="r">−16%</td><td class="r">4%</td></tr>
+      <tr><td>Hardware</td><td class="r">$723M</td><td class="r">$776M</td><td class="r">−7%</td><td class="r">3%</td></tr>
+      <tr><td>Services</td><td class="r">$1,401M</td><td class="r">$1,428M</td><td class="r">−2%</td><td class="r">6%</td></tr>
+      <tr><td><b>Total</b></td><td class="r"><b>$22,089M</b></td><td class="r"><b>$16,058M</b></td><td class="r"><b>38%</b></td><td class="r"><b>100%</b></td></tr>
+    </table>
+    <p>The segment disclosure groups cloud and software together. That combined business earned a segment margin of $10.8 billion on $20.0 billion of revenue in the quarter, 53.9%, down from 59.0% a year earlier. The margin on the $6.1 billion of revenue added in the year was 42%. Segment margin excludes research and development, general and administrative costs and stock compensation, but it includes the depreciation inside cloud costs. Company-wide depreciation, most of it on data-center equipment, was about $4.2 billion in the quarter against $1.7 billion a year earlier. The pattern is what I would expect: every dollar of new infrastructure revenue earns less than the old dollars did, and the old dollars are flat or shrinking.</p>
+
+    <p class="eyebrow">1. Cloud infrastructure: the growth, the capital and the risk</p>
+    <p>OCI rents computing capacity, and the bulk of the new revenue is GPU clusters for AI training and inference, sold on multi-year contracts to a small number of very large buyers. On the call Magouyrk said the Abilene, Texas campus is now fully delivered with 455,000 Nvidia GB200 chips across 832 megawatts of IT load, that Oracle has provided Meta with more than 100,000 GPUs, and that Google will rent GPU clusters from OCI. Shackelford, Texas starts delivering Nvidia's Vera Rubin capacity in January and Saline, Michigan in summer 2027. When Microsoft handed back a GPU cluster, Oracle re-rented it at a 12% premium to Microsoft's price, which says demand for capacity is real today.</p>
+    <table>
+      <tr><th>Cloud infrastructure</th><th class="r">Q3 FY26</th><th class="r">Q4 FY26</th><th class="r">Q1 FY27</th><th class="r">Q2 FY27</th></tr>
+      <tr><td>Revenue</td><td class="r">$4,888M</td><td class="r">$5,787M</td><td class="r">$7,388M</td><td class="r">$10,037M</td></tr>
+      <tr><td>Growth</td><td class="r">84%</td><td class="r">93%</td><td class="r">121%</td><td class="r">146%</td></tr>
+      <tr><td>Company capex</td><td class="r">$18,635M</td><td class="r">$16,493M</td><td class="r">$28,499M</td><td class="r">$30,825M</td></tr>
+    </table>
+    <p>The economics are the question the stock has been asking all year. Oracle does not disclose margins on OCI alone. What it discloses is capex of $59.3 billion in six months against infrastructure revenue of $17.4 billion, and guidance that the company's non-GAAP operating margin will be "somewhat lower" in the second half as Shackelford ramps. A GPU cluster is a depreciating asset with a useful life that I would put at five to six years, rented on contracts that are mostly longer than that, to customers whose own economics are unproven.</p>
+
+    <p class="eyebrow">2. Cloud applications: the steady part</p>
+    <p>SaaS is Fusion ERP, NetSuite, the human-capital and supply-chain suites, and the Cerner health business, now Oracle Health. It grew 10% to $4.3 billion, inside the 10% to 13% range it has held for six quarters, and it is the part of Oracle that looks most like a conventional software company. It needs data-center capacity, but at a fraction of the scale of the AI contracts.</p>
+    <table>
+      <tr><th>Cloud applications</th><th class="r">Q3 FY26</th><th class="r">Q4 FY26</th><th class="r">Q1 FY27</th><th class="r">Q2 FY27</th></tr>
+      <tr><td>Revenue</td><td class="r">$4,026M</td><td class="r">$4,126M</td><td class="r">$4,219M</td><td class="r">$4,291M</td></tr>
+      <tr><td>Growth</td><td class="r">13%</td><td class="r">10%</td><td class="r">10%</td><td class="r">10%</td></tr>
+    </table>
+
+    <p class="eyebrow">3. Software license and support: the cash engine</p>
+    <p>License and support is the database and the on-premises applications that run much of the world's back-office software. Support revenue of $4.8 billion a quarter is the most profitable revenue Oracle has, and it fell 2%; license sales fell 16%. Customers moving to the cloud explain part of it, and Oracle captures some of that move in its own cloud and through database services resold on Microsoft, Google and Amazon. The engine is still running. It is no longer growing, and the infrastructure business is now too large to be funded by it.</p>
+    <table>
+      <tr><th>Software</th><th class="r">FY2026</th><th class="r">H1 FY2027</th><th class="r">H1 growth</th></tr>
+      <tr><td>Support</td><td class="r">$19.8B</td><td class="r">$9.7B</td><td class="r">−2%</td></tr>
+      <tr><td>License</td><td class="r">$4.7B</td><td class="r">$1.4B</td><td class="r">−15%</td></tr>
+    </table>
+
+    <p class="eyebrow">4. Hardware and services</p>
+    <p>Hardware, $723 million in the quarter and down 7%, is mostly the Exadata and server line inherited from Sun; services, $1.4 billion and down 2%, is consulting and support for implementations. Together they are about 10% of revenue and earned $831 million of segment margin in the quarter. They matter to the valuation only as part of the flat legacy base.</p>
+
+    <hr class="sec">
+    <h3>What the Release Left Out</h3>
+    <p>The Monday release led with revenue and RPO, and the call spent most of its time on demand and funding. The 10-Q, filed Tuesday, contains two items that change how I read both.</p>
+    <p>The first is in the revenue note. During the first half Oracle received $11.9 billion of net prepayments from customers for cloud infrastructure contracts, $11.4 billion of it in the first quarter. Then: "Certain prepayments received from customers will be refunded in connection with actions that we have taken as a result of U.S. regulatory requirements published in November 2026. Related refundable prepayments of $6.5 billion and $6.8 billion are included in other current liabilities and other non-current liabilities." That is $13.3 billion to be paid back, more than all the prepayments received in the half, and about a third of the $40 billion of prepayments in Oracle's funding bridge. The regulation is the Commerce Department's interim final rule on remote access to advanced chips, published on 19 November, which requires a license to ship advanced AI chips to any data center, wherever it sits, that provides large amounts of computing to companies headquartered in China, Macau or other restricted countries. Data centers already serving such companies have 90 days from publication to get a license, which puts the deadline at 17 February 2027.</p>
+    <p>The second is the backlog. RPO was $638 billion at 31 May, $664 billion at 31 August and $638 billion at 30 November. On the call, Bank of America's Tal Liani put the sequential decline at $26 billion. Maxson explained it as new cloud contracts of $42 billion, software additions, about $22 billion recognized as revenue, and "removal of certain contracts following the U.S. Department of Commerce's new interim final rule." She did not give the amount removed. The arithmetic does: $664 billion, plus $42 billion signed, less $22 billion recognized, would be $684 billion before any software additions. Ending at $638 billion means at least $46 billion came out, and more once software additions are counted. That is my estimate; Oracle has not disclosed the figure. Maxson said the majority of the removed value was replaced within the quarter "at similar or better rates" and the rest in the first weeks of the third quarter, and that she does not expect other material adjustments under the rules "as we understand them today."</p>
+    <p>I take management at its word that the capacity has been re-let; demand for GPU capacity is strong today. What the two items show is how the backlog behaves: contracts worth tens of billions can leave it in a quarter for reasons the company does not control, prepayments that fund construction can turn into liabilities, and the headline $42 billion of new contracts may be partly the same capacity sold twice. A reader of the release saw RPO "up $115 billion year-over-year." A reader of the 10-Q saw RPO flat for six months, with a third of the quarter's prepayment funding going back to customers. The stock rose 24% on the first reading.</p>
+
+    <h3>Who Pays for the Data Centers</h3>
+    <p>Oracle's capital plan, as set out at the October Investor Day and repeated this week, has four parts. Capex of $90 to $95 billion in fiscal 2027, with a net cash outlay of about $70 billion. A return to positive free cash flow in the second half of fiscal 2028, then more than $30 billion of free cash flow in fiscal 2029. Additional capital raised through fiscal 2030 limited to the $20 billion completed in November, excluding refinancing. And about $110 billion of upfront cash deferred through $40 billion of customer prepayments, $45 billion of customer-provided hardware and $25 billion of vendor financing.</p>
+    <table>
+      <tr><th>Funding item</th><th class="r">Amount</th><th>What it is</th></tr>
+      <tr><td>Equity raised, Feb–Nov 2026</td><td class="r">$34.9B</td><td>$5B mandatory convertible preferred, $19.9B ATM, $10B underwritten at $116</td></tr>
+      <tr><td>Notes issued, Nov 2026</td><td class="r">$10.0B</td><td>7.000% (2029) to 8.650% (2046)</td></tr>
+      <tr><td>Customer prepayments (plan)</td><td class="r">$40B</td><td>$11.9B received in H1; $13.3B now refundable</td></tr>
+      <tr><td>Customer-provided hardware (plan)</td><td class="r">$45B</td><td>customer buys the chips; Oracle runs them</td></tr>
+      <tr><td>Vendor financing (plan)</td><td class="r">$25B</td><td>incl. $15.7B secured supplier facility at 5.50%, undrawn</td></tr>
+      <tr><td>Leases not yet commenced</td><td class="r">$263B</td><td>off balance sheet; 15–19 year terms; start Q3 FY27 to FY29</td></tr>
+    </table>
+    <p>Each piece is rational. Together they move risk around more than they remove it. Customer-provided hardware reduces Oracle's capex and also its revenue; Bernstein's Mark Moerdler noted on the call that the Investor Day materials showed such contracts generating about 30% less revenue, and asked why revenue guidance had not changed while their share of the bridge had grown. Maxson said there was "nothing new to look at here." Vendor financing is debt by another name, secured on the equipment. Prepayments are customer money that has to be earned back in service, and this quarter showed it can also have to be refunded.</p>
+    <p>The leases are the largest item and the least discussed. Oracle has $263 billion of data-center lease commitments that have not yet commenced, almost all for 15 to 19 years, in addition to $37.8 billion of operating lease liabilities already on the balance sheet. The 10-K's risk factors say plainly that lease terms "typically do not align with the duration and pricing of customer contracts." A GPU contract of five years financed against a building lease of fifteen years leaves Oracle holding the gap.</p>
+    <p>The bond market has priced this. The November notes carry coupons of 7.000% for 2029 and 8.650% for 2046, rates I associate with the high-yield market. The fair value of Oracle's $134.9 billion of senior notes and other borrowings was $105.5 billion at 30 November, about 78 cents on the dollar. S&P cut Oracle to BBB−, the lowest investment-grade rating, in July; Moody's rates it Baa2 with a negative outlook. Quarterly interest expense was $1.53 billion, up 45%, and will rise again as the November notes and any supplier borrowings come in. Interest is still well covered: first-half interest of $2.96 billion compares with non-GAAP operating income of $17.5 billion, about 5.9 times. The constraint sits in the leverage ratios. The rating agencies measure leverage including leases and vendor financing, and Oracle's own target for fiscal 2029, net debt below 3.5 times adjusted EBITDA, uses that wider definition, which is the agencies' language for a company whose leverage is high now and expected to fall later. Oracle's stated capital priority is to keep its investment-grade rating. One more notch from S&P would end it.</p>
+
+    <h3>Half the Backlog, One Customer</h3>
+    <p>Oracle does not name its largest RPO customer. S&P estimated in July that OpenAI accounts for roughly half of the backlog, and nothing in the filings contradicts it. On the call, Maxson said Oracle follows OpenAI's financial results closely and is "confident in providing the compute that we are to them, plus reflecting what we have for them in our audited RPO." Sicilia described Oracle as OpenAI's customer, supplier and distributor at once.</p>
+    <p>RPO is a measure of what customers have agreed to pay. Of the $638 billion, Oracle expects to recognize about 15%, roughly $96 billion, in the next twelve months, 39% in months 13 to 36, 33% in months 37 to 60 and the rest after. If half the total is one customer, then roughly $230 billion of the revenue due in months 13 to 60 depends on a private company that, according to Wall Street Journal reporting this month, is running below its internal revenue targets (OpenAI called the report clickbait), and that is itself raising capital to pay for compute on this scale. Oracle has also said it has no penalties for late delivery on its large contracts. That cuts both ways: it protects Oracle if a site such as New Mexico, which Magouyrk called "trickier," runs late, and it tells me the contracts are less rigid than a $638 billion headline implies.</p>
+    <p>OpenAI needs the capacity, so I expect it to keep its contracts. The risk I see is renegotiation: stretched delivery schedules, lower prices on later phases, or a shift to customer-provided hardware that cuts Oracle's revenue per megawatt. Any of those leaves the capacity in use and the lease bills unchanged while the revenue that was meant to cover them shrinks. The CoreWeave comparison below shows the same pattern in a company with no legacy business to fall back on.</p>
+
+    <hr class="sec">
+    <h3>NPV Estimate</h3>
+    <p>I value Oracle on unlevered free cash flow: EBITDA after operating lease costs, less cash taxes and net capital spending, for fiscal 2027 to 2032 (years ending 31 May), discounted at a weighted average cost of capital of 9.5% with 3% terminal growth. The discount rate reflects a cost of equity of about 10.5%, between what Oracle's history as a stable software company would justify and the 1.8 beta the stock now carries as a capital-intensive builder, and an after-tax cost of new debt of about 6.4%, which is what the November coupons imply; weighted at market values that gives roughly 9.5%. The 3% terminal growth assumes the data centers keep being refilled and the applications business keeps growing slowly.</p>
+    <p>My base case haircuts management's plan. Revenue reaches $170 billion in fiscal 2030 against the company's $225 billion target, because I assume some of the backlog is delayed, repriced or moved to customer-provided hardware. EBITDA margins stay near 48 to 50%, close to the first half's 53% less mix pressure. Net capex follows the company's $70 billion for fiscal 2027, then $60 billion, dropping to $40 billion in fiscal 2029 and rising to $50 billion by 2032 as the first GPU fleets need replacing.</p>
+    <table>
+      <tr><th>Year (FY, May)</th><th class="r">Revenue</th><th class="r">Growth</th><th class="r">EBITDA</th><th class="r">Margin</th><th class="r">FCF</th><th class="r">Disc. FCF</th></tr>
+      <tr><td>2027</td><td class="r">$91B</td><td class="r">35%</td><td class="r">$45.5B</td><td class="r">50%</td><td class="r">−$29.5B</td><td class="r">−$28.3B</td></tr>
+      <tr><td>2028</td><td class="r">$118B</td><td class="r">30%</td><td class="r">$57.8B</td><td class="r">49%</td><td class="r">−$8.5B</td><td class="r">−$7.5B</td></tr>
+      <tr><td>2029</td><td class="r">$145B</td><td class="r">23%</td><td class="r">$71.0B</td><td class="r">49%</td><td class="r">$23.2B</td><td class="r">$18.6B</td></tr>
+      <tr><td>2030</td><td class="r">$170B</td><td class="r">17%</td><td class="r">$81.6B</td><td class="r">48%</td><td class="r">$27.6B</td><td class="r">$20.2B</td></tr>
+      <tr><td>2031</td><td class="r">$190B</td><td class="r">12%</td><td class="r">$91.2B</td><td class="r">48%</td><td class="r">$33.2B</td><td class="r">$22.1B</td></tr>
+      <tr><td>2032</td><td class="r">$205B</td><td class="r">8%</td><td class="r">$98.4B</td><td class="r">48%</td><td class="r">$37.6B</td><td class="r">$22.9B</td></tr>
+    </table>
+    <p>Discounted cash flows sum to $48.1 billion. The terminal value is $595 billion, worth $363 billion today, giving an enterprise value of $411 billion. From that I subtract net debt of $113.4 billion: $134.9 billion of notes and other borrowings, less $34.7 billion of cash and marketable securities, plus the $13.3 billion of refundable prepayments, which are cash owed back to customers. I leave operating leases out of net debt because their cost is already inside EBITDA. Equity value is $298 billion, or <b>$91.42 per share</b>.</p>
+    <p>The fully diluted count is 3,256.7 million shares: 3,139.4 million basic shares at 10 December 2026; 81 million restricted stock units outstanding at 31 May 2026; 5 million vested in-the-money options with a $49.37 average strike; and 31.2 million shares from the 50,000 mandatory convertible preferred shares at the maximum conversion rate of 624.7657 shares each, which applies at prices below about $160. I exclude 15 million unvested options with a $275.90 average strike.</p>
+    <table>
+      <tr><th>WACC \ terminal growth</th><th class="r">2%</th><th class="r">3%</th><th class="r">4%</th></tr>
+      <tr><td>8.5%</td><td class="r">$96.91</td><td class="r">$119.36</td><td class="r">$151.78</td></tr>
+      <tr><td>9.0%</td><td class="r">$85.49</td><td class="r">$104.21</td><td class="r">$130.42</td></tr>
+      <tr><td>9.5%</td><td class="r">$75.62</td><td class="r"><b>$91.42</b></td><td class="r">$112.97</td></tr>
+      <tr><td>10.0%</td><td class="r">$67.00</td><td class="r">$80.48</td><td class="r">$98.46</td></tr>
+      <tr><td>10.5%</td><td class="r">$59.42</td><td class="r">$71.03</td><td class="r">$86.20</td></tr>
+    </table>
+    <p>The stock at $120.46 sits at the corner of the table where the discount rate is 8.5% and terminal growth 3%, or where my cash flows are replaced with something close to management's. That sensitivity is the story: with 88% of the value in the terminal year, small changes in assumptions move the answer a lot, and the market is currently using the friendlier ones.</p>
+    <p>As a sanity check, my base enterprise value of $411 billion is 4.5 times fiscal 2027 revenue and 5.8 times my fiscal 2029 EBITDA, and $91.42 is 11.3 times the company's fiscal 2027 non-GAAP EPS guidance of $8.10. At $120.46, the market pays 14.9 times that guidance and 5.7 times the $21 of non-GAAP EPS management targets for fiscal 2030. My bull case, which follows management's targets closely (revenue of $200 billion in fiscal 2030 and $245 billion by 2032, 53% EBITDA margins, and free cash flow of $35 billion in fiscal 2029), gives $184.19. My bear case, with revenue stalling near $145 billion by 2032, margins falling to 42% and a 10.5% WACC with 2% growth, gives $22.95.</p>
+
+    <h3>ORCL vs. CRWV: The Head-to-Head</h3>
+    <p>The obvious comparison for Oracle's infrastructure business is CoreWeave, the largest independent renter of AI capacity. It is the version of Oracle's infrastructure business with no database or applications franchise behind it, and its filings show what the economics look like without that cushion.</p>
+    <table>
+      <tr><th>Latest quarter</th><th class="r">Oracle (Q2 FY27, to Nov)</th><th class="r">CoreWeave (Q3 2026, to Sep)</th></tr>
+      <tr><td>Revenue</td><td class="r">$22.1B (IaaS $10.0B)</td><td class="r">$3.66B</td></tr>
+      <tr><td>Growth</td><td class="r">38% (IaaS 146%)</td><td class="r">168%</td></tr>
+      <tr><td>GAAP operating margin</td><td class="r">34%</td><td class="r">6%</td></tr>
+      <tr><td>Interest expense</td><td class="r">$1.53B (7% of revenue)</td><td class="r">$0.85B (23% of revenue)</td></tr>
+      <tr><td>Backlog</td><td class="r">$638B RPO</td><td class="r">$132.5B revenue backlog</td></tr>
+      <tr><td>Debt</td><td class="r">$134.9B</td><td class="r">$46.9B</td></tr>
+      <tr><td>Largest customers</td><td class="r">undisclosed; ~half of RPO per S&amp;P</td><td class="r">30% and 24% of Q3 revenue</td></tr>
+    </table>
+    <table>
+      <tr><th>Valuation</th><th class="r">Oracle</th><th class="r">CoreWeave</th></tr>
+      <tr><td>Price, 18 Dec 2026</td><td class="r">$120.46</td><td class="r">$55.51</td></tr>
+      <tr><td>Market value</td><td class="r">$392B (diluted)</td><td class="r">$31B</td></tr>
+      <tr><td>Enterprise value (debt less cash, leases excluded)</td><td class="r">~$506B</td><td class="r">~$73B</td></tr>
+      <tr><td>EV / current-year revenue</td><td class="r">5.6× FY27 guide</td><td class="r">5.6× 2026 guide midpoint</td></tr>
+      <tr><td>Current-year capex</td><td class="r">$90–95B</td><td class="r">$37–39B</td></tr>
+    </table>
+    <p>CoreWeave's quarter makes the point for both companies. Adjusted EBITDA margin was 62%, which looks wonderful, and GAAP operating margin was 6%, because depreciation consumes most of what GPU rental earns before financing; after $846 million of interest, CoreWeave lost $709 million. Oracle's infrastructure business has the same shape inside a company that also earns about $40 billion a year of software support, license and applications revenue at high margins. That legacy base is why Oracle's interest is 7% of revenue and CoreWeave's 23%, and why Oracle can borrow at 7% to 8.65% while it builds.</p>
+    <p>The difference in scale cuts the other way. Oracle is spending about two and a half times CoreWeave's capex, against a backlog nearly five times larger, with debt three times larger and $263 billion of leases still to start. CoreWeave's customer concentration is disclosed; Oracle's is estimated by a rating agency. Measured the same way, both trade at 5.6 times this year's revenue, so the market is paying the same for Oracle's sales as for a pure-play renter's, and the software franchise earns Oracle no premium. On the question that matters, which is whether the infrastructure earns its cost of capital after depreciation and interest, neither company has shown it yet, and Oracle is betting a much larger and much older franchise on the answer.</p>
+
+    <hr class="sec">
+    <h3>The Risks</h3>
+    <p><b>The largest customer renegotiates.</b> If OpenAI accounts for about half the backlog and its own funding falls short, the likely result is stretched delivery and lower prices on later phases. That would push fiscal 2029 to 2031 revenue below my base case while the lease and depreciation costs stay fixed. My bear case, at $22.95, is a version of this.</p>
+    <p><b>The funding bridge leaks.</b> $13.3 billion of prepayments became refunds in one quarter. If more prepayments are refunded, customer-provided hardware cuts revenue more than guided, or vendor financing costs more than 5.5%, the "fully funded" claim fails and Oracle returns to the equity market, at a share count already up 9% since May.</p>
+    <p><b>Oracle loses investment grade.</b> S&P's BBB− is one notch above high yield. A downgrade would raise borrowing costs on $134.9 billion of debt as it refinances, and the 10-K warns it could change the terms of data-center leases and raise collateral and credit-support requirements. Funds restricted to investment-grade bonds would have to sell.</p>
+    <p><b>The leases outlast the contracts.</b> $263 billion of lease commitments run 15 to 19 years. GPU contracts run shorter, and the chips depreciate faster still. If AI capacity prices fall, Oracle could be renting buildings it cannot fill at a profit.</p>
+    <p><b>Regulation removes more backlog.</b> The November rule removed roughly $46 billion of RPO by my estimate. Licenses for existing remote-access arrangements are due by 17 February 2027, and pending legislation in Congress would extend controls to US data centers. Oracle says it expects no further material adjustments under the rules as it understands them today; the rules may change.</p>
+    <p><b>The legacy engine slows faster.</b> Software support is $19.8 billion a year and falling 2%. A faster decline, as customers move databases to other clouds or AI changes how applications are bought, would cut the cash cushion that separates Oracle from CoreWeave.</p>
+    <p><b>Disclosure.</b> The refunds were in the 10-Q and absent from the release and the call. The RPO removal came up on the call only when an analyst asked, and without an amount. Management has not said how much RPO depends on any single customer. A market that discovers material facts from footnotes tends to apply a discount to everything else management says.</p>
+
+    <h3>The Path From Here</h3>
+    <p>Oracle is two companies sharing one balance sheet: a database and applications franchise earning about $40 billion a year of revenue at very high margins, and an AI infrastructure business that grew 146% last quarter and is consuming more than $90 billion of capital this year. The first is worth a great deal. The second is worth whatever its contracts turn out to pay after depreciation, interest and fifteen-year leases. The week's 24% rally priced in the company's statement that the second business is funded. The 10-Q, filed the next day, showed the backlog flat for six months and $13.3 billion of prepayment funding going back to customers.</p>
+    <p>At $120.46 the stock trades above my base DCF of $91.42 and above my probability-weighted anchor of about $97.50, which weights the bear case at 25%, the base at 50% and the bull at 25%. That is a wait. The infrastructure demand is real, Abilene was delivered early, and the bull case at $184 is achievable if management hits its targets. The price already gives credit for much of that, while the evidence of the last quarter points the other way.</p>
+    <p>The evidence comes on a schedule. On 17 February 2027 the licensing deadline for existing remote-access arrangements passes, and Oracle will either confirm no further RPO removals or disclose more. On 11 March 2027 Oracle reports its third quarter, with guidance of 36% to 40% revenue growth and non-GAAP EPS of $2.03 to $2.11; I will be reading RPO against $638 billion, the refundable prepayment balance against $13.3 billion, free cash flow against the second-half guidance of about negative $5 billion, and whether customer-provided hardware is cutting revenue. If RPO grows without further removals and second-half free cash flow lands near guidance, I will revisit the call upward.</p>
+
+    <div class="note" style="margin-top:28px"><b>Disclaimer.</b> Not financial advice. Do your own research. All figures from company filings and public disclosures. Price at publish: $120.46 (18 December 2026).</div>
+    </div>
+  </section>
+
+  <section class="panel" data-panel="verdict">
+    <h1 class="verdict">The rally paid for the plan before the backlog proved it.</h1>
+    <p class="sub">Oracle rose 24% in a week on a strong quarter and a "fully funded" claim. At $120.46 it trades above my base DCF of $91.42, while the 10-Q shows the backlog flat for six months and $13.3 billion of prepayments being refunded. I would wait for the February licensing deadline and the March quarter.</p>
+
+    <div class="callbar">
+      <span class="pill">Call<b>Wait</b></span>
+      <span class="pill">Conviction<b>Moderate</b></span>
+      <span class="pill lean">Net overhang lean<b>Negative</b></span>
+      <span class="pill">Recognition<b>License deadline 17 Feb · Q3 print 11 Mar 2027</b></span>
+    </div>
+
+    <div class="gauge">
+      <div class="gauge-head"><span class="l">Recognition gap</span><span class="t">resolves ~ Mar 2027 · Q3 FY27 RPO and cash flow</span></div>
+      <div class="track">
+        <div class="axis"></div>
+        <div class="gapfill" style="left:39.00%;right:51.82%"></div>
+        <div class="mk p" style="left:48.18%"><div class="d"></div><div class="v">$120.46</div><div class="c">price now</div></div>
+        <div class="mk f" style="left:39.00%"><div class="d"></div><div class="v">~$97.50</div><div class="c">driver-adjusted</div></div>
+      </div>
+      <div class="gnote">axis $0–$250 · anchor = 25% bear DCF ($22.95) + 50% base DCF ($91.42) + 25% bull DCF ($184.19) · my own DCF (thesis tab) runs ~$91.42 · anchor ÷ price − 1 = −19%; my DCF ÷ price − 1 = −24% · all three on 3,256.7M fully diluted shares and $113.4B of net debt including the $13.3B of refundable prepayments</div>
+    </div>
+    <p>The three DCFs share a structure: unlevered free cash flow for fiscal 2027 to 2032, net of capex, with leases inside EBITDA. They differ on how much of the backlog turns into revenue, the margin it earns and the discount rate. The bull case is close to management's own targets, $200 billion of revenue in fiscal 2030 and positive free cash flow in fiscal 2028. The bear case has the largest customer renegotiating and revenue stalling near $145 billion.</p>
+    <p>The analyst range in my data runs from $100 to $400, with a mean of $204 and a median of $200. Those targets assume management's plan. Mine weights it at one in four, which is why my anchor sits far below theirs. The stock sits between the two.</p>
+    <div class="note"><b>Key levels.</b> About $149 is the 200-week line; $94.80 was the 7 December low; $116 was the November share sale price; $328.33 was the September 2025 peak. The call moves up if RPO at 28 February 2027 is $680 billion or more with no further removals, and second-half free cash flow lands near the guided negative $5 billion.</div>
+  </section>
+
+  <section class="panel" data-panel="overhangs">
+    <h2>Overhang ledger</h2>
+    <p class="sub">Drivers the metrics don't show yet, scored materiality × unpriced × low-attention × linkage. Net lean negative: the week's rally priced the funding plan, and the largest risks sit in the footnotes and in one customer's finances.</p>
+
+    <div class="ohcard risk">
+      <div class="oh-top"><span class="arr">▼</span><span class="oh-title">One customer holds about half the backlog</span><span class="oh-layer">micro · 1st-order</span><span class="oh-score">0.58</span></div>
+      <div class="sbar"><i style="width:58%"></i></div>
+      <div class="oh-mech">S&amp;P estimated in July that OpenAI is roughly half of Oracle's RPO. About 72% of the $638B is due in months 13 to 60, so roughly $230B of that revenue rests on one private company's ability to keep paying. Oracle says it has no late-delivery penalties on large contracts, which also makes the contracts easier to stretch.</div>
+      <div class="oh-foot"><div class="ff"><b>Priced in</b>Partly</div><div class="ff"><b>Attention</b>High on the name, low on the arithmetic</div><div class="ff"><b>Trigger</b>OpenAI funding news; Q3 RPO on 11 Mar 2027</div></div>
+    </div>
+
+    <div class="ohcard risk">
+      <div class="oh-top"><span class="arr">▼</span><span class="oh-title">Refunds and the chip rule</span><span class="oh-layer">regulatory · 1st-order</span><span class="oh-score">0.46</span></div>
+      <div class="sbar"><i style="width:46%"></i></div>
+      <div class="oh-mech">The 10-Q shows $13.3B of customer prepayments to be refunded ($6.5B within a year) after Oracle dropped contracts under November's remote-access rule. RPO fell $26B in the quarter; my estimate of the removals is about $46B. Licenses for existing arrangements are due by 17 February. The release and the call did not mention the refunds.</div>
+      <div class="oh-foot"><div class="ff"><b>Priced in</b>Little</div><div class="ff"><b>Attention</b>Low; footnote disclosure</div><div class="ff"><b>Trigger</b>17 Feb 2027 license deadline</div></div>
+    </div>
+
+    <div class="ohcard risk">
+      <div class="oh-top"><span class="arr">▼</span><span class="oh-title">One notch from high yield</span><span class="oh-layer">macro · 2nd-order</span><span class="oh-score">0.41</span></div>
+      <div class="sbar"><i style="width:41%"></i></div>
+      <div class="oh-mech">S&amp;P rates Oracle BBB−; Moody's Baa2 with a negative outlook. New notes priced at 7.000% to 8.650%, and existing debt trades at about 78 cents. A downgrade raises refinancing costs on $134.9B and, per the 10-K, can add collateral demands under data-center contracts.</div>
+      <div class="oh-foot"><div class="ff"><b>Priced in</b>Mostly in the bonds, partly in the stock</div><div class="ff"><b>Attention</b>Moderate</div><div class="ff"><b>Trigger</b>Agency reviews after the Q3 print</div></div>
+    </div>
+
+    <div class="ohcard risk">
+      <div class="oh-top"><span class="arr">▼</span><span class="oh-title">$263B of leases that have not started</span><span class="oh-layer">micro · 2nd-order</span><span class="oh-score">0.38</span></div>
+      <div class="sbar"><i style="width:38%"></i></div>
+      <div class="oh-mech">Data-center leases of 15 to 19 years, commencing from Q3 FY27 to FY29, sit off the balance sheet until they start. Customer contracts and chip lives are shorter. As the leases commence, reported lease liabilities and costs step up regardless of what the contracts are renegotiated to.</div>
+      <div class="oh-foot"><div class="ff"><b>Priced in</b>Little</div><div class="ff"><b>Attention</b>Low</div><div class="ff"><b>Trigger</b>Lease commencements in each 10-Q</div></div>
+    </div>
+
+    <div class="ohcard up">
+      <div class="oh-top"><span class="arr">▲</span><span class="oh-title">Capacity is selling at a premium today</span><span class="oh-layer">micro · 1st-order</span><span class="oh-score">0.30</span></div>
+      <div class="sbar"><i style="width:30%"></i></div>
+      <div class="oh-mech">A GPU cluster Microsoft returned was re-rented at a 12% premium; Meta has more than 100,000 GPUs on OCI and Google will rent clusters. Abilene was delivered ahead of schedule and Shackelford starts Vera Rubin deliveries in January. If demand holds through 2027, the removed RPO is replaced and the plan looks conservative.</div>
+      <div class="oh-foot"><div class="ff"><b>Priced in</b>Partly, after the rally</div><div class="ff"><b>Attention</b>High</div><div class="ff"><b>Trigger</b>New contract disclosures; Q3 RPO</div></div>
+    </div>
+
+    <div class="ohcard up">
+      <div class="oh-top"><span class="arr">▲</span><span class="oh-title">The share count stops rising</span><span class="oh-layer">capital · 2nd-order</span><span class="oh-score">0.24</span></div>
+      <div class="sbar"><i style="width:24%"></i></div>
+      <div class="oh-mech">Maxson said she does not expect the share count to change materially now the plan is funded. The basic count rose 9% since May to 3.14B. If no more equity is sold through fiscal 2030, the dilution that weighed on the stock all year is over, and per-share growth tracks the business again.</div>
+      <div class="oh-foot"><div class="ff"><b>Priced in</b>Partly</div><div class="ff"><b>Attention</b>Moderate</div><div class="ff"><b>Trigger</b>Share count in each 10-Q</div></div>
+    </div>
+
+    <div class="ohcard dorm">
+      <div class="oh-top"><span class="arr">○</span><span class="oh-title">The founder's pledged shares</span><span class="oh-layer">governance · dormant</span><span class="dtag">fires on anomaly</span></div>
+      <div class="oh-mech">Larry Ellison owns 38.2% and has pledged 413 million shares against personal loans. The board says he can repay without selling, and he cancelled a sales plan in September. Held dormant: it fires only if a sharp fall forces a lender to act or Ellison sells, which would add a large seller to a stock that has fallen 63% from its peak.</div>
+    </div>
+  </section>
+
+  <section class="panel" data-panel="numbers">
+    <h2>Numbers</h2>
+    <p class="eyebrow">Q2 FY2027, quarter to 30 November 2026</p>
+    <div class="grid">
+      <div class="met"><div class="ml">Revenue</div><div class="mv g">$22.1B</div><div class="mn">+38% y/y; cloud $14.3B, +80%</div></div>
+      <div class="met"><div class="ml">Cloud infrastructure</div><div class="mv g">$10.0B</div><div class="mn">+146% y/y; 45% of revenue</div></div>
+      <div class="met"><div class="ml">Non-GAAP EPS</div><div class="mv">$2.04</div><div class="mn">GAAP $1.58; 3,092M diluted shares</div></div>
+      <div class="met"><div class="ml">RPO</div><div class="mv r">$638B</div><div class="mn">−$26B q/q; flat since 31 May</div></div>
+      <div class="met"><div class="ml">Free cash flow</div><div class="mv r">−$24.4B</div><div class="mn">capex $30.8B; operating cash flow $6.4B</div></div>
+      <div class="met"><div class="ml">Refundable prepayments</div><div class="mv r">$13.3B</div><div class="mn">$6.5B current, $6.8B non-current</div></div>
+    </div>
+    <p class="eyebrow">Guidance and balance sheet</p>
+    <div class="grid">
+      <div class="met"><div class="ml">FY27 revenue guide</div><div class="mv">&gt;$90B</div><div class="mn">non-GAAP EPS &gt;$8.10</div></div>
+      <div class="met"><div class="ml">FY27 capex guide</div><div class="mv r">$90–95B</div><div class="mn">~$70B net cash outlay</div></div>
+      <div class="met"><div class="ml">2H FY27 free cash flow</div><div class="mv r">~−$5B</div><div class="mn">positive from 2H FY28; $30B+ in FY29 (targets)</div></div>
+      <div class="met"><div class="ml">Notes and borrowings</div><div class="mv r">$134.9B</div><div class="mn">fair value $105.5B; cash $34.7B</div></div>
+      <div class="met"><div class="ml">Leases not commenced</div><div class="mv r">$263B</div><div class="mn">15–19 years; off balance sheet</div></div>
+      <div class="met"><div class="ml">Basic shares</div><div class="mv">3,139M</div><div class="mn">10 Dec 2026; 2,880M at 31 May</div></div>
+    </div>
+    <h3>Scenario targets — price / FY27 non-GAAP EPS guidance ($8.10)</h3>
+    <table>
+      <tr><th>Scenario</th><th>Multiple</th><th class="r">Implied</th><th>Path</th></tr>
+      <tr><td class="b">Bear</td><td>2.8×</td><td class="r">~$22.95</td><td class="scen">Largest customer renegotiates, revenue stalls near $145B by FY32, margins fall to 42%, rating cut to high yield (my bear DCF)</td></tr>
+      <tr><td class="b">Base</td><td>11.3×</td><td class="r">~$91.42</td><td class="scen">FY30 revenue of $170B against the $225B target; positive free cash flow from FY29 (my base DCF)</td></tr>
+      <tr><td class="b">Bull</td><td>22.7×</td><td class="r g">~$184.19</td><td class="scen">Management's plan delivered: $200B revenue in FY30, free cash flow positive in FY28, no further RPO removals (my bull DCF)</td></tr>
+    </table>
+    <div class="note"><b>The gaps.</b> How much RPO the November rule removed is not disclosed; my $46 billion is arithmetic on the call's components. Which customers' prepayments are being refunded, and on what schedule beyond the current and non-current split, is not disclosed. OpenAI's share of RPO is an S&amp;P estimate from July, not a company figure. Oracle does not report OCI margins, so the return on the data-center build after depreciation is unobservable. How much revenue customer-provided hardware gives up against conventional contracts was not quantified on the call. The interest rate and terms on the $25 billion of vendor financing beyond the $15.7 billion facility are not disclosed. The 81 million restricted stock units in my share count date from May; the November balance is not in the 10-Q. Whether licenses under the remote-access rule will be granted by 17 February is unknown. Whether the second-half free cash flow guidance of about negative $5 billion already allows for the $6.5 billion of refunds due within a year was not stated.</div>
+  </section>
+
+  <section class="panel" data-panel="bear">
+    <h2>Bear case</h2>
+    <p>The steelman, given equal room.</p>
+    <h3>The short thesis</h3>
+    <p>Oracle has turned a high-return software company into a leveraged landlord for AI labs, and the market rewarded it this week for saying the landlord's mortgage is arranged. The company's free cash flow was negative $29.8 billion in six months. It sold $34.9 billion of stock and preferred in ten months, at prices down to $116, after a decade of buying stock back. It borrowed at 7% to 8.65% in November, its existing bonds trade at 78 cents on the dollar, and S&amp;P has it one notch above high yield. That is a company whose creditors are already pricing a much worse outcome than its shareholders are.</p>
+    <p>The backlog that justifies the spending is less solid than its size. RPO has not grown since May. In the latest quarter it lost about $46 billion of contracts to a regulation, and the $42 billion of new signings may be largely the same capacity resold. About half of what remains is estimated to belong to one customer, a private company that is itself raising money to pay for compute and that has reportedly missed its own revenue targets. Oracle has told analysts it carries no penalties for late delivery on its largest contracts; contracts without penalties are contracts that can be renegotiated. The most likely bad outcome is a stretched schedule and a lower price on later phases, which would leave Oracle with the buildings, the chips and the lease bills, and less revenue to pay them.</p>
+    <p>The funding bridge depends on the same customers. Prepayments came to $11.9 billion in the half, then $13.3 billion became refunds. Those prepayments sit inside operating cash flow, so the reported negative $29.8 billion of first-half free cash flow is flattered by money that is, on net, going back: strip them out and the half burned about $41.7 billion. The guidance of negative $5 billion for the second half is built, by the release's own description, on the timing of prepayments and vendor financing, in a half when $6.5 billion of refunds fall due within the year. Customer-provided hardware cuts Oracle's capex and its revenue together, and management declined to say by how much when asked directly. Vendor financing is secured debt. Behind all of it sit $263 billion of leases running 15 to 19 years against GPUs that depreciate in five or six. When those leases commence, the costs arrive whatever the contracts are worth by then.</p>
+    <p>Finally, disclosure. The release that moved the stock 24% said RPO was up $115 billion year on year. The 10-Q filed a day later showed it flat for six months and $13.3 billion of prepayments going back. A management team that puts the good number in the headline and the refunds in a footnote is asking for a discount, and at 14.9 times its own fiscal 2027 earnings guidance for a business with negative free cash flow and rising leverage, the stock is not getting one.</p>
+    <h3>Why the re-rate may never fire</h3>
+    <p>The bull case needs three things to happen in order: the remaining contracts deliver on schedule, the customers pay, and free cash flow turns positive in the second half of fiscal 2028 before the rating agencies lose patience. A slip in any one pushes Oracle back to the capital markets at a lower price and a higher coupon, which delays the next step. The 2001 visit below the 200-week line lasted 169 weeks and left the stock 35% lower a year in. That visit also followed a period when Oracle's backlog of promise had run ahead of its cash.</p>
+    <h3>Pre-committed invalidations</h3>
+    <p>These are the conditions under which my wait call is wrong, in either direction. If any of them happen, I will say so in a dated note.</p>
+    <table>
+      <tr><td>RPO at 28 February 2027, reported around 11 March 2027, is $680 billion or more, with no further contract removals disclosed in the 10-Q (call too cautious)</td></tr>
+      <tr><td>Free cash flow for the second half of fiscal 2027 (December 2026 to May 2027), reported in June 2027, is better than negative $5 billion (call too cautious)</td></tr>
+      <tr><td>The refundable prepayment balance falls below $7 billion by 28 February 2027 without new refund liabilities being added (call too cautious)</td></tr>
+      <tr><td>S&amp;P or Moody's cuts Oracle's senior unsecured rating to below investment grade before 31 December 2027 (call not cautious enough: I move to value trap)</td></tr>
+      <tr><td>Oracle sells new common stock or mandatory convertibles before 31 May 2028, after saying the plan is fully funded (call not cautious enough)</td></tr>
+    </table>
+  </section>
+
+  <section class="dd-signup">
+    <div class="eyebrow">the mailing list</div>
+    <h3>Get the work as it publishes</h3>
+    <p>One list: weekly 200-week moving average signal reports every Saturday, plus each new deep dive as it goes up.</p>
+    <form name="deepdive-notify" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="bot-field" class="dd-form">
+      <input type="hidden" name="form-name" value="deepdive-notify">
+      <input type="hidden" name="source" value="deep-dive-orcl">
+      <p style="display:none"><label>Leave blank: <input name="bot-field"></label></p>
+      <input type="email" name="email" placeholder="you@example.com" required aria-label="Email address">
+      <button type="submit">Subscribe</button>
+    </form>
+    <p class="dd-signup-note">No spam. Unsubscribe anytime.</p>
+  </section>
+
+  <section class="tool-rec">
+    <div class="tool-rec-head">
+      <div class="eyebrow">the terminal I use</div>
+      <span class="tool-rec-badge">referral link</span>
+    </div>
+    <h3>Godel Terminal</h3>
+    <p style="margin-bottom:10px">A browser-based research terminal with a Bloomberg-style command interface: DES, FOCUS, TAS, HDS. Real-time quotes, filings, financials, ownership and news, at $996 a year against Bloomberg's roughly $27,000.</p>
+    <p class="tool-rec-body">I use it for the filing and ownership work behind these deep dives. Research and analysis only; order execution and dealer chat sit with your broker. Fourteen-day trial.</p>
+    <figure class="tool-rec-shot">
+      <a href="https://app.godelterminal.com/?via=mungbeans" target="_blank" rel="noopener sponsored">
+        <img src="/images/godel-terminal-ganx.png" alt="Godel Terminal showing GANX: ownership, valuation ratios and a live filings feed" loading="lazy" width="2880" height="1557">
+      </a>
+      <figcaption>GANX in Godel: float, insider and institutional ownership, valuation ratios and the filings feed on one screen. That name is a position in <a href="/book/">The Book</a>.</figcaption>
+    </figure>
+    <div class="tool-rec-cta">
+      <a class="tool-rec-btn" href="https://app.godelterminal.com/?via=mungbeans" target="_blank" rel="noopener sponsored">Try Godel Terminal &rarr;</a>
+      <span class="tool-rec-code">code <b>mungbeans</b> &middot; 30% off your first month</span>
+    </div>
+    <p class="tool-inline">
+      <span class="tool-inline-label">also on the desk</span>
+      <a href="https://simplywall.st/register?referrer_code=a32b7ed506a963a86c00e64f87045877" target="_blank" rel="noopener sponsored">Simply Wall St</a>
+      &middot; visual company reports and write-ups, five free reports a month as a quick second read.
+    </p>
+    <p class="tool-rec-disc">Disclosure: these are referral links and mungbeans.io earns a commission if you subscribe, at no extra cost to you. The discount code is why Godel is here; the recommendation is because I pay for it myself. The site carries no advertising, and every paid link is <a href="/tools/">listed on one page</a>.</p>
+  </section>
+
+  <footer>
+    Thesis published 18 Dec 2026 at $120.46. Fundamentals from filings, the Q2 FY2027 release, 10-Q and earnings call, the October 2026 Investor Day release, and public disclosures. Recognition-gap anchor derived from three unlevered DCFs weighted 25/50/25. Not investment advice. A record of reasoning.
+  </footer>
+
+</div>
+<script>
+  const tabs=[...document.querySelectorAll('.tab')];
+  const panels=[...document.querySelectorAll('.panel')];
+  tabs.forEach(t=>t.addEventListener('click',()=>{
+    tabs.forEach(x=>x.classList.remove('active'));
+    panels.forEach(x=>x.classList.remove('active'));
+    t.classList.add('active');
+    document.querySelector(`[data-panel="${t.dataset.p}"]`).classList.add('active');
+  }));
+</script>
+
+<script>
+// Live price for the masthead, using the same /.netlify/functions/quote proxy
+// the individual stock pages call. Server-side, CDN-cached, no API key. The
+// publish price stays hardcoded because it is history; only the current price
+// and the since-publish percentage are fetched, so the article cannot go stale
+// between builds.
+(function () {
+  var el = document.getElementById("livePx");
+  if (!el) return;
+  var symbol = el.dataset.symbol;
+  var publish = parseFloat(el.dataset.publish);
+  var shares = parseFloat(el.dataset.shares || "0");
+  var debt = parseFloat(el.dataset.netdebt || "0");
+
+  var since = el.dataset.since || "";
+
+  fetch("/.netlify/functions/quote?symbol=" + encodeURIComponent(symbol) +
+        (since ? "&since=" + encodeURIComponent(since) : ""))
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (q) {
+      if (!q || !q.price) return;
+      var px = q.price;
+
+      // The publish price and share count above are in the terms that applied
+      // on the publish date. A split since then changes the unit, not the
+      // value: restate both so "since publish" measures the business rather
+      // than the share count. Market cap is unaffected either way, since price
+      // and shares move in opposite directions by the same factor.
+      var sf = (typeof q.splitFactor === "number" && isFinite(q.splitFactor)
+                && q.splitFactor > 0) ? q.splitFactor : 1;
+      if (sf !== 1) {
+        publish = publish / sf;
+        shares = shares * sf;
+      }
+      var parts = ["<b>$" + px.toFixed(2) + "</b>"];
+      if (shares > 0) {
+        var cap = px * shares;
+        parts.push("cap <b>$" + (cap / 1e9).toFixed(2) + "B</b>");
+        if (debt) parts.push("EV <b>$" + ((cap + debt) / 1e9).toFixed(2) + "B</b>");
+      }
+      el.innerHTML = parts.join(" · ");
+
+      var perf = document.getElementById("livePerf");
+      if (perf && publish > 0) {
+        var chg = (px / publish - 1) * 100;
+        perf.className = chg >= 0 ? "g" : "r";
+        perf.textContent = (chg >= 0 ? "+" : "") + chg.toFixed(1) + "% since publish";
+      }
+      var stamp = document.getElementById("liveStamp");
+      if (stamp) stamp.textContent = " · live";
+    })
+    .catch(function () {});
+})();
+</script>
+</body>
+</html>
